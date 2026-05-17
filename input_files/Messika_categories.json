@@ -1,0 +1,57 @@
+{
+    "us": [
+        "https://www.messika.com/us_en/jewelry/categories/diamond-ring",
+        "https://www.messika.com/us_en/jewelry/categories/diamond-bracelet",
+        "https://www.messika.com/us_en/jewelry/categories/diamond-earrings",
+        "https://www.messika.com/us_en/jewelry/categories/diamond-necklace"
+    ],
+    "uk": [
+        "https://www.messika.com/uk_en/jewelry/categories/diamond-ring",
+        "https://www.messika.com/uk_en/jewelry/categories/diamond-bracelet",
+        "https://www.messika.com/uk_en/jewelry/categories/diamond-earrings",
+        "https://www.messika.com/uk_en/jewelry/categories/diamond-necklace"
+    ],
+    "hk": [
+        "https://www.messika.com/hk_en/jewelry/categories/diamond-ring",
+        "https://www.messika.com/hk_en/jewelry/categories/diamond-bracelet",
+        "https://www.messika.com/hk_en/jewelry/categories/diamond-earrings",
+        "https://www.messika.com/hk_en/jewelry/categories/diamond-necklace"
+    ],
+    "ae": [
+        "https://www.messika.com/ar_en/jewelry/categories/diamond-ring",
+        "https://www.messika.com/ar_en/jewelry/categories/diamond-bracelet",
+        "https://www.messika.com/ar_en/jewelry/categories/diamond-earrings",
+        "https://www.messika.com/ar_en/jewelry/categories/diamond-necklace"
+    ],
+    "fr": [
+        "https://www.messika.com/en/jewelry/categories/diamond-ring",
+        "https://www.messika.com/en/jewelry/categories/diamond-bracelet",
+        "https://www.messika.com/en/jewelry/categories/diamond-earrings",
+        "https://www.messika.com/en/jewelry/categories/diamond-necklace"
+    ],
+    "ch": [
+        "https://www.messika.com/su_en/jewelry/categories/diamond-ring",
+        "https://www.messika.com/su_en/jewelry/categories/diamond-bracelet",
+        "https://www.messika.com/su_en/jewelry/categories/diamond-earrings",
+        "https://www.messika.com/su_en/jewelry/categories/diamond-necklace"
+    ],
+    "cn":[
+        "https://www.messika.cn/ch_cn/jewelry/categories/diamond-ring",
+        "https://www.messika.cn/ch_cn/jewelry/categories/diamond-bracelet",
+        "https://www.messika.cn/ch_cn/jewelry/categories/diamond-earrings",
+        "https://www.messika.cn/ch_cn/jewelry/categories/diamond-bracelet"
+    ],
+    "jp": [
+        "https://www.messika.com/jp_ja/jewelry/categories/diamond-necklace",
+        "https://www.messika.com/jp_ja/jewelry/categories/diamond-bracelet",
+        "https://www.messika.com/jp_ja/jewelry/categories/diamond-necklace",
+        "https://www.messika.com/jp_ja/jewelry/categories/diamond-necklace"
+    ],
+    "kr": [
+        "https://www.messika.com/kr_kr/jewelry/categories/diamond-earrings",
+        "https://www.messika.com/kr_kr/jewelry/categories/diamond-bracelet",
+        "https://www.messika.com/kr_kr/jewelry/categories/diamond-earrings",
+        "https://www.messika.com/kr_kr/jewelry/categories/diamond-necklace"
+
+    ]
+}

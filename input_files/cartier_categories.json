@@ -1,0 +1,38 @@
+{
+  "us": [
+    "https://www.cartier.com/on/demandware.store/Sites-CartierUS-Site/en_US/Search-UpdateGrid?cgid=Jewelry_AllCollections&prefn1=sapIsVisibleWeb&prefv1=true&start=0&sz=1000"
+  ],
+  "uk": [
+    "https://www.cartier.com/en-gb/jewellery/"
+  ],
+  "au": [
+    "https://www.cartier.com.au/en-au/collections/jewellery/collections.productlistingservletv2.json"
+  ],
+  "sg": [
+    "https://www.cartier.sg/en-sg/collections/jewellery/collections.productlistingservletv2.json"
+  ],
+  "hk": [
+    "https://www.cartier.hk/en-hk/collections/jewellery/collections.productlistingservletv2.json"
+  ],
+  "ae": [
+    "https://www.cartier.com/on/demandware.store/Sites-CartierUAE-Site/en_AE/Search-UpdateGrid?cgid=Jewelry_AllCollections&prefn1=sapIsVisibleWeb&prefv1=true&start=0&sz=1506"
+  ],
+  "fr": [
+    "https://www.cartier.com/en-fr/jewellery/"
+  ],
+  "ch": [
+    "https://www.cartier.com/en-ch/jewellery/"
+  ],
+  "cn": [
+    "https://www.cartier.cn/page/page_data"
+  ],
+  "tw": [
+    "https://www.cartier.com/on/demandware.store/Sites-CartierTWN-Site/zh_TW/Search-UpdateGrid?cgid=Jewelry_AllCollections&start=0&sz=1260"
+  ],
+  "jp": [
+    "https://www.cartier.jp/ja/%E5%95%86%E5%93%81%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E3%83%BC/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC/%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3.productlistingservletv2.json"
+  ],
+  "kr": [
+    "https://www.cartier.com/on/demandware.store/Sites-CartierKR-Site/ko_KR/Search-UpdateGrid?cgid=Jewelry_AllCollections&prefn1=sapIsVisibleWeb&prefv1=true&start=0&sz=1185"
+  ]
+}

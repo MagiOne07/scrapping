@@ -1,0 +1,162 @@
+{
+"gemstones": {
+    "us": [
+        "emerald","hyCeram","jade","Mother of Pearl","onyx","pink opal","red agate",
+        "ruby","sapphire","malachite","black ceramic","turquoise","carnelian",
+        "tsavorites","amazonite","rubies","céramique noire","schwarze Keramik",
+        "rubin","mother-of-pearl","cabochon","tourmaline","amethyst",
+        "aquamarine","beryl"
+    ],
+
+    "ae": [
+        "emerald","hyCeram","jade","Mother of Pearl","onyx","pink opal","red agate",
+        "ruby","sapphire","malachite","black ceramic","turquoise","carnelian",
+        "tsavorites","amazonite","rubies","céramique noire","schwarze Keramik",
+        "rubin","mother-of-pearl","cabochon","tourmaline","amethyst",
+        "aquamarine","beryl"
+    ],
+
+    "au": [
+        "emerald","hyCeram","jade","Mother of Pearl","onyx","pink opal","red agate",
+        "ruby","sapphire","malachite","black ceramic","turquoise","carnelian",
+        "tsavorites","amazonite","rubies","céramique noire","schwarze Keramik",
+        "rubin","mother-of-pearl","cabochon","tourmaline","amethyst",
+        "aquamarine","beryl"
+    ],
+
+    "ch": [
+        "emerald","hyCeram","jade","Mother of Pearl","onyx","pink opal","red agate",
+        "ruby","sapphire","malachite","black ceramic","turquoise","carnelian",
+        "tsavorites","amazonite","rubies","céramique noire","schwarze Keramik",
+        "rubin","mother-of-pearl","cabochon","tourmaline","amethyst",
+        "aquamarine","beryl"
+    ],
+
+    "fr": [
+        "emerald","hyCeram","jade","Mother of Pearl","onyx","pink opal","red agate",
+        "ruby","sapphire","malachite","black ceramic","turquoise","carnelian",
+        "tsavorites","amazonite","rubies","céramique noire","schwarze Keramik",
+        "rubin","mother-of-pearl","cabochon","tourmaline","amethyst",
+        "aquamarine","beryl"
+    ],
+
+    "hk": [
+        "emerald","hyCeram","jade","Mother of Pearl","onyx","pink opal","red agate",
+        "ruby","sapphire","malachite","black ceramic","turquoise","carnelian",
+        "tsavorites","amazonite","rubies","céramique noire","schwarze Keramik",
+        "rubin","mother-of-pearl","cabochon","tourmaline","amethyst",
+        "aquamarine","beryl"
+    ],
+
+    "sg": [
+        "emerald","hyCeram","jade","Mother of Pearl","onyx","pink opal","red agate",
+        "ruby","sapphire","malachite","black ceramic","turquoise","carnelian",
+        "tsavorites","amazonite","rubies","céramique noire","schwarze Keramik",
+        "rubin","mother-of-pearl","cabochon","tourmaline","amethyst",
+        "aquamarine","beryl"
+    ],
+
+    "uk": [
+        "emerald","hyCeram","jade","Mother of Pearl","onyx","pink opal","red agate",
+        "ruby","sapphire","malachite","black ceramic","turquoise","carnelian",
+        "tsavorites","amazonite","rubies","céramique noire","schwarze Keramik",
+        "rubin","mother-of-pearl","cabochon","tourmaline","amethyst",
+        "aquamarine","beryl"
+    ],
+
+    "tw":[
+        "镶嵌红宝石","黑色陶瓷","翡翠","蛋白石","祖母绿","玉","珍珠母贝","缟玛瑙","粉色欧泊",
+        "红玛瑙","红宝石","蓝宝石","孔雀石","黑陶瓷","绿松石","胭脂玛瑙","绿榴石",
+        "亚马逊石", "高瓷", "粉色蛋白石", "沙弗莱石", "天河石", "碧玺", "紫水晶",        
+        "海蓝宝石", "绿柱石", "凸圆形宝石","石榴石", "琥珀",
+        "青金石", "藍寶石", "紅寶石","綠松石",  "沙弗萊石","鑲嵌紅寶石","祖母綠",
+        "珍珠母貝","縞瑪瑙","粉色歐泊","紅瑪瑙","胭脂瑪瑙","亞馬遜石","碧璽",
+        "海藍寶石","綠柱石","凸圓形寶石"
+    ],
+
+    "cn":[
+        "镶嵌红宝石","黑色陶瓷","翡翠","蛋白石","祖母绿","玉","珍珠母贝","缟玛瑙","粉色欧泊",
+        "红玛瑙","红宝石","蓝宝石","孔雀石","黑陶瓷","绿松石","胭脂玛瑙","绿榴石",
+        "亚马逊石", "高瓷", "粉色蛋白石", "沙弗莱石", "天河石", "碧玺", "紫水晶",        
+        "海蓝宝石", "绿柱石", "凸圆形宝石","琥珀", "青金石","石榴石", "琥珀",
+        "青金石", "藍寶石", "紅寶石","綠松石",  "沙弗萊石","鑲嵌紅寶石","祖母綠",
+        "珍珠母貝","縞瑪瑙","粉色歐泊","紅瑪瑙","胭脂瑪瑙","亞馬遜石","碧璽",
+        "海藍寶石","綠柱石","凸圓形寶石"
+    ],
+
+    "jp":[
+        "ラピスラズリ","こはく","カーネリアン","マラカイト",
+        "ブラックセラミック","ターコイズ","サファイア","アマゾナイト","ツァボライト",
+        "ルビー","ーントルマリン","ベリル","ガーネット","アクアマリン","アメジスト",
+        "マザーオブパールビ","エメラルド","ットカーネリアン","ハイセラム","マザーオブパール",
+        "オニキス","ピンクオパール","レッドアゲート","トルマリン","カボション"
+    ],
+    
+    "kr":[
+        "호박", "청금석","카넬리안","공작석","터키 옥","루비로","에메랄드",
+        "하이세람","비취","자개","오닉스","핑크 오팔","루비","사파이어",
+        "말라카이트","터키석","카넬리언","차보라이트","아마조나이트","카보숑",
+        "레드 애게이트","블랙 세라믹","토르말린","아메시스트","아쿠아마린","베릴","가넷"
+    ]
+    },
+
+    
+"metals": [
+        "Platinum","Rose Gold","Sterling Silver","White Gold","Yellow Gold",
+        "Gold","Silver","Or blanc","Or jaune","OR BEIGE","Or rose","BEIGEGOLD",
+        "Weißgold","Rotgold",
+        "白金","金","핑크 골드","화이트 골드","핑크 골드","로즈 골드","옐로우 골드",
+        "铂金","玫瑰金","纯银","黄金",
+        "ピンクゴールド","ホワイトゴールド"
+    ],
+"color":{
+        
+    "us": [
+    "Yellow",  "Red", "White", "Black", "Blue", "Green", "Pink", "Peach",
+    "Blanc", "Jaune"],
+
+    "ae": [
+    "Yellow",  "Red", "White", "Black", "Blue", "Green", "Pink", "Peach",
+    "Blanc", "Jaune"],
+
+    "au": [
+    "Yellow",  "Red", "White", "Black", "Blue", "Green", "Pink", "Peach",
+    "Blanc", "Jaune"],
+
+    "ch": [
+    "Yellow",  "Red", "White", "Black", "Blue", "Green", "Pink", "Peach",
+    "Blanc", "Jaune"],
+
+    "fr": [
+    "Yellow",  "Red", "White", "Black", "Blue", "Green", "Pink", "Peach",
+    "Blanc", "Jaune"],
+
+    "hk": [
+    "Yellow",  "Red", "White", "Black", "Blue", "Green", "Pink", "Peach",
+    "Blanc", "Jaune"],
+
+    "sg": [
+    "Yellow",  "Red", "White", "Black", "Blue", "Green", "Pink", "Peach",
+    "Blanc", "Jaune"],
+
+    "uk": [
+    "Yellow",  "Red", "White", "Black", "Blue", "Green", "Pink", "Peach",
+    "Blanc", "Jaune"],
+
+    "tw":[
+    "黃色", "玫瑰色", "紅色", "白色", "黑色", "藍色", "綠色", "粉紅色", "桃色",
+    "玫色"],
+
+    "cn":[
+    "黄色", "玫瑰色", "红色", "黑色", "蓝色", "绿色", "粉红色", "桃色",
+    "白色", "玫色"],
+
+    "jp":[
+    "黄色", "ローズ", "赤", "白", "黒", "青", "緑", "ピンク", "桃色",
+    "ブラン", "ジョーヌ", "ヴァイス", "ゲルプ", "ロート", "バラ色", "メイ", "ホワイト"],
+    
+    "kr":[
+    "노랑", "장미색", "빨강", "하양", "검정", "파랑", "초록", "분홍", "복숭아색",
+    "블랑", "조느", "바이스", "겔브", "로트", "메이", "화이트"]
+    }
+}

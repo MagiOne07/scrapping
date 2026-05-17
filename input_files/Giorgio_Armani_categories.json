@@ -1,0 +1,34 @@
+{
+    "us": [
+        "https://www.armani.com/en-us/giorgio-armani/woman/jewellery/",
+        "https://www.armani.com/en-us/giorgio-armani/man/accessories/jewelry/"
+    ],
+    "uk": [
+        "https://www.armani.com/en-gb/giorgio-armani/woman/jewellery/",
+        "https://www.armani.com/en-gb/giorgio-armani/man/accessories/jewellery/"
+    ],
+    "au": [
+        "https://www.armani.com/en-au/giorgio-armani/woman/jewellery/",
+        "https://www.armani.com/en-au/giorgio-armani/man/accessories/jewellery/"
+    ],
+    "hk": [
+        "https://www.armani.com/en-hk/giorgio-armani/woman/jewellery/",
+        "https://www.armani.com/en-hk/giorgio-armani/man/accessories/jewellery/"
+    ],
+    "fr": [
+        "https://www.armani.com/en-fr/giorgio-armani/woman/jewellery/",
+        "https://www.armani.com/en-fr/giorgio-armani/man/accessories/jewellery/"
+    ],
+    "ch": [
+        "https://www.armani.com/en-ch/giorgio-armani/woman/jewellery/",
+        "https://www.armani.com/en-ch/giorgio-armani/man/accessories/jewellery"
+    ],
+    "jp": [
+        "https://www.armani.com/ja-jp/giorgio-armani/woman/jewelry/",
+        "https://www.armani.com/ja-jp/giorgio-armani/man/accessories/jewelry/"
+    ],
+    "kr": [
+        "https://www.armani.com/ko-kr/giorgio-armani/woman/jewellery/",
+        "https://www.armani.com/ko-kr/giorgio-armani/man/accessories/jewelry/"
+    ]
+}

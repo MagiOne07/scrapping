@@ -1,0 +1,830 @@
+{"timestamp": "2025-07-04 21:41:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Initiating product listing crawl for brand 'bulgari' in the ch", "current_time": "2025-07-04 21:41:22"}
+{"timestamp": "2025-07-04 21:41:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Loading cookies and headers for platform 'bulgari' in region 'ch'..", "current_time": "2025-07-04 21:41:24"}
+{"timestamp": "2025-07-04 21:41:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Loading params for platform 'bulgari' in region 'ch'..", "current_time": "2025-07-04 21:41:24"}
+{"timestamp": "2025-07-04 21:42:07 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Saved 408 links to C:\\jewellery_latest\\luxury-brand-websites-crawler\\jewellery\\input_files\\listing\\bulgari_links_ch.json", "current_time": "2025-07-04 21:42:07"}
+{"timestamp": "2025-07-04 21:42:07 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Initiating Product Detail Page (PDP) crawler for 'bulgari' in the 'ch' region", "current_time": "2025-07-04 21:42:07"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:11"}
+{"timestamp": "2025-07-04 21:42:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:12"}
+{"timestamp": "2025-07-04 21:42:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:12"}
+{"timestamp": "2025-07-04 21:42:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:12"}
+{"timestamp": "2025-07-04 21:42:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:12"}
+{"timestamp": "2025-07-04 21:42:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:12"}
+{"timestamp": "2025-07-04 21:42:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:12"}
+{"timestamp": "2025-07-04 21:42:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:12"}
+{"timestamp": "2025-07-04 21:42:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:12"}
+{"timestamp": "2025-07-04 21:42:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:12"}
+{"timestamp": "2025-07-04 21:42:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:12"}
+{"timestamp": "2025-07-04 21:42:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:13"}
+{"timestamp": "2025-07-04 21:42:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:13"}
+{"timestamp": "2025-07-04 21:42:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:13"}
+{"timestamp": "2025-07-04 21:42:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:13"}
+{"timestamp": "2025-07-04 21:42:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:13"}
+{"timestamp": "2025-07-04 21:42:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:13"}
+{"timestamp": "2025-07-04 21:42:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:13"}
+{"timestamp": "2025-07-04 21:42:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:13"}
+{"timestamp": "2025-07-04 21:42:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:13"}
+{"timestamp": "2025-07-04 21:42:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:13"}
+{"timestamp": "2025-07-04 21:42:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:14"}
+{"timestamp": "2025-07-04 21:42:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:14"}
+{"timestamp": "2025-07-04 21:42:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:14"}
+{"timestamp": "2025-07-04 21:42:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:14"}
+{"timestamp": "2025-07-04 21:42:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:14"}
+{"timestamp": "2025-07-04 21:42:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:14"}
+{"timestamp": "2025-07-04 21:42:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:15"}
+{"timestamp": "2025-07-04 21:42:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:15"}
+{"timestamp": "2025-07-04 21:42:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:15"}
+{"timestamp": "2025-07-04 21:42:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:15"}
+{"timestamp": "2025-07-04 21:42:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:15"}
+{"timestamp": "2025-07-04 21:42:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:15"}
+{"timestamp": "2025-07-04 21:42:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:15"}
+{"timestamp": "2025-07-04 21:42:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:15"}
+{"timestamp": "2025-07-04 21:42:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:15"}
+{"timestamp": "2025-07-04 21:42:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:15"}
+{"timestamp": "2025-07-04 21:42:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:16"}
+{"timestamp": "2025-07-04 21:42:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:16"}
+{"timestamp": "2025-07-04 21:42:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:16"}
+{"timestamp": "2025-07-04 21:42:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:16"}
+{"timestamp": "2025-07-04 21:42:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:16"}
+{"timestamp": "2025-07-04 21:42:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:16"}
+{"timestamp": "2025-07-04 21:42:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:16"}
+{"timestamp": "2025-07-04 21:42:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:16"}
+{"timestamp": "2025-07-04 21:42:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:17"}
+{"timestamp": "2025-07-04 21:42:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:17"}
+{"timestamp": "2025-07-04 21:42:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:17"}
+{"timestamp": "2025-07-04 21:42:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:17"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:18"}
+{"timestamp": "2025-07-04 21:42:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:19"}
+{"timestamp": "2025-07-04 21:42:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:19"}
+{"timestamp": "2025-07-04 21:42:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:19"}
+{"timestamp": "2025-07-04 21:42:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:19"}
+{"timestamp": "2025-07-04 21:42:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:19"}
+{"timestamp": "2025-07-04 21:42:19 IST", "script_name": "bulgari", "region": "ch", "level": "WARNING", "message": "Expected string in clean_text, got <class 'NoneType'>. Returning empty string.", "current_time": "2025-07-04 21:42:19"}
+{"timestamp": "2025-07-04 21:42:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:19"}
+{"timestamp": "2025-07-04 21:42:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:19"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "WARNING", "message": "Expected string in clean_text, got <class 'NoneType'>. Returning empty string.", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:20"}
+{"timestamp": "2025-07-04 21:42:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:21"}
+{"timestamp": "2025-07-04 21:42:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:21"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:22"}
+{"timestamp": "2025-07-04 21:42:23 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:23"}
+{"timestamp": "2025-07-04 21:42:23 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:23"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:24"}
+{"timestamp": "2025-07-04 21:42:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:25"}
+{"timestamp": "2025-07-04 21:42:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:25"}
+{"timestamp": "2025-07-04 21:42:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:25"}
+{"timestamp": "2025-07-04 21:42:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:25"}
+{"timestamp": "2025-07-04 21:42:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:25"}
+{"timestamp": "2025-07-04 21:42:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:25"}
+{"timestamp": "2025-07-04 21:42:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:25"}
+{"timestamp": "2025-07-04 21:42:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:25"}
+{"timestamp": "2025-07-04 21:42:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:26"}
+{"timestamp": "2025-07-04 21:42:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:26"}
+{"timestamp": "2025-07-04 21:42:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:26"}
+{"timestamp": "2025-07-04 21:42:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:26"}
+{"timestamp": "2025-07-04 21:42:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:26"}
+{"timestamp": "2025-07-04 21:42:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:26"}
+{"timestamp": "2025-07-04 21:42:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:26"}
+{"timestamp": "2025-07-04 21:42:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:26"}
+{"timestamp": "2025-07-04 21:42:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:27"}
+{"timestamp": "2025-07-04 21:42:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:27"}
+{"timestamp": "2025-07-04 21:42:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:27"}
+{"timestamp": "2025-07-04 21:42:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:27"}
+{"timestamp": "2025-07-04 21:42:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:27"}
+{"timestamp": "2025-07-04 21:42:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:27"}
+{"timestamp": "2025-07-04 21:42:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:27"}
+{"timestamp": "2025-07-04 21:42:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:27"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:28"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:30"}
+{"timestamp": "2025-07-04 21:42:31 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:31"}
+{"timestamp": "2025-07-04 21:42:31 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:31"}
+{"timestamp": "2025-07-04 21:42:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:32"}
+{"timestamp": "2025-07-04 21:42:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:32"}
+{"timestamp": "2025-07-04 21:42:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:35"}
+{"timestamp": "2025-07-04 21:42:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:35"}
+{"timestamp": "2025-07-04 21:42:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:35"}
+{"timestamp": "2025-07-04 21:42:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:35"}
+{"timestamp": "2025-07-04 21:42:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:35"}
+{"timestamp": "2025-07-04 21:42:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:35"}
+{"timestamp": "2025-07-04 21:42:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:35"}
+{"timestamp": "2025-07-04 21:42:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:35"}
+{"timestamp": "2025-07-04 21:42:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:35"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:37"}
+{"timestamp": "2025-07-04 21:42:38 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:38"}
+{"timestamp": "2025-07-04 21:42:38 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:38"}
+{"timestamp": "2025-07-04 21:42:38 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:38"}
+{"timestamp": "2025-07-04 21:42:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:39"}
+{"timestamp": "2025-07-04 21:42:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:39"}
+{"timestamp": "2025-07-04 21:42:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:39"}
+{"timestamp": "2025-07-04 21:42:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:39"}
+{"timestamp": "2025-07-04 21:42:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:39"}
+{"timestamp": "2025-07-04 21:42:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:39"}
+{"timestamp": "2025-07-04 21:42:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:39"}
+{"timestamp": "2025-07-04 21:42:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:39"}
+{"timestamp": "2025-07-04 21:42:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:39"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:40"}
+{"timestamp": "2025-07-04 21:42:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:41"}
+{"timestamp": "2025-07-04 21:42:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:41"}
+{"timestamp": "2025-07-04 21:42:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:41"}
+{"timestamp": "2025-07-04 21:42:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:41"}
+{"timestamp": "2025-07-04 21:42:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:41"}
+{"timestamp": "2025-07-04 21:42:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:41"}
+{"timestamp": "2025-07-04 21:42:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:42"}
+{"timestamp": "2025-07-04 21:42:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:42"}
+{"timestamp": "2025-07-04 21:42:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:42"}
+{"timestamp": "2025-07-04 21:42:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:42"}
+{"timestamp": "2025-07-04 21:42:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:42"}
+{"timestamp": "2025-07-04 21:42:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:42"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:43"}
+{"timestamp": "2025-07-04 21:42:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:44"}
+{"timestamp": "2025-07-04 21:42:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:44"}
+{"timestamp": "2025-07-04 21:42:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:44"}
+{"timestamp": "2025-07-04 21:42:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:44"}
+{"timestamp": "2025-07-04 21:42:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:44"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:45"}
+{"timestamp": "2025-07-04 21:42:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:46"}
+{"timestamp": "2025-07-04 21:42:46 IST", "script_name": "bulgari", "region": "ch", "level": "WARNING", "message": "Expected string in clean_text, got <class 'NoneType'>. Returning empty string.", "current_time": "2025-07-04 21:42:46"}
+{"timestamp": "2025-07-04 21:42:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:46"}
+{"timestamp": "2025-07-04 21:42:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:46"}
+{"timestamp": "2025-07-04 21:42:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:46"}
+{"timestamp": "2025-07-04 21:42:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:46"}
+{"timestamp": "2025-07-04 21:42:46 IST", "script_name": "bulgari", "region": "ch", "level": "WARNING", "message": "Expected string in clean_text, got <class 'NoneType'>. Returning empty string.", "current_time": "2025-07-04 21:42:46"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:47"}
+{"timestamp": "2025-07-04 21:42:48 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:48"}
+{"timestamp": "2025-07-04 21:42:48 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:48"}
+{"timestamp": "2025-07-04 21:42:48 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:48"}
+{"timestamp": "2025-07-04 21:42:48 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:48"}
+{"timestamp": "2025-07-04 21:42:48 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:48"}
+{"timestamp": "2025-07-04 21:42:48 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:48"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:49"}
+{"timestamp": "2025-07-04 21:42:50 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:50"}
+{"timestamp": "2025-07-04 21:42:50 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:50"}
+{"timestamp": "2025-07-04 21:42:50 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:50"}
+{"timestamp": "2025-07-04 21:42:50 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:50"}
+{"timestamp": "2025-07-04 21:42:50 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:50"}
+{"timestamp": "2025-07-04 21:42:50 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:50"}
+{"timestamp": "2025-07-04 21:42:50 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:50"}
+{"timestamp": "2025-07-04 21:42:50 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:50"}
+{"timestamp": "2025-07-04 21:42:50 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:50"}
+{"timestamp": "2025-07-04 21:42:50 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:50"}
+{"timestamp": "2025-07-04 21:42:51 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:51"}
+{"timestamp": "2025-07-04 21:42:51 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:51"}
+{"timestamp": "2025-07-04 21:42:51 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:51"}
+{"timestamp": "2025-07-04 21:42:51 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:51"}
+{"timestamp": "2025-07-04 21:42:51 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:51"}
+{"timestamp": "2025-07-04 21:42:51 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:51"}
+{"timestamp": "2025-07-04 21:42:51 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:51"}
+{"timestamp": "2025-07-04 21:42:51 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:51"}
+{"timestamp": "2025-07-04 21:42:51 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:51"}
+{"timestamp": "2025-07-04 21:42:51 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:51"}
+{"timestamp": "2025-07-04 21:42:52 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:52"}
+{"timestamp": "2025-07-04 21:42:52 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:52"}
+{"timestamp": "2025-07-04 21:42:52 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:52"}
+{"timestamp": "2025-07-04 21:42:52 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:52"}
+{"timestamp": "2025-07-04 21:42:52 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:52"}
+{"timestamp": "2025-07-04 21:42:52 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:52"}
+{"timestamp": "2025-07-04 21:42:52 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:52"}
+{"timestamp": "2025-07-04 21:42:52 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:52"}
+{"timestamp": "2025-07-04 21:42:52 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:52"}
+{"timestamp": "2025-07-04 21:42:52 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:52"}
+{"timestamp": "2025-07-04 21:42:53 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:53"}
+{"timestamp": "2025-07-04 21:42:53 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:53"}
+{"timestamp": "2025-07-04 21:42:53 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:53"}
+{"timestamp": "2025-07-04 21:42:53 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:53"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "WARNING", "message": "Expected string in clean_text, got <class 'NoneType'>. Returning empty string.", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:54 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:54"}
+{"timestamp": "2025-07-04 21:42:55 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:55"}
+{"timestamp": "2025-07-04 21:42:55 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:55"}
+{"timestamp": "2025-07-04 21:42:55 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:55"}
+{"timestamp": "2025-07-04 21:42:55 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:55"}
+{"timestamp": "2025-07-04 21:42:55 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:55"}
+{"timestamp": "2025-07-04 21:42:55 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:55"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:56 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:56"}
+{"timestamp": "2025-07-04 21:42:57 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:57"}
+{"timestamp": "2025-07-04 21:42:57 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:57"}
+{"timestamp": "2025-07-04 21:42:57 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:57"}
+{"timestamp": "2025-07-04 21:42:57 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:57"}
+{"timestamp": "2025-07-04 21:42:57 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:57"}
+{"timestamp": "2025-07-04 21:42:58 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:58"}
+{"timestamp": "2025-07-04 21:42:58 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:58"}
+{"timestamp": "2025-07-04 21:42:58 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:58"}
+{"timestamp": "2025-07-04 21:42:58 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:58"}
+{"timestamp": "2025-07-04 21:42:58 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:58"}
+{"timestamp": "2025-07-04 21:42:58 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:58"}
+{"timestamp": "2025-07-04 21:42:59 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:59"}
+{"timestamp": "2025-07-04 21:42:59 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:59"}
+{"timestamp": "2025-07-04 21:42:59 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:59"}
+{"timestamp": "2025-07-04 21:42:59 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:59"}
+{"timestamp": "2025-07-04 21:42:59 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:59"}
+{"timestamp": "2025-07-04 21:42:59 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:59"}
+{"timestamp": "2025-07-04 21:42:59 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:42:59"}
+{"timestamp": "2025-07-04 21:42:59 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:42:59"}
+{"timestamp": "2025-07-04 21:43:00 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:00"}
+{"timestamp": "2025-07-04 21:43:00 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:00"}
+{"timestamp": "2025-07-04 21:43:00 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:00"}
+{"timestamp": "2025-07-04 21:43:00 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:00"}
+{"timestamp": "2025-07-04 21:43:00 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:00"}
+{"timestamp": "2025-07-04 21:43:00 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:00"}
+{"timestamp": "2025-07-04 21:43:00 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:00"}
+{"timestamp": "2025-07-04 21:43:00 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:00"}
+{"timestamp": "2025-07-04 21:43:00 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:00"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:01 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:01"}
+{"timestamp": "2025-07-04 21:43:02 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:02"}
+{"timestamp": "2025-07-04 21:43:02 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:02"}
+{"timestamp": "2025-07-04 21:43:02 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:02"}
+{"timestamp": "2025-07-04 21:43:02 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:02"}
+{"timestamp": "2025-07-04 21:43:02 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:02"}
+{"timestamp": "2025-07-04 21:43:02 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:02"}
+{"timestamp": "2025-07-04 21:43:02 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:02"}
+{"timestamp": "2025-07-04 21:43:02 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:02"}
+{"timestamp": "2025-07-04 21:43:02 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:02"}
+{"timestamp": "2025-07-04 21:43:02 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:02"}
+{"timestamp": "2025-07-04 21:43:03 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:03"}
+{"timestamp": "2025-07-04 21:43:03 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:03"}
+{"timestamp": "2025-07-04 21:43:03 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:03"}
+{"timestamp": "2025-07-04 21:43:03 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:03"}
+{"timestamp": "2025-07-04 21:43:03 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:03"}
+{"timestamp": "2025-07-04 21:43:03 IST", "script_name": "bulgari", "region": "ch", "level": "WARNING", "message": "Expected string in clean_text, got <class 'NoneType'>. Returning empty string.", "current_time": "2025-07-04 21:43:03"}
+{"timestamp": "2025-07-04 21:43:03 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:03"}
+{"timestamp": "2025-07-04 21:43:03 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:03"}
+{"timestamp": "2025-07-04 21:43:03 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:03"}
+{"timestamp": "2025-07-04 21:43:03 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:03"}
+{"timestamp": "2025-07-04 21:43:04 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:04"}
+{"timestamp": "2025-07-04 21:43:04 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:04"}
+{"timestamp": "2025-07-04 21:43:04 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:04"}
+{"timestamp": "2025-07-04 21:43:04 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:04"}
+{"timestamp": "2025-07-04 21:43:04 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:04"}
+{"timestamp": "2025-07-04 21:43:04 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:04"}
+{"timestamp": "2025-07-04 21:43:04 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:04"}
+{"timestamp": "2025-07-04 21:43:04 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:04"}
+{"timestamp": "2025-07-04 21:43:04 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:04"}
+{"timestamp": "2025-07-04 21:43:04 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:04"}
+{"timestamp": "2025-07-04 21:43:05 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:05"}
+{"timestamp": "2025-07-04 21:43:05 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:05"}
+{"timestamp": "2025-07-04 21:43:05 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:05"}
+{"timestamp": "2025-07-04 21:43:05 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:05"}
+{"timestamp": "2025-07-04 21:43:05 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:05"}
+{"timestamp": "2025-07-04 21:43:05 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:05"}
+{"timestamp": "2025-07-04 21:43:05 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:05"}
+{"timestamp": "2025-07-04 21:43:05 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:05"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:06 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:06"}
+{"timestamp": "2025-07-04 21:43:07 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:07"}
+{"timestamp": "2025-07-04 21:43:07 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:07"}
+{"timestamp": "2025-07-04 21:43:07 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:07"}
+{"timestamp": "2025-07-04 21:43:07 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:07"}
+{"timestamp": "2025-07-04 21:43:07 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:07"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:08 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:08"}
+{"timestamp": "2025-07-04 21:43:09 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:09"}
+{"timestamp": "2025-07-04 21:43:09 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:09"}
+{"timestamp": "2025-07-04 21:43:09 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:09"}
+{"timestamp": "2025-07-04 21:43:09 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:09"}
+{"timestamp": "2025-07-04 21:43:09 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:09"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:10 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:10"}
+{"timestamp": "2025-07-04 21:43:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:11"}
+{"timestamp": "2025-07-04 21:43:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:11"}
+{"timestamp": "2025-07-04 21:43:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:11"}
+{"timestamp": "2025-07-04 21:43:11 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:11"}
+{"timestamp": "2025-07-04 21:43:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:12"}
+{"timestamp": "2025-07-04 21:43:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:12"}
+{"timestamp": "2025-07-04 21:43:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:12"}
+{"timestamp": "2025-07-04 21:43:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:12"}
+{"timestamp": "2025-07-04 21:43:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:12"}
+{"timestamp": "2025-07-04 21:43:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:12"}
+{"timestamp": "2025-07-04 21:43:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:12"}
+{"timestamp": "2025-07-04 21:43:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:12"}
+{"timestamp": "2025-07-04 21:43:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:12"}
+{"timestamp": "2025-07-04 21:43:12 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:12"}
+{"timestamp": "2025-07-04 21:43:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:13"}
+{"timestamp": "2025-07-04 21:43:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:13"}
+{"timestamp": "2025-07-04 21:43:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:13"}
+{"timestamp": "2025-07-04 21:43:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:13"}
+{"timestamp": "2025-07-04 21:43:13 IST", "script_name": "bulgari", "region": "ch", "level": "WARNING", "message": "Expected string in clean_text, got <class 'NoneType'>. Returning empty string.", "current_time": "2025-07-04 21:43:13"}
+{"timestamp": "2025-07-04 21:43:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:13"}
+{"timestamp": "2025-07-04 21:43:13 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:13"}
+{"timestamp": "2025-07-04 21:43:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:14"}
+{"timestamp": "2025-07-04 21:43:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:14"}
+{"timestamp": "2025-07-04 21:43:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:14"}
+{"timestamp": "2025-07-04 21:43:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:14"}
+{"timestamp": "2025-07-04 21:43:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:14"}
+{"timestamp": "2025-07-04 21:43:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:14"}
+{"timestamp": "2025-07-04 21:43:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:14"}
+{"timestamp": "2025-07-04 21:43:14 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:14"}
+{"timestamp": "2025-07-04 21:43:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:15"}
+{"timestamp": "2025-07-04 21:43:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:15"}
+{"timestamp": "2025-07-04 21:43:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:15"}
+{"timestamp": "2025-07-04 21:43:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:15"}
+{"timestamp": "2025-07-04 21:43:15 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:15"}
+{"timestamp": "2025-07-04 21:43:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:16"}
+{"timestamp": "2025-07-04 21:43:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:16"}
+{"timestamp": "2025-07-04 21:43:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:16"}
+{"timestamp": "2025-07-04 21:43:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:16"}
+{"timestamp": "2025-07-04 21:43:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:16"}
+{"timestamp": "2025-07-04 21:43:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:16"}
+{"timestamp": "2025-07-04 21:43:16 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:16"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:17 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:17"}
+{"timestamp": "2025-07-04 21:43:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:18"}
+{"timestamp": "2025-07-04 21:43:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:18"}
+{"timestamp": "2025-07-04 21:43:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:18"}
+{"timestamp": "2025-07-04 21:43:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:18"}
+{"timestamp": "2025-07-04 21:43:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:18"}
+{"timestamp": "2025-07-04 21:43:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:18"}
+{"timestamp": "2025-07-04 21:43:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:18"}
+{"timestamp": "2025-07-04 21:43:18 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:18"}
+{"timestamp": "2025-07-04 21:43:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:19"}
+{"timestamp": "2025-07-04 21:43:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:19"}
+{"timestamp": "2025-07-04 21:43:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:19"}
+{"timestamp": "2025-07-04 21:43:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:19"}
+{"timestamp": "2025-07-04 21:43:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:19"}
+{"timestamp": "2025-07-04 21:43:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:19"}
+{"timestamp": "2025-07-04 21:43:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:19"}
+{"timestamp": "2025-07-04 21:43:19 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:19"}
+{"timestamp": "2025-07-04 21:43:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:20"}
+{"timestamp": "2025-07-04 21:43:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:20"}
+{"timestamp": "2025-07-04 21:43:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:20"}
+{"timestamp": "2025-07-04 21:43:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:20"}
+{"timestamp": "2025-07-04 21:43:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:20"}
+{"timestamp": "2025-07-04 21:43:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:20"}
+{"timestamp": "2025-07-04 21:43:20 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:20"}
+{"timestamp": "2025-07-04 21:43:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:21"}
+{"timestamp": "2025-07-04 21:43:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:21"}
+{"timestamp": "2025-07-04 21:43:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:21"}
+{"timestamp": "2025-07-04 21:43:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:21"}
+{"timestamp": "2025-07-04 21:43:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:21"}
+{"timestamp": "2025-07-04 21:43:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:21"}
+{"timestamp": "2025-07-04 21:43:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:21"}
+{"timestamp": "2025-07-04 21:43:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:21"}
+{"timestamp": "2025-07-04 21:43:21 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:21"}
+{"timestamp": "2025-07-04 21:43:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:22"}
+{"timestamp": "2025-07-04 21:43:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:22"}
+{"timestamp": "2025-07-04 21:43:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:22"}
+{"timestamp": "2025-07-04 21:43:22 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:22"}
+{"timestamp": "2025-07-04 21:43:23 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:23"}
+{"timestamp": "2025-07-04 21:43:23 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:23"}
+{"timestamp": "2025-07-04 21:43:23 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:23"}
+{"timestamp": "2025-07-04 21:43:23 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:23"}
+{"timestamp": "2025-07-04 21:43:23 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:23"}
+{"timestamp": "2025-07-04 21:43:23 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:23"}
+{"timestamp": "2025-07-04 21:43:23 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:23"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:24 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:24"}
+{"timestamp": "2025-07-04 21:43:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:25"}
+{"timestamp": "2025-07-04 21:43:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:25"}
+{"timestamp": "2025-07-04 21:43:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:25"}
+{"timestamp": "2025-07-04 21:43:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:25"}
+{"timestamp": "2025-07-04 21:43:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:25"}
+{"timestamp": "2025-07-04 21:43:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:25"}
+{"timestamp": "2025-07-04 21:43:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:25"}
+{"timestamp": "2025-07-04 21:43:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:25"}
+{"timestamp": "2025-07-04 21:43:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:25"}
+{"timestamp": "2025-07-04 21:43:25 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:25"}
+{"timestamp": "2025-07-04 21:43:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:26"}
+{"timestamp": "2025-07-04 21:43:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:26"}
+{"timestamp": "2025-07-04 21:43:26 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:26"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:27 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:27"}
+{"timestamp": "2025-07-04 21:43:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:28"}
+{"timestamp": "2025-07-04 21:43:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:28"}
+{"timestamp": "2025-07-04 21:43:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:28"}
+{"timestamp": "2025-07-04 21:43:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:28"}
+{"timestamp": "2025-07-04 21:43:28 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:28"}
+{"timestamp": "2025-07-04 21:43:29 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:29"}
+{"timestamp": "2025-07-04 21:43:29 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:29"}
+{"timestamp": "2025-07-04 21:43:29 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:29"}
+{"timestamp": "2025-07-04 21:43:29 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:29"}
+{"timestamp": "2025-07-04 21:43:29 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:29"}
+{"timestamp": "2025-07-04 21:43:29 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:29"}
+{"timestamp": "2025-07-04 21:43:29 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:29"}
+{"timestamp": "2025-07-04 21:43:29 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:29"}
+{"timestamp": "2025-07-04 21:43:29 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:29"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:30 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:30"}
+{"timestamp": "2025-07-04 21:43:31 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:31"}
+{"timestamp": "2025-07-04 21:43:31 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:31"}
+{"timestamp": "2025-07-04 21:43:31 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:31"}
+{"timestamp": "2025-07-04 21:43:31 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:31"}
+{"timestamp": "2025-07-04 21:43:31 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:31"}
+{"timestamp": "2025-07-04 21:43:31 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:31"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:32 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:32"}
+{"timestamp": "2025-07-04 21:43:33 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:33"}
+{"timestamp": "2025-07-04 21:43:33 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:33"}
+{"timestamp": "2025-07-04 21:43:33 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:33"}
+{"timestamp": "2025-07-04 21:43:33 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:33"}
+{"timestamp": "2025-07-04 21:43:33 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:33"}
+{"timestamp": "2025-07-04 21:43:33 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:33"}
+{"timestamp": "2025-07-04 21:43:33 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:33"}
+{"timestamp": "2025-07-04 21:43:33 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:33"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:34 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:34"}
+{"timestamp": "2025-07-04 21:43:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:35"}
+{"timestamp": "2025-07-04 21:43:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:35"}
+{"timestamp": "2025-07-04 21:43:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:35"}
+{"timestamp": "2025-07-04 21:43:35 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:35"}
+{"timestamp": "2025-07-04 21:43:36 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:36"}
+{"timestamp": "2025-07-04 21:43:36 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:36"}
+{"timestamp": "2025-07-04 21:43:36 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:36"}
+{"timestamp": "2025-07-04 21:43:36 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:36"}
+{"timestamp": "2025-07-04 21:43:36 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:36"}
+{"timestamp": "2025-07-04 21:43:36 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:36"}
+{"timestamp": "2025-07-04 21:43:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:37"}
+{"timestamp": "2025-07-04 21:43:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:37"}
+{"timestamp": "2025-07-04 21:43:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:37"}
+{"timestamp": "2025-07-04 21:43:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:37"}
+{"timestamp": "2025-07-04 21:43:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:37"}
+{"timestamp": "2025-07-04 21:43:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:37"}
+{"timestamp": "2025-07-04 21:43:37 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:37"}
+{"timestamp": "2025-07-04 21:43:38 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:38"}
+{"timestamp": "2025-07-04 21:43:38 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:38"}
+{"timestamp": "2025-07-04 21:43:38 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:38"}
+{"timestamp": "2025-07-04 21:43:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:39"}
+{"timestamp": "2025-07-04 21:43:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:39"}
+{"timestamp": "2025-07-04 21:43:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:39"}
+{"timestamp": "2025-07-04 21:43:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:39"}
+{"timestamp": "2025-07-04 21:43:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:39"}
+{"timestamp": "2025-07-04 21:43:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:39"}
+{"timestamp": "2025-07-04 21:43:39 IST", "script_name": "bulgari", "region": "ch", "level": "WARNING", "message": "Expected string in clean_text, got <class 'NoneType'>. Returning empty string.", "current_time": "2025-07-04 21:43:39"}
+{"timestamp": "2025-07-04 21:43:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:39"}
+{"timestamp": "2025-07-04 21:43:39 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:39"}
+{"timestamp": "2025-07-04 21:43:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:40"}
+{"timestamp": "2025-07-04 21:43:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:40"}
+{"timestamp": "2025-07-04 21:43:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:40"}
+{"timestamp": "2025-07-04 21:43:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:40"}
+{"timestamp": "2025-07-04 21:43:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:40"}
+{"timestamp": "2025-07-04 21:43:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:40"}
+{"timestamp": "2025-07-04 21:43:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:40"}
+{"timestamp": "2025-07-04 21:43:40 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:40"}
+{"timestamp": "2025-07-04 21:43:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:41"}
+{"timestamp": "2025-07-04 21:43:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:41"}
+{"timestamp": "2025-07-04 21:43:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:41"}
+{"timestamp": "2025-07-04 21:43:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:41"}
+{"timestamp": "2025-07-04 21:43:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:41"}
+{"timestamp": "2025-07-04 21:43:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:41"}
+{"timestamp": "2025-07-04 21:43:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:41"}
+{"timestamp": "2025-07-04 21:43:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:41"}
+{"timestamp": "2025-07-04 21:43:41 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:41"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:42 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:42"}
+{"timestamp": "2025-07-04 21:43:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:43"}
+{"timestamp": "2025-07-04 21:43:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:43"}
+{"timestamp": "2025-07-04 21:43:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:43"}
+{"timestamp": "2025-07-04 21:43:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:43"}
+{"timestamp": "2025-07-04 21:43:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:43"}
+{"timestamp": "2025-07-04 21:43:43 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:43"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:44 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:44"}
+{"timestamp": "2025-07-04 21:43:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:45"}
+{"timestamp": "2025-07-04 21:43:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:45"}
+{"timestamp": "2025-07-04 21:43:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:45"}
+{"timestamp": "2025-07-04 21:43:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:45"}
+{"timestamp": "2025-07-04 21:43:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:45"}
+{"timestamp": "2025-07-04 21:43:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:45"}
+{"timestamp": "2025-07-04 21:43:45 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:45"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:46 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:46"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:47 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:47"}
+{"timestamp": "2025-07-04 21:43:48 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Attempt 1: Status Code: 200", "current_time": "2025-07-04 21:43:48"}
+{"timestamp": "2025-07-04 21:43:48 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Product data parsed and added to queue. ", "current_time": "2025-07-04 21:43:48"}
+{"timestamp": "2025-07-04 21:43:49 IST", "script_name": "bulgari", "region": "ch", "level": "INFO", "message": "Data saved to C:\\jewellery_latest\\luxury-brand-websites-crawler\\jewellery\\output_files\\bulgari\\ch\\20250704\\bulgari_product_ch_20250704.xlsx and .json", "current_time": "2025-07-04 21:43:49"}

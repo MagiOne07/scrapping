@@ -1,0 +1,99 @@
+{
+    "us": [
+            {
+            "siteId": "US",
+            "refine": "cgid=241472",
+            "sort": "best-matches",
+            "locale": "en-US"
+            }
+    ],
+    "uk": [
+        {
+            "siteId": "GB",
+            "refine": "cgid=241472",
+            "sort": "best-matches",
+            "locale": "en-GB"
+            }
+    ],
+    "au": [
+        {
+            "siteId": "AU",
+            "refine": "cgid=241472",
+            "sort": "best-matches",
+            "locale": "en-AU"
+            }
+    ],
+    "sg": [
+        {
+            "siteId": "SG",
+            "refine": "cgid=241472",
+            "sort": "best-matches",
+            "locale": "en-SG"
+            }
+    ],
+    "hk": [
+        {
+            "siteId": "HK",
+            "refine": "cgid=241472",
+            "sort": "best-matches",
+            "locale": "en-hk"
+            }
+    ],
+    "ae": [
+        {
+            "siteId": "AE",
+            "refine": "cgid=241472",
+            "sort": "best-matches",
+            "locale": "en-AE"
+        }
+    ],
+    "fr": [
+        {
+            "siteId": "FR",
+            "refine": "cgid=241472",
+            "sort": "best-matches",
+            "locale": "fr-FR"
+        }
+    ],
+    "ch": [
+        {
+            "siteId": "GB",
+            "refine": "cgid=gifs-for-mom",
+            "sort": "best-matches",
+            "locale": "fr-ch"
+        }
+    ],
+    "cn": [
+        {
+            "siteId": "GB",
+            "refine": "cgid=gifs-for-mom",
+            "sort": "best-matches",
+            "locale": "fr-ch"
+        }
+    ],
+    "tw": [
+        {
+            "siteId": "GB",
+            "refine": "cgid=gifs-for-mom",
+            "sort": "best-matches",
+            "locale": "zh-tw"
+        }
+    ],
+    "jp": [
+        {
+            "siteId": "JP",
+            "refine": "cgid=241472",
+            "sort": "best-matches",
+            "locale": "ja-JP"
+        }
+    ],
+    "kr": [
+        {
+            "siteId": "KR",
+            "refine": "cgid=241472",
+            "sort": "best-matches",
+            "locale": "ko-KR"
+        }
+    ]
+}
+

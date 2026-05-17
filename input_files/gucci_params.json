@@ -1,0 +1,163 @@
+{
+  "us":[
+    {
+    "categoryCode": "jewelry-watches-silver-jewelry",
+    "show": "Page",
+    "page": "0"
+},
+    {
+    "categoryCode": "jewelry-watches-fine-jewelry",
+    "show": "Page",
+    "page": "0"
+}
+    ],
+  "ae":[
+    {
+    "categoryCode": "jewelry-watches-silver-jewelry",
+    "show": "Page",
+    "page": "0"
+},
+    {
+      "categoryCode": "jewelry-watches-fine-jewelry",
+      "show": "Page",
+      "page": "0"
+    }
+],
+  "uk":[
+    {
+    "categoryCode": "jewelry-watches-silver-jewelry",
+    "show": "Page",
+    "page": "0"
+},
+    {
+    "categoryCode": "jewelry-watches-fine-jewelry-women",
+    "show": "Page",
+    "page": "0"
+}
+  ],
+  "au":[
+    {
+    "categoryCode": "jewellery-watches-silver-jewellery-women",
+    "show": "Page",
+    "page": "0"
+}, {
+    "categoryCode": "jewelry-watches-fine-jewelry-women",
+    "show": "Page",
+    "page": "0"
+}
+    ],
+  "sg":[
+      {
+    "categoryCode": "silver-jewelry",
+    "show": "Page",
+    "page": "0"
+},{
+    "categoryCode": "gold-jewellery-c-fine-jewelry",
+    "show": "Page",
+    "page": "0"
+}
+
+  ],
+  "fr":[
+    {
+    "categoryCode": "jewelry-watches-silver-jewelry",
+    "show": "Page",
+    "page": "0"
+},
+    {
+    "categoryCode": "jewelry-watches-fine-jewelry",
+    "show": "Page",
+    "page": "0"
+}
+  ],
+  "ch":[
+    {
+    "categoryCode": "jewelry-watches-silver-jewelry",
+    "show": "Page",
+    "page": "0"
+},
+    {
+    "categoryCode": "jewelry-watches-fine-jewelry",
+    "show": "Page",
+    "page": "0"
+}
+  ],
+  "kr":[
+    {
+    "categoryCode": "jewelry-watches-silver-jewelry",
+    "show": "Page",
+    "page": "0"
+}
+
+  ],
+  "jp":[
+    {
+    "categoryCode": "jewelry-watches-silver-jewelry",
+    "show": "Page",
+    "page": "0"
+},
+  {
+    "categoryCode": "jewelry-watches-fine-jewelry",
+    "show": "Page",
+    "page": "0"
+}],
+  "cn":[
+  {
+    "operationName": "filteredProducts",
+            "variables": {
+                "page": {
+                    "size": 12,
+                    "offset": 0
+                },
+                "sort": {
+                    "field": "listTime",
+                    "order": "DESC"
+                },
+                "filter": {
+                    "operator": "AND",
+                    "conditions": [
+                        {
+                            "operator": "OR",
+                            "attrCode": "categoryList.code",
+                            "values": [
+                                "/zh/ca/jewelry-watches/silver-jewelry/silver-jewelry-for-women"
+                            ]
+                        }
+                    ]
+                }
+            },
+            "query": "query filteredProducts($page: Page!, $sort: Sort, $filter: Filter) {\n  filteredProducts(page: $page, sort: $sort, filter: $filter) {\n    total\n    products {\n      baseInfo {\n        spuCode\n        title\n        salePrice\n        style\n        categorys {\n          navFrontName\n          frontName\n          code\n          parentCode\n          businessCode\n          __typename\n        }\n        __typename\n      }\n      attribute {\n        spuItemAttrList {\n          code\n          name\n          subAttrList {\n            attrName\n            attrValue\n            __typename\n          }\n          __typename\n        }\n        __typename\n      }\n      labelList {\n        name\n        value\n        excludeValue\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}\n"
+        },
+    {
+    "operationName": "filteredProducts",
+    "variables": {
+        "page": {
+            "size": 12,
+            "offset": 0
+        },
+        "sort": {
+            "field": "listTime",
+            "order": "DESC"
+        },
+        "filter": {
+            "operator": "AND",
+            "conditions": [
+                {
+                    "operator": "OR",
+                    "attrCode": "categoryList.code",
+                    "values": [
+                        "/zh/ca/jewelry-watches/fine-jewelry/women"
+                    ]
+                },
+                {
+                    "operator": "OR",
+                    "attrCode": "navigation.code",
+                    "values": ["0-8-1-0"]
+                }
+            ]
+        }
+    },
+    "query": "query filteredProducts($page: Page!, $sort: Sort, $filter: Filter) {\n  filteredProducts(page: $page, sort: $sort, filter: $filter) {\n    total\n    products {\n      baseInfo {\n        spuCode\n        title\n        salePrice\n        style\n        categorys {\n          navFrontName\n          frontName\n          code\n          parentCode\n          businessCode\n          __typename\n        }\n        __typename\n      }\n      attribute {\n        spuItemAttrList {\n          code\n          name\n          subAttrList {\n            attrName\n            attrValue\n            __typename\n          }\n          __typename\n        }\n        __typename\n      }\n      labelList {\n        name\n        value\n        excludeValue\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}"
+}
+]
+}

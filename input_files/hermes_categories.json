@@ -1,0 +1,50 @@
+{
+    "us": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=us_en",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=us_en"
+    ],
+    "uk": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=uk_en",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=uk_en"
+    ],
+    "au": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=au_en",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=au_en"
+    ],
+    "sg": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=sg_en",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=sg_en"
+    ],
+    "hk": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=hk_en",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=hk_en"
+    ],
+    "ae": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=dh_en",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=dh_en"
+    ],
+    "fr": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=fr_fr",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=fr_fr"
+    ],
+    "ch": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=ch_fr",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=ch_fr"
+    ],
+    "cn": [
+        "https://bck.hermes.cn/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=cn_en",
+        "https://bck.hermes.cn/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=cn_en"
+    ],
+    "tw": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=tw_zh",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=tw_zh"
+    ],
+    "jp": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=jp_ja",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=jp_ja"
+    ],
+    "kr": [
+        "https://bck.hermes.com/products?category=BIJOUTERIEOR&sort=relevance&offset=0&pagesize=48&locale=kr_ko",
+        "https://bck.hermes.com/products?category=BIJOUTERIEARGENT&sort=relevance&offset=0&pagesize=48&locale=kr_ko"
+    ]
+}

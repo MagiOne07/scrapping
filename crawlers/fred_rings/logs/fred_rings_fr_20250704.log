@@ -1,0 +1,287 @@
+{"timestamp": "2025-07-04 18:13:56 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Initiating product listing crawl for brand 'fred_rings' in the fr", "current_time": "2025-07-04 18:13:56"}
+{"timestamp": "2025-07-04 18:13:57 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Loading cookies and headers for platform 'fred_rings' in region 'fr'..", "current_time": "2025-07-04 18:13:57"}
+{"timestamp": "2025-07-04 18:13:58 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Fetching page 1 for URL: https://www.fred.com/on/demandware.store/Sites-fredEuropeanWebsite-Site/fr-FR/Search-UpdateGrid?cgid=160&start=0&sz=40&selectedUrl=https://www.fred.com/on/demandware.store/Sites-fredEuropeanWebsite-Site/fr-FR/Search-UpdateGrid?cgid=160&start=0&sz=40", "current_time": "2025-07-04 18:13:58"}
+{"timestamp": "2025-07-04 18:13:59 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Received response with status: 200 for page 1", "current_time": "2025-07-04 18:13:59"}
+{"timestamp": "2025-07-04 18:13:59 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-04 18:13:59"}
+{"timestamp": "2025-07-04 18:13:59 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Found 40 product links.", "current_time": "2025-07-04 18:13:59"}
+{"timestamp": "2025-07-04 18:13:59 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Fetching page 2 for URL: https://www.fred.com/on/demandware.store/Sites-fredEuropeanWebsite-Site/fr-FR/Search-UpdateGrid?cgid=160&start=40&sz=40&selectedUrl=https://www.fred.com/on/demandware.store/Sites-fredEuropeanWebsite-Site/fr-FR/Search-UpdateGrid?cgid=160&start=40&sz=40", "current_time": "2025-07-04 18:13:59"}
+{"timestamp": "2025-07-04 18:14:00 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Received response with status: 200 for page 2", "current_time": "2025-07-04 18:14:00"}
+{"timestamp": "2025-07-04 18:14:00 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-04 18:14:00"}
+{"timestamp": "2025-07-04 18:14:00 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Found 40 product links.", "current_time": "2025-07-04 18:14:00"}
+{"timestamp": "2025-07-04 18:14:00 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Fetching page 3 for URL: https://www.fred.com/on/demandware.store/Sites-fredEuropeanWebsite-Site/fr-FR/Search-UpdateGrid?cgid=160&start=80&sz=40&selectedUrl=https://www.fred.com/on/demandware.store/Sites-fredEuropeanWebsite-Site/fr-FR/Search-UpdateGrid?cgid=160&start=80&sz=40", "current_time": "2025-07-04 18:14:00"}
+{"timestamp": "2025-07-04 18:14:00 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Received response with status: 200 for page 3", "current_time": "2025-07-04 18:14:00"}
+{"timestamp": "2025-07-04 18:14:00 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-04 18:14:00"}
+{"timestamp": "2025-07-04 18:14:00 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Found 40 product links.", "current_time": "2025-07-04 18:14:00"}
+{"timestamp": "2025-07-04 18:14:00 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Fetching page 4 for URL: https://www.fred.com/on/demandware.store/Sites-fredEuropeanWebsite-Site/fr-FR/Search-UpdateGrid?cgid=160&start=120&sz=40&selectedUrl=https://www.fred.com/on/demandware.store/Sites-fredEuropeanWebsite-Site/fr-FR/Search-UpdateGrid?cgid=160&start=120&sz=40", "current_time": "2025-07-04 18:14:00"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Received response with status: 200 for page 4", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Found 10 product links.", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Fetching page 5 for URL: https://www.fred.com/on/demandware.store/Sites-fredEuropeanWebsite-Site/fr-FR/Search-UpdateGrid?cgid=160&start=160&sz=40&selectedUrl=https://www.fred.com/on/demandware.store/Sites-fredEuropeanWebsite-Site/fr-FR/Search-UpdateGrid?cgid=160&start=160&sz=40", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Received response with status: 200 for page 5", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "WARNING", "message": "No product links found in response.", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "No next page found. Stopping.", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Scraping complete. Total links collected: 130", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Saved 130 links to C:\\jewellery_latest\\luxury-brand-websites-crawler\\jewellery\\input_files\\listing\\fred_rings_links_fr.json", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:01 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Initiating Product Detail Page (PDP) crawler for 'fred_rings' in the 'fr' region", "current_time": "2025-07-04 18:14:01"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:03 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:03"}
+{"timestamp": "2025-07-04 18:14:04 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:04"}
+{"timestamp": "2025-07-04 18:14:04 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:04"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:05 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:05"}
+{"timestamp": "2025-07-04 18:14:06 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:06"}
+{"timestamp": "2025-07-04 18:14:06 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:06"}
+{"timestamp": "2025-07-04 18:14:06 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:06"}
+{"timestamp": "2025-07-04 18:14:06 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:06"}
+{"timestamp": "2025-07-04 18:14:06 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:06"}
+{"timestamp": "2025-07-04 18:14:06 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:06"}
+{"timestamp": "2025-07-04 18:14:06 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:06"}
+{"timestamp": "2025-07-04 18:14:06 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:06"}
+{"timestamp": "2025-07-04 18:14:07 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:07"}
+{"timestamp": "2025-07-04 18:14:07 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:07"}
+{"timestamp": "2025-07-04 18:14:07 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:07"}
+{"timestamp": "2025-07-04 18:14:07 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:07"}
+{"timestamp": "2025-07-04 18:14:07 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:07"}
+{"timestamp": "2025-07-04 18:14:07 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:07"}
+{"timestamp": "2025-07-04 18:14:07 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:07"}
+{"timestamp": "2025-07-04 18:14:07 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:07"}
+{"timestamp": "2025-07-04 18:14:07 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:07"}
+{"timestamp": "2025-07-04 18:14:07 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:07"}
+{"timestamp": "2025-07-04 18:14:08 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:08"}
+{"timestamp": "2025-07-04 18:14:08 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:08"}
+{"timestamp": "2025-07-04 18:14:08 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:08"}
+{"timestamp": "2025-07-04 18:14:08 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:08"}
+{"timestamp": "2025-07-04 18:14:08 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:08"}
+{"timestamp": "2025-07-04 18:14:08 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:08"}
+{"timestamp": "2025-07-04 18:14:08 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:08"}
+{"timestamp": "2025-07-04 18:14:08 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:08"}
+{"timestamp": "2025-07-04 18:14:08 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:08"}
+{"timestamp": "2025-07-04 18:14:08 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:08"}
+{"timestamp": "2025-07-04 18:14:10 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:10"}
+{"timestamp": "2025-07-04 18:14:10 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:10"}
+{"timestamp": "2025-07-04 18:14:10 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:10"}
+{"timestamp": "2025-07-04 18:14:10 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:10"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:11 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:11"}
+{"timestamp": "2025-07-04 18:14:12 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:12"}
+{"timestamp": "2025-07-04 18:14:12 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:12"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:13 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:13"}
+{"timestamp": "2025-07-04 18:14:14 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:14"}
+{"timestamp": "2025-07-04 18:14:14 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:14"}
+{"timestamp": "2025-07-04 18:14:14 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:14"}
+{"timestamp": "2025-07-04 18:14:14 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:14"}
+{"timestamp": "2025-07-04 18:14:14 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:14"}
+{"timestamp": "2025-07-04 18:14:14 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:14"}
+{"timestamp": "2025-07-04 18:14:15 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:15"}
+{"timestamp": "2025-07-04 18:14:15 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:15"}
+{"timestamp": "2025-07-04 18:14:15 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:15"}
+{"timestamp": "2025-07-04 18:14:15 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:15"}
+{"timestamp": "2025-07-04 18:14:15 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:15"}
+{"timestamp": "2025-07-04 18:14:15 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:15"}
+{"timestamp": "2025-07-04 18:14:15 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:15"}
+{"timestamp": "2025-07-04 18:14:15 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:15"}
+{"timestamp": "2025-07-04 18:14:15 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:15"}
+{"timestamp": "2025-07-04 18:14:15 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:15"}
+{"timestamp": "2025-07-04 18:14:16 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:16"}
+{"timestamp": "2025-07-04 18:14:16 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:16"}
+{"timestamp": "2025-07-04 18:14:16 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:16"}
+{"timestamp": "2025-07-04 18:14:16 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:16"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:17 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:17"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:18 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:18"}
+{"timestamp": "2025-07-04 18:14:19 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:19"}
+{"timestamp": "2025-07-04 18:14:19 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:19"}
+{"timestamp": "2025-07-04 18:14:19 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:19"}
+{"timestamp": "2025-07-04 18:14:19 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:19"}
+{"timestamp": "2025-07-04 18:14:19 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:19"}
+{"timestamp": "2025-07-04 18:14:19 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:19"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:20 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:20"}
+{"timestamp": "2025-07-04 18:14:21 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:21"}
+{"timestamp": "2025-07-04 18:14:21 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:21"}
+{"timestamp": "2025-07-04 18:14:21 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:21"}
+{"timestamp": "2025-07-04 18:14:21 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:21"}
+{"timestamp": "2025-07-04 18:14:21 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:21"}
+{"timestamp": "2025-07-04 18:14:21 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:21"}
+{"timestamp": "2025-07-04 18:14:21 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:21"}
+{"timestamp": "2025-07-04 18:14:21 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:21"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:22 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:22"}
+{"timestamp": "2025-07-04 18:14:23 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:23"}
+{"timestamp": "2025-07-04 18:14:23 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:23"}
+{"timestamp": "2025-07-04 18:14:23 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:23"}
+{"timestamp": "2025-07-04 18:14:23 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:23"}
+{"timestamp": "2025-07-04 18:14:23 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:23"}
+{"timestamp": "2025-07-04 18:14:23 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:23"}
+{"timestamp": "2025-07-04 18:14:23 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:23"}
+{"timestamp": "2025-07-04 18:14:23 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:23"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:24 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:24"}
+{"timestamp": "2025-07-04 18:14:25 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:25"}
+{"timestamp": "2025-07-04 18:14:25 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:25"}
+{"timestamp": "2025-07-04 18:14:25 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:25"}
+{"timestamp": "2025-07-04 18:14:25 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:25"}
+{"timestamp": "2025-07-04 18:14:25 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:25"}
+{"timestamp": "2025-07-04 18:14:25 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:25"}
+{"timestamp": "2025-07-04 18:14:25 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:25"}
+{"timestamp": "2025-07-04 18:14:25 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:25"}
+{"timestamp": "2025-07-04 18:14:26 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:26"}
+{"timestamp": "2025-07-04 18:14:26 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:26"}
+{"timestamp": "2025-07-04 18:14:26 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:26"}
+{"timestamp": "2025-07-04 18:14:26 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:26"}
+{"timestamp": "2025-07-04 18:14:26 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:26"}
+{"timestamp": "2025-07-04 18:14:26 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:26"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:27 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:27"}
+{"timestamp": "2025-07-04 18:14:28 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:28"}
+{"timestamp": "2025-07-04 18:14:28 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:28"}
+{"timestamp": "2025-07-04 18:14:28 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:28"}
+{"timestamp": "2025-07-04 18:14:28 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:28"}
+{"timestamp": "2025-07-04 18:14:28 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:28"}
+{"timestamp": "2025-07-04 18:14:28 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:28"}
+{"timestamp": "2025-07-04 18:14:28 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:28"}
+{"timestamp": "2025-07-04 18:14:28 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:28"}
+{"timestamp": "2025-07-04 18:14:29 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:29"}
+{"timestamp": "2025-07-04 18:14:29 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:29"}
+{"timestamp": "2025-07-04 18:14:29 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:29"}
+{"timestamp": "2025-07-04 18:14:29 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:29"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:30 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:30"}
+{"timestamp": "2025-07-04 18:14:31 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:31"}
+{"timestamp": "2025-07-04 18:14:31 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:31"}
+{"timestamp": "2025-07-04 18:14:31 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:31"}
+{"timestamp": "2025-07-04 18:14:31 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:31"}
+{"timestamp": "2025-07-04 18:14:31 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:31"}
+{"timestamp": "2025-07-04 18:14:32 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:32"}
+{"timestamp": "2025-07-04 18:14:33 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data extractions started...", "current_time": "2025-07-04 18:14:33"}
+{"timestamp": "2025-07-04 18:14:33 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-04 18:14:33"}
+{"timestamp": "2025-07-04 18:14:33 IST", "script_name": "fred_rings", "region": "fr", "level": "INFO", "message": "Data saved to C:\\jewellery_latest\\luxury-brand-websites-crawler\\jewellery\\output_files\\fred_rings\\fr\\20250704\\fred_rings_product_fr_20250704.xlsx and .json", "current_time": "2025-07-04 18:14:33"}

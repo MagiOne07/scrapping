@@ -1,0 +1,4228 @@
+[
+    {
+        "date": "2025-07-16T20:47:48",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-pendant-necklace/2JC835_2DTO_F0118",
+        "product_name": "Prada Symbole pendant necklace",
+        "product_code": "2JC835_2DTO_F0118",
+        "price": "1290",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/2/2JC/2JC835/2DTOF0118/2JC835_2DTO_F0118_SLF.png",
+        "product_description_1": "Prada's iconic triangle logo transforms into a double pendant that decorates this chain necklace, creating a dynamic play of layering and texture. Iconic and essential in form, the triangle is the protagonist of a new line of jewelry made of 925 sterling silver. Product code: 2JC835_2DTO_F0118 925 sterling silver Palladium finish Triangle logo Lobster claw clasp Adjustable size Imported Width: 68cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:50",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-bracelet/1IB621_2C41_F0056",
+        "product_name": "Metal bracelet",
+        "product_code": "1IB621_2C41_F0056",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB621/2C41F0056/1IB621_2C41_F0056_SLF.jpg",
+        "product_description_1": "The simple yet elegant geometry of the iconic triangle logo gives shape to this minimalist and refined bracelet. Product code: 1IB621_2C41_F0056 Snap hook closure Metal triangle logo Imported Width: 17.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:51",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/plexiglas-and-metal-choker/1IC191_2HHW_F04KK",
+        "product_name": "Plexiglas and metal choker",
+        "product_code": "1IC191_2HHW_F04KK",
+        "price": "1020",
+        "currency": "USD",
+        "subcategory": "Choker",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Burnt Sienna"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "pearl": null
+            }
+        ],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC191/2HHWF04KK/1IC191_2HHW_F04KK_SLF.jpg",
+        "product_description_1": "This choker, an expression of bold, contemporary style, reinterprets the pearl necklace with oversized proportions that give the timeless accessory a new attitude. Product code: 1IC191_2HHW_F04KK Magnetic clasp Engraved logo on clasp Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:52",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-necklace/1IC075_2CO0_F0276",
+        "product_name": "Metal necklace",
+        "product_code": "1IC075_2CO0_F0276",
+        "price": "1520",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Steel Gray"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC075/2CO0F0276/1IC075_2CO0_F0276_SLF.jpg",
+        "product_description_1": "The iconic triangle, an emblem of Prada collections, comes in a precious version that enriches the design of this chain necklace with contemporary allure. Product code: 1IC075_2CO0_F0276 Lobster claw clasp Logo-engraved medallion Imported Height: 0.73cm Width: 45cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:53",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO204_2C7V_F03U2",
+        "product_name": "Metal earrings",
+        "product_code": "1IO204_2C7V_F03U2",
+        "price": "775",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Honey/Tortoiseshell"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO204/2C7VF03U2/1IO204_2C7V_F03U2_SLF.jpg",
+        "product_description_1": "These metal earrings exude timeless elegance with a sleek design adorned with the engraved logo. Product code: 1IO204_2C7V_F03U2 For pierced ears Engraved logo Imported Height: 3.05cm Width: 2.8cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:53",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-safety-pin-brooch/1IS112_2HGH_F0WHE",
+        "product_name": "Metal safety pin brooch",
+        "product_code": "1IS112_2HGH_F0WHE",
+        "price": "775",
+        "currency": "USD",
+        "subcategory": "Brooch",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Petal Pink/Lawn Green"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IS/1IS112/2HGHF0WHE/1IS112_2HGH_F0WHE_SLF.jpg",
+        "product_description_1": "This sleek metal safety pin brooch with contemporary touches is enriched by a woven cord detail. Product code: 1IS112_2HGH_F0WHE Metal triangle logo Imported Width: 8cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:55",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/silver-chain-necklace/2JCA92_2FGH_F0E5O",
+        "product_name": "Silver chain necklace",
+        "product_code": "2JCA92_2FGH_F0E5O",
+        "price": "2750",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Antiqued Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JC/2JCA92/2FGHF0E5O/2JCA92_2FGH_F0E5O_SLF.jpg",
+        "product_description_1": "This 925 sterling silver necklace defined by a chain design with flat links is embellished with the lettering logo engraved on the clasp. Product code: 2JCA92_2FGH_F0E5O 925 sterling silver Visible logo on clasp Box clasp Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:56",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/logo-jewels-ring/2JA204_2DTO_F0118",
+        "product_name": "Logo Jewels ring",
+        "product_code": "2JA204_2DTO_F0118",
+        "price": "525",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JA/2JA204/2DTOF0118/2JA204_2DTO_F0118_SLF.jpg",
+        "product_description_1": "Minimalist lines define this 925 sterling silver ring with a distinctive design embellished with the lettering logo. Product code: 2JA204_2DTO_F0118 925 Sterling silver Visible logo Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:57",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/silver-ring/2JA205_2DTO_F0118",
+        "product_name": "Silver ring",
+        "product_code": "2JA205_2DTO_F0118",
+        "price": "795",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JA/2JA205/2DTOF0118/2JA205_2DTO_F0118_SLF.jpg",
+        "product_description_1": "The emblematic Prada triangle in its simplest form defines this 925 sterling silver ring. The iconic, modern design is completed with the engraved lettering logo. Product code: 2JA205_2DTO_F0118 925 sterling silver Visible logo Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:58",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-necklace/1IC149_2C41_F0056",
+        "product_name": "Metal necklace",
+        "product_code": "1IC149_2C41_F0056",
+        "price": "695",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC149/2C41F0056/1IC149_2C41_F0056_SLF.jpg",
+        "product_description_1": "The triangle, an iconic signature of Prada collections, is subtly integrated into the delicate and romantic design of this necklace. Product code: 1IC149_2C41_F0056 Snap hook closure Metal triangle logo Imported Width: 45cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:58",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-necklace/1IC094_2CO5_F0056",
+        "product_name": "Metal necklace",
+        "product_code": "1IC094_2CO5_F0056",
+        "price": "850",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC094/2CO5F0056/1IC094_2CO5_F0056_SLF.jpg",
+        "product_description_1": "The iconic Prada accessory is reinterpreted in a new version, becoming the protagonist of this metal necklace, a modern and delicate interpretation of the brand's distinctive codes. Product code: 1IC094_2CO5_F0056 Lobster claw clasp Logo on medallion Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:59",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/saffiano-leather-bracelet/1IB351_053_F0002",
+        "product_name": "Saffiano leather bracelet",
+        "product_code": "1IB351_053_F0002",
+        "price": "525",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB351/053F0002/1IB351_053_F0002_SLF.jpg",
+        "product_description_1": "This elegant Saffiano leather bracelet decorated with a metal triangle logo charm stands out for its feminine design. Product code: 1IB351_053_F0002 Metal buckle closure Logo loop with enameled metal triangle charm Imported Height: 1cm Width: 1cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:47:59",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/crochet-earrings/1IO219_2C83_F061E",
+        "product_name": "Crochet earrings",
+        "product_code": "1IO219_2C83_F061E",
+        "price": "650",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Fabric"
+        ],
+        "color": [
+            "Chalk white/Navy Blue"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO219/2C83F061E/1IO219_2C83_F061E_SLF.jpg",
+        "product_description_1": "The combination of summery textures and simple geometric shapes defines the design of these earrings with refined, contemporary charm. Product code: 1IO219_2C83_F061E Pierced ears Visible engraved logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:01",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/braided-nappa-leather-bracelet/1IB573_2D1K_F0I33",
+        "product_name": "Braided nappa leather bracelet",
+        "product_code": "1IB573_2D1K_F0I33",
+        "price": "495",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Baltic Blue/White"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB573/2D1KF0I33/1IB573_2D1K_F0I33_SLF.jpg",
+        "product_description_1": "This slim braided nappa leather bracelet with contemporary style is embellished with the iconic enameled metal triangle logo. Product code: 1IB573_2D1K_F0I33 Metal screw clasp on the back Enameled metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:01",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/saffiano-leather-bracelet/2IB286_053_F0009",
+        "product_name": "Saffiano Leather Bracelet",
+        "product_code": "2IB286_053_F0009",
+        "price": "550",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "White"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2IB/2IB286/053F0009/2IB286_053_F0009_SLF.jpg",
+        "product_description_1": "This double bracelet made in leather has a double Prada logo. Product code: 2IB286_053_F0009 Push-lock clasp Metal triangle logo with enameled loop Imported Height: 0.8cm Width: 0.8cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:03",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-metal-ring/1IA016_2BA6_F0J05",
+        "product_name": "Enameled metal ring",
+        "product_code": "1IA016_2BA6_F0J05",
+        "price": "480",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Black/Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA016/2BA6F0J05/1IA016_2BA6_F0J05_SLF.jpg",
+        "product_description_1": "This metal band ring with a sleek, contemporary line is embellished with the lettering logo in a contrasting color that completes the accessory with an iconic note. Product code: 1IA016_2BA6_F0J05 Enameled logo Imported Height: 0.8cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:05",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-bracelet/1JB303_2DTO_F0118",
+        "product_name": "Prada Symbole bracelet",
+        "product_code": "1JB303_2DTO_F0118",
+        "price": "1220",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/1/1JB/1JB303/2DTOF0118/1JB303_2DTO_F0118_SLF.png",
+        "product_description_1": "Iconic and sleek, the triangle logo is the protagonist of a new line of jewelry made of 925 sterling silver that reinterprets punk influences in a modern way. Prada's historic symbol decorated with enamel defines this bracelet with a palladium finish. Product code: 1JB303_2DTO_F0118 925 sterling silver Enameled closure Palladium finish Visible logo Box clasp with push button Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:07",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/silver-chain-bracelet/2JB525_2DXK_F0118",
+        "product_name": "Silver chain bracelet",
+        "product_code": "2JB525_2DXK_F0118",
+        "price": "1220",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "XXS",
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JB/2JB525/2DXKF0118/2JB525_2DXK_F0118_SLF.jpg",
+        "product_description_1": "The emblematic Prada triangle enriches this chain bracelet characterized by its slim design in 925 sterling silver with palladium finish. Product code: 2JB525_2DXK_F0118 925 sterling silver Palladium finish Visible logo on triangle Clip clasp Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:07",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-pendant-earring/2JO750_2DSP_F0002",
+        "product_name": "Prada Symbole pendant earring",
+        "product_code": "2JO750_2DSP_F0002",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/2/2JO/2JO750/2DSPF0002/2JO750_2DSP_F0002_SLF.png",
+        "product_description_1": "Iconic and essential in form, the triangle logo is the protagonist of a new line of jewelry made of 925 sterling silver that reinterprets punk influences in a modern way. The historic symbol of Prada with an enamel finish defines this single earring. Product code: 2JO750_2DSP_F0002 925 sterling silver 925 sterling silver and enamel pendant Palladium finish Triangle logo For pierced ears Right ear Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:09",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-bracelet/1IB582_2C4D_F0056",
+        "product_name": "Metal bracelet",
+        "product_code": "1IB582_2C4D_F0056",
+        "price": "850",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB582/2C4DF0056/1IB582_2C4D_F0056_SLF.jpg",
+        "product_description_1": "This sleek, elegant metal bracelet with iconic details is animated by cut-outs that reproduce the unmistakable geometric shape of the Prada triangle. Product code: 1IB582_2C4D_F0056 Lobster claw clasp Logo-engraved medal Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:10",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-bracelet/1IB483_2CO0_F0276",
+        "product_name": "Metal bracelet",
+        "product_code": "1IB483_2CO0_F0276",
+        "price": "925",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Steel Gray"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB483/2CO0F0276/1IB483_2CO0_F0276_SLF.jpg",
+        "product_description_1": "The iconic triangle, the emblematic hallmark of Prada collections, is presented in the purity of its geometric shape in this metal bracelet characterized by the slim chain design. A harmonious combination of simple shapes and strong lines creates an elegant, contemporary accessory. Product code: 1IB483_2CO0_F0276 Lobster claw clasp Logo-engraved medallion Imported Height: 0.73cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:12",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO084_2CO0_F0056",
+        "product_name": "Metal earrings",
+        "product_code": "1IO084_2CO0_F0056",
+        "price": "650",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO084/2CO0F0056/1IO084_2CO0_F0056_SLF.jpg",
+        "product_description_1": "Clean, minimalist lines characterize these metal hoop earrings. The accessory with contemporary allure is embellished with the iconic triangle, the distinctive signature of Prada collections. Product code: 1IO084_2CO0_F0056 For pierced ears Engraved logo Imported Height: 4.6cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:12",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-ring/1IA017_2CO0_F0276",
+        "product_name": "Metal ring",
+        "product_code": "1IA017_2CO0_F0276",
+        "price": "460",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Steel Gray"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA017/2CO0F0276/1IA017_2CO0_F0276_SLF.jpg",
+        "product_description_1": "This elegant and contemporary metal ring has sleek, clean lines. Presented with a dynamic and conceptual design, the emblematic Prada triangle embellishes the accessory with an iconic and distinctive touch. Product code: 1IA017_2CO0_F0276 Engraved logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:14",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/single-earring-with-robot-jewels-pendant/2JO875_2B54_F0118",
+        "product_name": "Single earring with Robot Jewels pendant",
+        "product_code": "2JO875_2B54_F0118",
+        "price": "725",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JO/2JO875/2B54F0118/2JO875_2B54_F0118_SLF.jpg",
+        "product_description_1": "Prada presents a new series of enamel and 925 sterling silver jewelry that plays with the brand's iconic triangle. In this single earring, the geometric shape defines the pendant and is enhanced by details that create the robot's body. Product code: 2JO875_2B54_F0118 925 sterling silver with enamel Palladium finish Medallion with logo For pierced ears Imported Height: 3cm Width: 1.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:14",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-ring/2JAT66_2DSP_F0002",
+        "product_name": "Prada Symbole ring",
+        "product_code": "2JAT66_2DSP_F0002",
+        "price": "875",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/2/2JA/2JAT66/2DSPF0002/2JAT66_2DSP_F0002_SLF.png",
+        "product_description_1": "Iconic and sleek, the triangle logo is the star of a new line of 925 sterling silver jewelry that reinterprets punk influences in a modern way. Prada's historic symbol defines this ring with an enamel finish. Product code: 2JAT66_2DSP_F0002 925 sterling silver with enamel Palladium finish Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:16",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/braided-nappa-leather-bracelet/1IB383_2D1K_F0A7J",
+        "product_name": "Braided nappa leather bracelet",
+        "product_code": "1IB383_2D1K_F0A7J",
+        "price": "460",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Fiery Red/White"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB383/2D1KF0A7J/1IB383_2D1K_F0A7J_SLF.jpg",
+        "product_description_1": "This modern and sophisticated braided nappa leather bracelet is embellished with the enameled metal triangle logo, an emblematic signature of Prada collections. Product code: 1IB383_2D1K_F0A7J Braided workmanship Lobster claw clasp Enameled metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:17",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/saffiano-leather-and-metal-bracelet/1IB600_2C5D_F0002",
+        "product_name": "Saffiano leather and metal bracelet",
+        "product_code": "1IB600_2C5D_F0002",
+        "price": "1290",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB600/2C5DF0002/1IB600_2C5D_F0002_SLF.jpg",
+        "product_description_1": "This refined bangle combines the understated elegance of Saffiano with the sophistication of the floral detailing. The enameled metal triangle logo adds an iconic touch. Product code: 1IB600_2C5D_F0002 Enamelled metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:18",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO241_2HH0_F0RLQ",
+        "product_name": "Metal earrings",
+        "product_code": "1IO241_2HH0_F0RLQ",
+        "price": "650",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Steel/Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO241/2HH0F0RLQ/1IO241_2HH0_F0RLQ_SLF.jpg",
+        "product_description_1": "These metal earrings with a sleek, contemporary design are embellished with the iconic geometric shape of the triangle logo. Product code: 1IO241_2HH0_F0RLQ Pierced ears Metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:18",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-pendant-left-earring/1JO718_2DSP_F0009",
+        "product_name": "Prada Symbole pendant left earring",
+        "product_code": "1JO718_2DSP_F0009",
+        "price": "675",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "White"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1JO/1JO718/2DSPF0009/1JO718_2DSP_F0009_SLF.jpg",
+        "product_description_1": "Iconic and sleek, the triangle logo is the protagonist of a new line of jewelry made of 925 sterling silver that reinterprets punk influences in a modern way. Prada's historic symbol decorated with enamel defines this single earring. Product code: 1JO718_2DSP_F0009 925 sterling silver with enamel Palladium finish Visible logo For pierced ears Left ear Imported Height: 3.2cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:20",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-bracelet/1IB482_2CO0_F0056",
+        "product_name": "Metal bracelet",
+        "product_code": "1IB482_2CO0_F0056",
+        "price": "1120",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB482/2CO0F0056/1IB482_2CO0_F0056_SLF.jpg",
+        "product_description_1": "The iconic triangle, the emblematic hallmark of Prada collections, is presented in the purity of its geometric shape in this metal bracelet characterized by the chain design. A harmonious combination of simple shapes and strong lines creates an elegant, contemporary accessory. Product code: 1IB482_2CO0_F0056 Lobster claw clasp Logo-engraved medallion Imported Height: 1.4cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:21",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/silver-chain-necklace/2JCA96_2DXK_F0118",
+        "product_name": "Silver chain necklace",
+        "product_code": "2JCA96_2DXK_F0118",
+        "price": "2100",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JC/2JCA96/2DXKF0118/2JCA96_2DXK_F0118_SLF.jpg",
+        "product_description_1": "Strong lines define this silver necklace with palladium finish characterized by a modern chain design. The item is completed with the lettering logo engraved on the iconic triangle. Product code: 2JCA96_2DXK_F0118 925 sterling silver Visible logo on triangle Lobster claw clasp Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:22",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/braided-nappa-leather-bracelet/1IB573_2D1K_F0A7J",
+        "product_name": "Braided nappa leather bracelet",
+        "product_code": "1IB573_2D1K_F0A7J",
+        "price": "495",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Fiery Red/White"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB573/2D1KF0A7J/1IB573_2D1K_F0A7J_SLF.jpg",
+        "product_description_1": "This slim braided nappa leather bracelet with contemporary style is embellished with the iconic enameled metal triangle logo. Product code: 1IB573_2D1K_F0A7J Metal screw clasp on the back Enameled metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:23",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO241_2HH0_F0BSU",
+        "product_name": "Metal earrings",
+        "product_code": "1IO241_2HH0_F0BSU",
+        "price": "650",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold/Steel"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO241/2HH0F0BSU/1IO241_2HH0_F0BSU_SLF.jpg",
+        "product_description_1": "These metal earrings with a sleek, contemporary design are embellished with the iconic geometric shape of the triangle logo. Product code: 1IO241_2HH0_F0BSU Pierced ears Metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:26",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/leather-bracelet/1IB531_ASK_F03CW",
+        "product_name": "Leather bracelet",
+        "product_code": "1IB531_ASK_F03CW",
+        "price": "495",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Caramel"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB531/ASKF03CW/1IB531_ASK_F03CW_SLF.jpg",
+        "product_description_1": "This leather bracelet has a sleek and sophisticated design with contemporary charm. Product code: 1IB531_ASK_F03CW Metal buckle closure Logo-engraved buckle Imported Height: 1.2cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:26",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-bracelet/1IB483_2CO0_F0056",
+        "product_name": "Metal bracelet",
+        "product_code": "1IB483_2CO0_F0056",
+        "price": "925",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB483/2CO0F0056/1IB483_2CO0_F0056_SLF.jpg",
+        "product_description_1": "The iconic triangle, the emblematic hallmark of Prada collections, is presented in the purity of its geometric shape in this metal bracelet characterized by the slim chain design. A harmonious combination of simple shapes and strong lines creates an elegant, contemporary accessory. Product code: 1IB483_2CO0_F0056 Lobster claw clasp Logo-engraved medallion Imported Height: 0.73cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:26",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/crystal-logo-jewels-bracelet/2JB355_2DZ5_F0118",
+        "product_name": "Crystal Logo Jewels bracelet",
+        "product_code": "2JB355_2DZ5_F0118",
+        "price": "3250",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "zircon": null
+            }
+        ],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JB/2JB355/2DZ5F0118/2JB355_2DZ5_F0118_SLF.jpg",
+        "product_description_1": "This bracelet illuminated by zircons combines the sleek line of the chain with box clasp decorated with the refined lettering logo. This modern, precious jewel is made of 925 sterling silver with a palladium finish. Product code: 2JB355_2DZ5_F0118 925 sterling silver with zircons Palladium finish Visible logo on clasp Box clasp Different sizes Imported Height: 1.7cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:27",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/plexiglas-bracelet/1IB562_2CL2_F03U2",
+        "product_name": "Plexiglas bracelet",
+        "product_code": "1IB562_2CL2_F03U2",
+        "price": "875",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Honey/Tortoiseshell"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB562/2CL2F03U2/1IB562_2CL2_F03U2_SLF.jpg",
+        "product_description_1": "This bracelet with refined, contemporary allure features a chain design enhanced by a refined tortoiseshell motif and decorated with the lettering logo. Product code: 1IB562_2CL2_F03U2 Interlocking clasp Engraved logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:27",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/crystal-logo-jewels-right-earring/1JO778_2DZ5_F0T7O",
+        "product_name": "Crystal Logo Jewels right earring",
+        "product_code": "1JO778_2DZ5_F0T7O",
+        "price": "825",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Crystal"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "zircon": null
+            }
+        ],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1JO/1JO778/2DZ5F0T7O/1JO778_2DZ5_F0T7O_SLF.jpg",
+        "product_description_1": "The triangle illuminated with zircons defines this clip earring and is combined with the refined lettering logo. The iconic and sleek geometric detail is the protagonist of a jewelry line made of 925 sterling silver. Product code: 1JO778_2DZ5_F0T7O 925 sterling silver with zircons Palladium finish Visible logo Clip earring Right ear Imported Height: 1.8cm Width: 3.08cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:30",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/left-earring-with-robot-jewels-pendant/2JO876_2B54_F0118",
+        "product_name": "Left earring with Robot Jewels pendant",
+        "product_code": "2JO876_2B54_F0118",
+        "price": "725",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JO/2JO876/2B54F0118/2JO876_2B54_F0118_SLF.jpg",
+        "product_description_1": "Prada presents a new series of enamel and 925 sterling silver jewelry that plays with the brand's iconic triangle. In this single earring, the geometric shape defines the pendant and is enhanced by details that create the robot's body. Product code: 2JO876_2B54_F0118 925 sterling silver with enamel Palladium finish Logo lasered on the back -- For pierced ears Left ear lobe Imported Height: 6.18cm Width: 3cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:31",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO148_2C41_F0056",
+        "product_name": "Metal earrings",
+        "product_code": "1IO148_2C41_F0056",
+        "price": "750",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO148/2C41F0056/1IO148_2C41_F0056_SLF.jpg",
+        "product_description_1": "These metal earrings with sleek lines and iconic details are a new interpretation of a universal symbol. Product code: 1IO148_2C41_F0056 For pierced ears Metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:31",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-ring/1IA007_2BA6_F0J05",
+        "product_name": "Metal ring",
+        "product_code": "1IA007_2BA6_F0J05",
+        "price": "575",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Black/Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA007/2BA6F0J05/1IA007_2BA6_F0J05_SLF.jpg",
+        "product_description_1": "This enameled metal band ring with a sleek, contemporary line is decorated with the lettering logo in a contrasting color that completes the accessory with an iconic note. Product code: 1IA007_2BA6_F0J05 Enameled metal logo Imported Height: 1.2cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:32",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/silver-chain-necklace/2JCA97_2DXK_F0118",
+        "product_name": "Silver chain necklace",
+        "product_code": "2JCA97_2DXK_F0118",
+        "price": "2450",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JC/2JCA97/2DXKF0118/2JCA97_2DXK_F0118_SLF.jpg",
+        "product_description_1": "Strong lines define this silver necklace with palladium finish characterized by a modern chain design with flat links. The necklace is completed by the lettering logo engraved on the clasp Product code: 2JCA97_2DXK_F0118 925 sterling silver Visible logo on clasp Box clasp Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:33",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-bracelet/1IB620_2C41_F0056",
+        "product_name": "Metal bracelet",
+        "product_code": "1IB620_2C41_F0056",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB620/2C41F0056/1IB620_2C41_F0056_SLF.jpg",
+        "product_description_1": "This delicate metal bracelet expresses refined elegance with its sleek and modern design. Product code: 1IB620_2C41_F0056 Snap hook closure Metal triangle logo Imported Width: 17.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:33",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-metal-earrings/1IO165_2AR3_F065Y",
+        "product_name": "Enameled metal earrings",
+        "product_code": "1IO165_2AR3_F065Y",
+        "price": "895",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Sunny Yellow"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO165/2AR3F065Y/1IO165_2AR3_F065Y_SLF.jpg",
+        "product_description_1": "The delicate and timeless beauty of flowers inspires the elegant design of these enameled metal earrings. The iconic logo, subtly integrated into the design, adds an iconic touch. Product code: 1IO165_2AR3_F065Y For pierced ears Engraved logo Imported Height: 1.6cm Width: 2cm Length: 1.94cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:35",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-metal-ring/1IA008_2CO2_F03NU",
+        "product_name": "Enameled metal ring",
+        "product_code": "1IA008_2CO2_F03NU",
+        "price": "750",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "White/Petalwood"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA008/2CO2F03NU/1IA008_2CO2_F03NU_SLF.jpg",
+        "product_description_1": "The iconic triangle, the distinctive signature of Prada collections, is transformed into a geometric pattern that embellishes this enameled metal ring. The accessory with sleek, contemporary lines is decorated with the lettering logo that completes the band style with an iconic note. Product code: 1IA008_2CO2_F03NU Enameled logo Imported Height: 1.52cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:36",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO205_2C41_F0056",
+        "product_name": "Metal earrings",
+        "product_code": "1IO205_2C41_F0056",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO205/2C41F0056/1IO205_2C41_F0056_SLF.jpg",
+        "product_description_1": "These elegant metal earrings with iconic details are defined by the sleek and contemporary geometric shape of the emblematic Prada triangle logo. Product code: 1IO205_2C41_F0056 For pierced ears--Metal triangle logo Imported Height: 1.45cm Width: 2.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:36",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-and-plexiglas-earrings/1IO239_2HHW_F0BI7",
+        "product_name": "Metal and Plexiglas earrings",
+        "product_code": "1IO239_2HHW_F0BI7",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Petal Pink/Steel Gray"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO239/2HHWF0BI7/1IO239_2HHW_F0BI7_SLF.jpg",
+        "product_description_1": "These metal and Plexiglas earrings with a sleek, contemporary design are embellished with the iconic geometric shape of the triangle logo. Product code: 1IO239_2HHW_F0BI7 Pierced ears Metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:37",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-metal-bracelet/1IB846_2CO2_F03NU",
+        "product_name": "Enameled metal bracelet",
+        "product_code": "1IB846_2CO2_F03NU",
+        "price": "925",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "White/Petalwood"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB846/2CO2F03NU/1IB846_2CO2_F03NU_SLF.jpg",
+        "product_description_1": "The iconic triangle, the distinctive signature of Prada collections, is transformed into a geometric pattern that embellishes this enameled metal bracelet. The accessory with sleek, contemporary lines is decorated with the lettering logo that completes the bangle design with an iconic note. Product code: 1IB846_2CO2_F03NU Enameled logo Imported Height: 1.1cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:40",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-single-left-earring/1JO722_2DSP_F0002",
+        "product_name": "Prada Symbole single left earring",
+        "product_code": "1JO722_2DSP_F0002",
+        "price": "675",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1JO/1JO722/2DSPF0002/1JO722_2DSP_F0002_SLF.jpg",
+        "product_description_1": "Prada's historic symbol decorated with enamel defines this single earring worn on the left. Iconic and sleek, the triangle logo is the protagonist of a new line of jewelry made of 925 sterling silver that reinterprets punk influences in a modern way. Product code: 1JO722_2DSP_F0002 925 sterling silver with enamel Palladium finish Visible logo Clip back earring Left ear Imported Width: 3.2cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:40",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-safety-pin-brooch/1IS112_2HGH_F0ZVS",
+        "product_name": "Metal safety pin brooch",
+        "product_code": "1IS112_2HGH_F0ZVS",
+        "price": "775",
+        "currency": "USD",
+        "subcategory": "Brooch",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Orange/Caramel"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IS/1IS112/2HGHF0ZVS/1IS112_2HGH_F0ZVS_SLF.jpg",
+        "product_description_1": "This sleek metal safety pin brooch with contemporary touches is enriched by a woven cord detail. Product code: 1IS112_2HGH_F0ZVS Metal triangle logo Imported Width: 8cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:41",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-metal-ring/1IA009_2CO2_F0TTY",
+        "product_name": "Enameled metal ring",
+        "product_code": "1IA009_2CO2_F0TTY",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Black/White"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA009/2CO2F0TTY/1IA009_2CO2_F0TTY_SLF.jpg",
+        "product_description_1": "The iconic triangle, the distinctive signature of Prada collections, is transformed into a geometric pattern that embellishes this enameled metal ring. The accessory with sleek, contemporary lines is decorated with the lettering logo that completes the band style with an iconic note. Product code: 1IA009_2CO2_F0TTY Enameled logo Imported Height: 0.85cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:42",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-necklace/1IC130_2C4D_F0056",
+        "product_name": "Metal necklace",
+        "product_code": "1IC130_2C4D_F0056",
+        "price": "1520",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC130/2C4DF0056/1IC130_2C4D_F0056_SLF.jpg",
+        "product_description_1": "This sleek, elegant metal necklace with iconic details is animated by cut-outs that reproduce the unmistakable geometric shape of the Prada triangle. Product code: 1IC130_2C4D_F0056 Lobster claw clasp Logo-engraved medal Imported Width: 46cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:43",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-necklace/1IC092_2CO5_F0056",
+        "product_name": "Metal necklace",
+        "product_code": "1IC092_2CO5_F0056",
+        "price": "850",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC092/2CO5F0056/1IC092_2CO5_F0056_SLF.jpg",
+        "product_description_1": "The iconic Prada accessory is reinterpreted in a new version, becoming the protagonist of this metal necklace, a modern and delicate interpretation of the brand's distinctive codes. Product code: 1IC092_2CO5_F0056 Lobster claw clasp Logo on medallion Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:44",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-silver-ring/2JA201_2DSP_F0002",
+        "product_name": "Enameled silver ring",
+        "product_code": "2JA201_2DSP_F0002",
+        "price": "850",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JA/2JA201/2DSPF0002/2JA201_2DSP_F0002_SLF.jpg",
+        "product_description_1": "The geometric shape of Prada's triangle logo defines this 925 sterling silver ring with a modernist design. Product code: 2JA201_2DSP_F0002 Enameled 925 sterling silver Visible logo on triangle Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:46",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO206_2C41_F0056",
+        "product_name": "Metal earrings",
+        "product_code": "1IO206_2C41_F0056",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO206/2C41F0056/1IO206_2C41_F0056_SLF.jpg",
+        "product_description_1": "These sleek, elegant earrings with iconic details have a geometric design embellished with the triangle logo. Product code: 1IO206_2C41_F0056 For pierced ears Metal triangle logo Imported Height: 2.35cm Width: 2.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:48",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO227_2HHR_F04IC",
+        "product_name": "Metal earrings",
+        "product_code": "1IO227_2HHR_F04IC",
+        "price": "975",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Cornflower Blue/Bronze"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO227/2HHRF04IC/1IO227_2HHR_F04IC_SLF.jpg",
+        "product_description_1": "Retro influences and modernist details are combined in the design of these sophisticated earrings with an irregular shape. Product code: 1IO227_2HHR_F04IC Pierced ears Imported Height: 9.52cm Width: 2cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:49",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-silver-ring/2JA203_2DSP_F0002",
+        "product_name": "Enameled silver ring",
+        "product_code": "2JA203_2DSP_F0002",
+        "price": "575",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JA/2JA203/2DSPF0002/2JA203_2DSP_F0002_SLF.jpg",
+        "product_description_1": "This enameled 925 sterling silver ring with sleek, sophisticated lines is enriched with the distinctive lettering logo. Product code: 2JA203_2DSP_F0002 Enameled 925 sterling silver Visible logo Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:49",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-necklace/1IC093_2CO5_F0056",
+        "product_name": "Metal necklace",
+        "product_code": "1IC093_2CO5_F0056",
+        "price": "850",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC093/2CO5F0056/1IC093_2CO5_F0056_SLF.jpg",
+        "product_description_1": "The iconic Prada accessory is reinterpreted in a new version, becoming the protagonist of this metal necklace, a modern and delicate interpretation of the brand's distinctive codes. Product code: 1IC093_2CO5_F0056 Lobster claw clasp Logo on medallion Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:51",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO227_2HHR_F04IF",
+        "product_name": "Metal earrings",
+        "product_code": "1IO227_2HHR_F04IF",
+        "price": "975",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Bottle Green/Pewter"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO227/2HHRF04IF/1IO227_2HHR_F04IF_SLF.jpg",
+        "product_description_1": "Retro influences and modernist details are combined in the design of these sophisticated earrings with an irregular shape. Product code: 1IO227_2HHR_F04IF Pierced ears Imported Height: 9.52cm Width: 2cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:51",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/saffiano-leather-bracelet/1IB533_053_F0002",
+        "product_name": "Saffiano leather bracelet",
+        "product_code": "1IB533_053_F0002",
+        "price": "495",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB533/053F0002/1IB533_053_F0002_SLF.jpg",
+        "product_description_1": "The distinctive texture of Saffiano leather, an emblematic material of Prada collections, enriches this bracelet with a modern and sophisticated design. Product code: 1IB533_053_F0002 Metal buckle closure Enameled metal triangle logo Imported Height: 1.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:51",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/braided-cord-bracelet/1IB642_2C82_F0ZVS",
+        "product_name": "Braided cord bracelet",
+        "product_code": "1IB642_2C82_F0ZVS",
+        "price": "775",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Fabric"
+        ],
+        "color": [
+            "Orange/Caramel"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB642/2C82F0ZVS/1IB642_2C82_F0ZVS_SLF.jpg",
+        "product_description_1": "Colorful braiding defines the raised floral motif that animates this cord bracelet embellished with the iconic enameled metal triangle logo. Product code: 1IB642_2C82_F0ZVS Crochet-effect braid Lobster claw clasp Enameled metal triangle logo Imported Height: 1.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:52",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-ring/1IA038_2C41_F0056",
+        "product_name": "Metal ring",
+        "product_code": "1IA038_2C41_F0056",
+        "price": "460",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA038/2C41F0056/1IA038_2C41_F0056_SLF.jpg",
+        "product_description_1": "This delicate metal ring expresses refined elegance with its sleek and modern design. Product code: 1IA038_2C41_F0056 Engraved logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:54",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/nappa-leather-bracelet/1IB522_038_F0009",
+        "product_name": "Nappa leather bracelet",
+        "product_code": "1IB522_038_F0009",
+        "price": "460",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "White"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB522/038F0009/1IB522_038_F0009_SLF.jpg",
+        "product_description_1": "This bracelet made of nappa leather combines essential geometric shapes in a dynamic and modern design. The accessory is embellished with the enameled metal lettering logo. Product code: 1IB522_038_F0009 Enameled metal lettering logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:54",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-chain-ring/1IA044_2C41_F0056",
+        "product_name": "Metal chain ring",
+        "product_code": "1IA044_2C41_F0056",
+        "price": "460",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA044/2C41F0056/1IA044_2C41_F0056_SLF.jpg",
+        "product_description_1": "This delicate metal ring expresses refined elegance with its sleek and modern design. Product code: 1IA044_2C41_F0056 Engraved logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:54",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-bracelet/1IB623_2C41_F0056",
+        "product_name": "Metal bracelet",
+        "product_code": "1IB623_2C41_F0056",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB623/2C41F0056/1IB623_2C41_F0056_SLF.jpg",
+        "product_description_1": "The heart, a universal symbol, is reinterpreted with a sleek, modern design that enriches this metal bracelet completed with different interpretations of the iconic triangle logo. Product code: 1IB623_2C41_F0056 Lobster claw clasp Metal triangle logo Imported Width: 17.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:55",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO178_2C41_F0056",
+        "product_name": "Metal earrings",
+        "product_code": "1IO178_2C41_F0056",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO178/2C41F0056/1IO178_2C41_F0056_SLF.jpg",
+        "product_description_1": "These metal earrings, adorned with the iconic triangle logo, embody understated sophistication with their clean lines and refined details. Product code: 1IO178_2C41_F0056 For pierced ears Metal triangle logo Imported Height: 2.5cm Width: 2.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:58",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/crystal-logo-jewels-left-earring/1JO766_2DZ5_F0T7O",
+        "product_name": "Crystal Logo Jewels left earring",
+        "product_code": "1JO766_2DZ5_F0T7O",
+        "price": "950",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Crystal"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "zircon": null
+            }
+        ],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/1/1JO/1JO766/2DZ5F0T7O/1JO766_2DZ5_F0T7O_SLF.png",
+        "product_description_1": "Prada plays with its most iconic shape, the triangle, which results in precious new details. The geometric logo illuminated with zircons defines the pendant of this single earring made of 925 sterling silver with a palladium finish. Product code: 1JO766_2DZ5_F0T7O 925 sterling silver with zircons Palladium finish Visible triangle logo Clip earring Left ear Imported Width: 4.23cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:48:58",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-ring/1IA040_2C41_F0056",
+        "product_name": "Metal ring",
+        "product_code": "1IA040_2C41_F0056",
+        "price": "480",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA040/2C41F0056/1IA040_2C41_F0056_SLF.jpg",
+        "product_description_1": "This delicate metal ring expresses refined elegance with its sleek and modern design, adorned with the iconic triangle logo. Product code: 1IA040_2C41_F0056 Metal triangle logo Imported Height: 2.18cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:00",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-pendant-earring/2JO751_2DSP_F0002",
+        "product_name": "Prada Symbole pendant earring",
+        "product_code": "2JO751_2DSP_F0002",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/2/2JO/2JO751/2DSPF0002/2JO751_2DSP_F0002_SLF.png",
+        "product_description_1": "Iconic and essential in form, the triangle logo is the protagonist of a new line of jewelry made of 925 sterling silver that reinterprets punk influences in a modern way. The historic symbol of Prada with an enamel finish defines this single earring. Product code: 2JO751_2DSP_F0002 925 sterling silver 925 sterling silver and enamel pendant Palladium finish Triangle logo For pierced ears Left ear Imported Height: 3.6cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:00",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/robot-jewels-earring/2JO879_2B54_F0118",
+        "product_name": "Robot Jewels earring",
+        "product_code": "2JO879_2B54_F0118",
+        "price": "725",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JO/2JO879/2B54F0118/2JO879_2B54_F0118_SLF.jpg",
+        "product_description_1": "Prada presents a new series of jewelry in enamel and 925 sterling silver that plays with the brand's iconic triangle logo. In this single earring, the geometric shape defines the pendant and is enriched with details that recreate the figure of a robot. Product code: 2JO879_2B54_F0118 925 sterling silver Palladium/gold-tone/enameled metal finish Logo lasered on the back Clip earring Imported Height: 2.08cm Width: 3.2cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:01",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/saffiano-leather-bracelet/2IB290_053_F0002",
+        "product_name": "Saffiano Leather Bracelet",
+        "product_code": "2IB290_053_F0002",
+        "price": "495",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2IB/2IB290/053F0002/2IB290_053_F0002_SLF.jpg",
+        "product_description_1": "The metal lettering logo decorates this bracelet made of iconic Saffiano leather. Product code: 2IB290_053_F0002 Push-lock clasp Metal lettering logo Imported Height: 0.8cm Width: 0.8cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:02",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/braided-cord-choker/1IC186_2C82_F0ZVS",
+        "product_name": "Braided cord choker",
+        "product_code": "1IC186_2C82_F0ZVS",
+        "price": "1250",
+        "currency": "USD",
+        "subcategory": "Choker",
+        "material": [
+            "Fabric"
+        ],
+        "color": [
+            "Orange/Caramel"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC186/2C82F0ZVS/1IC186_2C82_F0ZVS_SLF.jpg",
+        "product_description_1": "Colorful braiding defines the raised floral motif of this cord choker embellished with the iconic enameled metal triangle logo. Product code: 1IC186_2C82_F0ZVS Crochet-effect braiding Lobster claw clasp Enameled metal triangle logo Imported Width: 24cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:03",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/saffiano-leather-bolo-tie/2IC027_QHH_F0002",
+        "product_name": "Saffiano leather bolo tie",
+        "product_code": "2IC027_QHH_F0002",
+        "price": "575",
+        "currency": "USD",
+        "subcategory": "Bolo tie",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2IC/2IC027/QHHF0002/2IC027_QHH_F0002_SLF.jpg",
+        "product_description_1": "This Saffiano leather tie defined by the triangle logo is a must-have of the new season. Product code: 2IC027_QHH_F0002 Saffiano leather Enamel triangle logo Imported Height: 0.6cm Width: 90cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:03",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO105_2CO0_F0056",
+        "product_name": "Metal earrings",
+        "product_code": "1IO105_2CO0_F0056",
+        "price": "575",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO105/2CO0F0056/1IO105_2CO0_F0056_SLF.jpg",
+        "product_description_1": "The iconic triangle, the emblematic hallmark of Prada collections, is presented in the purity of its geometric shape in these metal earrings with minimalist allure. A harmonious combination of simple lines creates an elegant, contemporary accessory. Product code: 1IO105_2CO0_F0056 For pierced ears Engraved logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:03",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enamelled-metal-ring/1IA036_2AR3_F0230",
+        "product_name": "Enamelled metal ring",
+        "product_code": "1IA036_2AR3_F0230",
+        "price": "575",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Wisteria"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA036/2AR3F0230/1IA036_2AR3_F0230_SLF.jpg",
+        "product_description_1": "The delicate elegance of flowers inspires this romantic and sophisticated ring, adorned with the iconic triangle logo. Product code: 1IA036_2AR3_F0230 Metal triangle logo Imported Height: 2.55cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:04",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/saffiano-leather-bracelet/2IB286_053_F0002",
+        "product_name": "Saffiano Leather Bracelet",
+        "product_code": "2IB286_053_F0002",
+        "price": "550",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2IB/2IB286/053F0002/2IB286_053_F0002_SLF.jpg",
+        "product_description_1": "This double bracelet made in leather has a double Prada logo. Product code: 2IB286_053_F0002 Push-lock clasp Metal triangle logo with enameled loop Imported Height: 0.8cm Width: 0.8cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:04",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/braided-nappa-leather-bracelet/1IB383_2D1K_F0I33",
+        "product_name": "Braided nappa leather bracelet",
+        "product_code": "1IB383_2D1K_F0I33",
+        "price": "460",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Baltic Blue/White"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB383/2D1KF0I33/1IB383_2D1K_F0I33_SLF.jpg",
+        "product_description_1": "This modern and sophisticated braided nappa leather bracelet is embellished with the enameled metal triangle logo, an emblematic signature of Prada collections. Product code: 1IB383_2D1K_F0I33 Braided workmanship Lobster claw clasp Enameled metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:06",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/saffiano-leather-bracelet/1IB351_053_F0632",
+        "product_name": "Saffiano leather bracelet",
+        "product_code": "1IB351_053_F0632",
+        "price": "525",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/1/1IB/1IB351/053F0632/1IB351_053_F0632_SLF.png",
+        "product_description_1": "This elegant Saffiano leather bracelet decorated with a metal triangle logo charm stands out for its feminine design. Product code: 1IB351_053_F0632 Metal buckle closure Logo loop with enameled metal triangle charm Imported Height: 1cm Width: 1cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:06",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/silver-pendant-necklace/2JCA93_2DSP_F0002",
+        "product_name": "Silver pendant necklace",
+        "product_code": "2JCA93_2DSP_F0002",
+        "price": "995",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JC/2JCA93/2DSPF0002/2JCA93_2DSP_F0002_SLF.jpg",
+        "product_description_1": "The emblematic enameled triangle in its simplest form embellishes this necklace with a modern design made of 925 sterling silver with palladium finish. Product code: 2JCA93_2DSP_F0002 Enameled 925 sterling silver Palladium finish Visible logo on triangle Lobster claw clasp Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:08",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/silver-bangle-bracelet/2JB519_2DSP_F0002",
+        "product_name": "Silver bangle bracelet",
+        "product_code": "2JB519_2DSP_F0002",
+        "price": "1270",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "XXS",
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JB/2JB519/2DSPF0002/2JB519_2DSP_F0002_SLF.jpg",
+        "product_description_1": "This sleek and sophisticated bangle bracelet with a modernist design made of enameled silver is enriched with the distinctive lettering logo. Product code: 2JB519_2DSP_F0002 Enameled 925 sterling silver Visible logo Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:08",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO106_2CO0_F0056",
+        "product_name": "Metal earrings",
+        "product_code": "1IO106_2CO0_F0056",
+        "price": "650",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO106/2CO0F0056/1IO106_2CO0_F0056_SLF.jpg",
+        "product_description_1": "These elegant, contemporary metal earrings have clean, sleek lines. Re-proposed with a refined, conceptual design, Prada's emblematic triangle embellishes the accessory with an iconic and distinctive touch. Product code: 1IO106_2CO0_F0056 For pierced ears Engraved logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:08",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-single-earring/2JO748_2DTO_F0118",
+        "product_name": "Prada Symbole single earring",
+        "product_code": "2JO748_2DTO_F0118",
+        "price": "495",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/2/2JO/2JO748/2DTOF0118/2JO748_2DTO_F0118_SLF.png",
+        "product_description_1": "This single earring transforms the Prada triangle with a design reminiscent of a safety pin. Iconic and essential in form, the triangle logo is the protagonist of a new line of jewelry made of 925 sterling silver that reinterprets punk influences in a modern way. Product code: 2JO748_2DTO_F0118 925 sterling silver Palladium finish Visible logo For pierced ears Right ear Imported Height: 1.5cm Width: 2.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:09",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/plexiglas-and-metal-choker/1IC191_2HHW_F0FKR",
+        "product_name": "Plexiglas and metal choker",
+        "product_code": "1IC191_2HHW_F0FKR",
+        "price": "1020",
+        "currency": "USD",
+        "subcategory": "Choker",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Cloudy Gray/Steel Gray"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "pearl": null
+            }
+        ],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC191/2HHWF0FKR/1IC191_2HHW_F0FKR_SLF.jpg",
+        "product_description_1": "This choker, an expression of bold, contemporary style, reinterprets the pearl necklace with oversized proportions that give the timeless accessory a new attitude. Product code: 1IC191_2HHW_F0FKR Magnetic clasp Engraved logo on clasp Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:10",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-single-earring/2JO749_2DTO_F0118",
+        "product_name": "Prada Symbole single earring",
+        "product_code": "2JO749_2DTO_F0118",
+        "price": "495",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/2/2JO/2JO749/2DTOF0118/2JO749_2DTO_F0118_SLF.png",
+        "product_description_1": "This single earring transforms the Prada triangle with a design reminiscent of a safety pin. Iconic and essential in form, the triangle logo is the protagonist of a new line of jewelry made of 925 sterling silver that reinterprets punk influences in a modern way. Product code: 2JO749_2DTO_F0118 925 sterling silver Palladium finish Visible logo For pierced ears Left ear Imported Height: 1.5cm Width: 2.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:11",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-ring/1JA083_2DSP_F0T8O",
+        "product_name": "Prada Symbole ring",
+        "product_code": "1JA083_2DSP_F0T8O",
+        "price": "675",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Black/Black Diamond"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1JA/1JA083/2DSPF0T8O/1JA083_2DSP_F0T8O_SLF.jpg",
+        "product_description_1": "Iconic and sleek, the triangle logo is the protagonist of a new line of jewelry made of 925 sterling silver that reinterprets punk influences in a modern way. Prada's historic symbol with an enameled finish defines this ring with a refined design. Product code: 1JA083_2DSP_F0T8O 925 sterling silver with enamel Palladium finish Visible logo on triangle Available in different sizes Imported Height: 1.1cm Width: 3.1cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:13",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/braided-cord-choker/1IC186_2C82_F0WHE",
+        "product_name": "Braided cord choker",
+        "product_code": "1IC186_2C82_F0WHE",
+        "price": "1250",
+        "currency": "USD",
+        "subcategory": "Choker",
+        "material": [
+            "Fabric"
+        ],
+        "color": [
+            "Petal Pink/Lawn Green"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC186/2C82F0WHE/1IC186_2C82_F0WHE_SLF.jpg",
+        "product_description_1": "Colorful braiding defines the raised floral motif of this cord choker embellished with the iconic enameled metal triangle logo. Product code: 1IC186_2C82_F0WHE Crochet-effect braiding Lobster claw clasp Enameled metal triangle logo Imported Width: 24cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:15",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-brooch/1IS110_2C7V_F03U2",
+        "product_name": "Metal brooch",
+        "product_code": "1IS110_2C7V_F03U2",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Brooch",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Honey/Tortoiseshell"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IS/1IS110/2C7VF03U2/1IS110_2C7V_F03U2_SLF.jpg",
+        "product_description_1": "The subtle engraved logo enhances the sleek design of this metal brooch, creating a sophisticated and timeless accessory. Product code: 1IS110_2C7V_F03U2 Pin closure Engraved logo Imported Height: 1cm Width: 5.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:15",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-metal-bracelet/1IB491_2CO4_F0J05",
+        "product_name": "Enameled metal bracelet",
+        "product_code": "1IB491_2CO4_F0J05",
+        "price": "1120",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Black/Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB491/2CO4F0J05/1IB491_2CO4_F0J05_SLF.jpg",
+        "product_description_1": "The iconic triangle logo, a hallmark of the brand since it first appeared on trunks designed by Mario Prada in 1913, embellishes this slim enameled metal bracelet, animating the modern design with a distinctive touch. Product code: 1IB491_2CO4_F0J05 Lobster claw clasp Enameled metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:19",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-safety-pin-brooch/1IS112_2HGH_F04F4",
+        "product_name": "Metal safety pin brooch",
+        "product_code": "1IS112_2HGH_F04F4",
+        "price": "775",
+        "currency": "USD",
+        "subcategory": "Brooch",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Celeste/Caramel"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IS/1IS112/2HGHF04F4/1IS112_2HGH_F04F4_SLF.jpg",
+        "product_description_1": "This sleek metal safety pin brooch with contemporary touches is enriched by a woven cord detail. Product code: 1IS112_2HGH_F04F4 Metal triangle logo Imported Width: 8cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:20",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/logo-jewels-cuff-bracelet/2JB520_2DTO_F0118",
+        "product_name": "Logo Jewels cuff bracelet",
+        "product_code": "2JB520_2DTO_F0118",
+        "price": "1070",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "XXS",
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JB/2JB520/2DTOF0118/2JB520_2DTO_F0118_SLF.jpg",
+        "product_description_1": "Minimalist lines define this 925 sterling silver cuff bracelet with a distinctive design embellished with the lettering logo. Product code: 2JB520_2DTO_F0118 925 Sterling silver Visible logo Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:21",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-necklace/1IC170_2C41_F0056",
+        "product_name": "Metal necklace",
+        "product_code": "1IC170_2C41_F0056",
+        "price": "695",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC170/2C41F0056/1IC170_2C41_F0056_SLF.jpg",
+        "product_description_1": "The triangle, an iconic signature of Prada collections, is reimagined for this necklace with a sleek and minimalist design. Product code: 1IC170_2C41_F0056 Snap hook closure Metal triangle logo Imported Width: 45cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:22",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/crystal-logo-jewels-left-earring/1JO779_2DZ5_F0T7O",
+        "product_name": "Crystal Logo Jewels left earring",
+        "product_code": "1JO779_2DZ5_F0T7O",
+        "price": "825",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Crystal"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "zircon": null
+            }
+        ],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1JO/1JO779/2DZ5F0T7O/1JO779_2DZ5_F0T7O_SLF.jpg",
+        "product_description_1": "The sleek, iconic triangle is the protagonist of a jewelry line made of 925 sterling silver. The geometric logo illuminated with zircons defines these clip earrings and is combined with the refined lettering logo. Product code: 1JO779_2DZ5_F0T7O 925 sterling silver with zircons Palladium finish Visible logo Clip earring Left ear Imported Height: 1.8cm Width: 3.08cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:23",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-metal-ring/1IA008_2CO2_F0TTY",
+        "product_name": "Enameled metal ring",
+        "product_code": "1IA008_2CO2_F0TTY",
+        "price": "750",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Black/White"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA008/2CO2F0TTY/1IA008_2CO2_F0TTY_SLF.jpg",
+        "product_description_1": "The iconic triangle, the distinctive signature of Prada collections, is transformed into a geometric pattern that embellishes this enameled metal ring. The accessory with sleek, contemporary lines is decorated with the lettering logo that completes the band style with an iconic note. Product code: 1IA008_2CO2_F0TTY Enameled logo Imported Height: 1.52cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:24",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-ring/1IA017_2CO0_F0056",
+        "product_name": "Metal ring",
+        "product_code": "1IA017_2CO0_F0056",
+        "price": "460",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA017/2CO0F0056/1IA017_2CO0_F0056_SLF.jpg",
+        "product_description_1": "This elegant and contemporary metal ring has sleek, clean lines. Presented with a dynamic and conceptual design, the emblematic Prada triangle embellishes the accessory with an iconic and distinctive touch. Product code: 1IA017_2CO0_F0056 Engraved logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:25",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enamelled-metal-bracelet/1IB619_2C7V_F03U2",
+        "product_name": "Enamelled metal bracelet",
+        "product_code": "1IB619_2C7V_F03U2",
+        "price": "725",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Honey/Tortoiseshell"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB619/2C7VF03U2/1IB619_2C7V_F03U2_SLF.jpg",
+        "product_description_1": "This tortoiseshell bangle exudes timeless sophistication, its subtle beauty enhanced by the engraved logo. Product code: 1IB619_2C7V_F03U2 Engraved logo Imported Width: 6cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:25",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-single-right-earring/1JO721_2DSP_F0002",
+        "product_name": "Prada Symbole single right earring",
+        "product_code": "1JO721_2DSP_F0002",
+        "price": "675",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1JO/1JO721/2DSPF0002/1JO721_2DSP_F0002_SLF.jpg",
+        "product_description_1": "Prada's historic symbol decorated with enamel defines this single earring worn on the right. Iconic and sleek, the triangle logo is the protagonist of a new line of jewelry made of 925 sterling silver that reinterprets punk influences in a modern way. Product code: 1JO721_2DSP_F0002 925 sterling silver with enamel Palladium finish Visible logo Clip back earring Right ear Imported Width: 3.2cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:28",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/nappa-leather-bracelet/1IB383_038_F0002",
+        "product_name": "Nappa leather bracelet",
+        "product_code": "1IB383_038_F0002",
+        "price": "460",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB383/038F0002/1IB383_038_F0002_SLF.jpg",
+        "product_description_1": "This nappa leather bracelet features a simple, modern design with braided workmanship. The accessory is embellished with the iconic enameled metal triangle logo. Product code: 1IB383_038_F0002 Braided workmanship Lobster claw clasp Enameled metal triangle logo Hypoallergenic and nickel-free materials Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:29",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/plexiglas-and-metal-choker/1IC191_2HHW_F0BI7",
+        "product_name": "Plexiglas and metal choker",
+        "product_code": "1IC191_2HHW_F0BI7",
+        "price": "1020",
+        "currency": "USD",
+        "subcategory": "Choker",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Petal Pink/Steel Gray"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "pearl": null
+            }
+        ],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC191/2HHWF0BI7/1IC191_2HHW_F0BI7_SLF.jpg",
+        "product_description_1": "This choker, an expression of bold, contemporary style, reinterprets the pearl necklace with oversized proportions that give the timeless accessory a new attitude. Product code: 1IC191_2HHW_F0BI7 Magnetic clasp Engraved logo on clasp Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:31",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/braided-nappa-leather-bracelet/1IB573_2D1K_F0WHE",
+        "product_name": "Braided nappa leather bracelet",
+        "product_code": "1IB573_2D1K_F0WHE",
+        "price": "495",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Petal Pink/Lawn Green"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB573/2D1KF0WHE/1IB573_2D1K_F0WHE_SLF.jpg",
+        "product_description_1": "This slim braided nappa leather bracelet with contemporary style is embellished with the iconic enameled metal triangle logo. Product code: 1IB573_2D1K_F0WHE Metal screw clasp on the back Enameled metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:32",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-ring/2JAT67_2DTO_F0118",
+        "product_name": "Prada Symbole ring",
+        "product_code": "2JAT67_2DTO_F0118",
+        "price": "825",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/2/2JA/2JAT67/2DTOF0118/2JAT67_2DTO_F0118_SLF.png",
+        "product_description_1": "The brand name is engraved on the front part of this ring. Iconic and sleek, the triangle logo is the star of a new line of 925 sterling silver jewelry that reinterprets punk influences in a modern way. Product code: 2JAT67_2DTO_F0118 925 sterling silver Palladium finish Logo on the triangle Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:32",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/crochet-necklace/1IC183_2C83_F0853",
+        "product_name": "Crochet necklace",
+        "product_code": "1IC183_2C83_F0853",
+        "price": "2550",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Fabric"
+        ],
+        "color": [
+            "Red/Yellow"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC183/2C83F0853/1IC183_2C83_F0853_SLF.jpg",
+        "product_description_1": "The combination of summery textures and simple geometric shapes defines the design of this long necklace with contemporary allure. Product code: 1IC183_2C83_F0853 Logo-engraved medal Imported Width: 60cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:34",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/nappa-leather-bracelet/1IB522_038_F0002",
+        "product_name": "Nappa leather bracelet",
+        "product_code": "1IB522_038_F0002",
+        "price": "460",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Leather"
+        ],
+        "color": [
+            "Black"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB522/038F0002/1IB522_038_F0002_SLF.jpg",
+        "product_description_1": "This bracelet made of nappa leather combines essential geometric shapes in a dynamic and modern design. The accessory is embellished with the enameled metal lettering logo. Product code: 1IB522_038_F0002 Enameled metal lettering logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:34",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO147_2C41_F0056",
+        "product_name": "Metal earrings",
+        "product_code": "1IO147_2C41_F0056",
+        "price": "750",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO147/2C41F0056/1IO147_2C41_F0056_SLF.jpg",
+        "product_description_1": "These sleek, elegant earrings with iconic details have a geometric design embellished with the triangle logo. Product code: 1IO147_2C41_F0056 For pierced ears Metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:35",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO146_2C41_F0056",
+        "product_name": "Metal earrings",
+        "product_code": "1IO146_2C41_F0056",
+        "price": "750",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO146/2C41F0056/1IO146_2C41_F0056_SLF.jpg",
+        "product_description_1": "These elegant metal earrings with iconic details are defined by the sleek and contemporary geometric shape of the emblematic Prada triangle logo. Product code: 1IO146_2C41_F0056 For pierced ears Metal triangle logo Imported Height: 2.9cm Width: 5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:36",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-necklace/1IC085_2CO5_F0056",
+        "product_name": "Metal necklace",
+        "product_code": "1IC085_2CO5_F0056",
+        "price": "850",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC085/2CO5F0056/1IC085_2CO5_F0056_SLF.jpg",
+        "product_description_1": "The iconic Prada accessory is reinterpreted in a new version, becoming the protagonist of this metal necklace, a modern and delicate interpretation of the brand's distinctive codes. Product code: 1IC085_2CO5_F0056 Lobster claw clasp Logo on medallion Imported Width: 68cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:37",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-necklace/1IC074_2CO0_F0056",
+        "product_name": "Metal necklace",
+        "product_code": "1IC074_2CO0_F0056",
+        "price": "1790",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC074/2CO0F0056/1IC074_2CO0_F0056_SLF.jpg",
+        "product_description_1": "The iconic triangle, the emblematic hallmark of Prada collections, is presented in the purity of its geometric shape in this metal necklace characterized by the chain design. A harmonious combination of simple shapes and strong lines creates an elegant, contemporary accessory. Product code: 1IC074_2CO0_F0056 Lobster claw clasp Logo-engraved medallion Imported Width: 50cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:40",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/swiss-blue-topaz-logo-ring/2JAT65_2DTD_F02C5",
+        "product_name": "Swiss Blue Topaz logo ring",
+        "product_code": "2JAT65_2DTD_F02C5",
+        "price": "2050",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Silver/Topaz"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradanux_products/2/2JA/2JAT65/2DTDF02C5/2JAT65_2DTD_F02C5_SLF.png",
+        "product_description_1": "The Prada triangle is turned into a precious hard stone detail that decorates this ring made of 925 sterling silver. Men and women's jewelry plays with the brand's iconic logo, presenting it in new interpretations. Product code: 2JAT65_2DTD_F02C5 925 sterling silver Hard stone triangle Palladium finish Logo lasered on the inside Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:41",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/silver-chain-ring/2JA206_2FGH_F0E5O",
+        "product_name": "Silver chain ring",
+        "product_code": "2JA206_2FGH_F0E5O",
+        "price": "625",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Antiqued Silver"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/2/2JA/2JA206/2FGHF0E5O/2JA206_2FGH_F0E5O_SLF.jpg",
+        "product_description_1": "This antiqued 925 sterling silver ring features a modern chain design embellished with the lettering logo. Product code: 2JA206_2FGH_F0E5O 925 sterling silver Antiqued silver finish Visible logo Available in different sizes Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:41",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-chain-ring/1IA043_2C41_F0056",
+        "product_name": "Metal chain ring",
+        "product_code": "1IA043_2C41_F0056",
+        "price": "460",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA043/2C41F0056/1IA043_2C41_F0056_SLF.jpg",
+        "product_description_1": "The simple yet elegant geometry of the iconic triangle logo gives shape to this minimalist and refined ring. Product code: 1IA043_2C41_F0056 Engraved logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:41",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-necklace/1IC075_2CO0_F0056",
+        "product_name": "Metal necklace",
+        "product_code": "1IC075_2CO0_F0056",
+        "price": "1520",
+        "currency": "USD",
+        "subcategory": "Necklace",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IC/1IC075/2CO0F0056/1IC075_2CO0_F0056_SLF.jpg",
+        "product_description_1": "The iconic triangle, an emblem of Prada collections, comes in a precious version that enriches the design of this chain necklace with contemporary allure. Product code: 1IC075_2CO0_F0056 Lobster claw clasp Logo-engraved medallion Imported Height: 0.73cm Width: 45cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:43",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-metal-earrings/1IO165_2AR3_F0442",
+        "product_name": "Enameled metal earrings",
+        "product_code": "1IO165_2AR3_F0442",
+        "price": "895",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Petal Pink"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO165/2AR3F0442/1IO165_2AR3_F0442_SLF.jpg",
+        "product_description_1": "The delicate and timeless beauty of flowers inspires the elegant design of these enameled metal earrings. The iconic logo, subtly integrated into the design, adds an iconic touch. Product code: 1IO165_2AR3_F0442 For pierced ears Engraved logo Imported Height: 1.6cm Width: 2cm Length: 1.94cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:44",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-ring/1IA045_2C41_F0056",
+        "product_name": "Metal ring",
+        "product_code": "1IA045_2C41_F0056",
+        "price": "480",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA045/2C41F0056/1IA045_2C41_F0056_SLF.jpg",
+        "product_description_1": "The metal triangle logo takes center stage in the design of this sophisticated ring, embodying the essence of Prada's aesthetic. Product code: 1IA045_2C41_F0056 Metal triangle logo Imported Height: 2.12cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:45",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-ring/1IA041_2C41_F0056",
+        "product_name": "Metal ring",
+        "product_code": "1IA041_2C41_F0056",
+        "price": "480",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA041/2C41F0056/1IA041_2C41_F0056_SLF.jpg",
+        "product_description_1": "The triangle logo stands out as an iconic yet subtle element on this refined ring. Product code: 1IA041_2C41_F0056 Metal triangle logo Imported Height: 2.13cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:46",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/crystal-logo-jewels-right-earring/1JO767_2DZ5_F0T7O",
+        "product_name": "Crystal Logo Jewels right earring",
+        "product_code": "1JO767_2DZ5_F0T7O",
+        "price": "950",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "Crystal"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "zircon": null
+            }
+        ],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1JO/1JO767/2DZ5F0T7O/1JO767_2DZ5_F0T7O_SLF.jpg",
+        "product_description_1": "Prada plays with its most iconic shape, the triangle, which results in precious new details. The geometric logo illuminated with zircons defines the pendant of this single earring made of 925 sterling silver with a palladium finish. Product code: 1JO767_2DZ5_F0T7O 925 sterling silver with zircons Palladium finish Visible triangle logo Clip earring Right ear Imported Width: 4.23cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:47",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/braided-cord-bracelet/1IB642_2C82_F0WHE",
+        "product_name": "Braided cord bracelet",
+        "product_code": "1IB642_2C82_F0WHE",
+        "price": "775",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Fabric"
+        ],
+        "color": [
+            "Petal Pink/Lawn Green"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB642/2C82F0WHE/1IB642_2C82_F0WHE_SLF.jpg",
+        "product_description_1": "Colorful braiding defines the raised floral motif that animates this cord bracelet embellished with the iconic enameled metal triangle logo. Product code: 1IB642_2C82_F0WHE Crochet-effect braid Lobster claw clasp Enameled metal triangle logo Imported Height: 1.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:47",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enameled-metal-bracelet/1IB846_2CO2_F0TTY",
+        "product_name": "Enameled metal bracelet",
+        "product_code": "1IB846_2CO2_F0TTY",
+        "price": "925",
+        "currency": "USD",
+        "subcategory": "Bracelet",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Black/White"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IB/1IB846/2CO2F0TTY/1IB846_2CO2_F0TTY_SLF.jpg",
+        "product_description_1": "The iconic triangle, the distinctive signature of Prada collections, is transformed into a geometric pattern that embellishes this enameled metal bracelet. The accessory with sleek, contemporary lines is decorated with the lettering logo that completes the bangle design with an iconic note. Product code: 1IB846_2CO2_F0TTY Enameled logo Imported Height: 1.1cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:48",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/enamelled-metal-ring/1IA036_2AR3_F0442",
+        "product_name": "Enamelled metal ring",
+        "product_code": "1IA036_2AR3_F0442",
+        "price": "575",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Petal Pink"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IA/1IA036/2AR3F0442/1IA036_2AR3_F0442_SLF.jpg",
+        "product_description_1": "The delicate elegance of flowers inspires this romantic and sophisticated ring, adorned with the iconic triangle logo. Product code: 1IA036_2AR3_F0442 Metal triangle logo Imported Height: 2.55cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:51",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-and-plexiglas-earrings/1IO239_2HHW_F0FKR",
+        "product_name": "Metal and Plexiglas earrings",
+        "product_code": "1IO239_2HHW_F0FKR",
+        "price": "595",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Cloudy Gray/Steel Gray"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO239/2HHWF0FKR/1IO239_2HHW_F0FKR_SLF.jpg",
+        "product_description_1": "These metal and Plexiglas earrings with a sleek, contemporary design are embellished with the iconic geometric shape of the triangle logo. Product code: 1IO239_2HHW_F0FKR Pierced ears Metal triangle logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:52",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/plexiglas-and-metal-earrings/1IO136_2C4C_F0J0G",
+        "product_name": "Plexiglas and metal earrings",
+        "product_code": "1IO136_2C4C_F0J0G",
+        "price": "875",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Black/Light Blue"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO136/2C4CF0J0G/1IO136_2C4C_F0J0G_SLF.jpg",
+        "product_description_1": "These elegant pendant earrings with retro allure are embellished with a delicate floral motif and the iconic geometric shape of the triangle logo. Product code: 1IO136_2C4C_F0J0G For pierced ears Metal triangle logo Imported Height: 8.5cm Width: 1.5cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:53",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/prada-symbole-ring/1JA083_2DSP_F0QMM",
+        "product_name": "Prada Symbole ring",
+        "product_code": "1JA083_2DSP_F0QMM",
+        "price": "675",
+        "currency": "USD",
+        "subcategory": "Ring",
+        "material": [
+            "925 Silver"
+        ],
+        "color": [
+            "White/Crystal"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1JA/1JA083/2DSPF0QMM/1JA083_2DSP_F0QMM_SLF.jpg",
+        "product_description_1": "Iconic and sleek, the triangle logo is the protagonist of a new line of jewelry made of 925 sterling silver that reinterprets punk influences in a modern way. Prada's historic symbol with an enameled finish defines this ring with a refined design. Product code: 1JA083_2DSP_F0QMM 925 sterling silver with enamel Palladium finish Visible logo on triangle Available in different sizes Imported Height: 1.1cm Width: 3.1cm",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-16T20:49:55",
+        "brand": "PRADA",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.prada.com/us/en/p/metal-earrings/1IO137_2C4D_F0056",
+        "product_name": "Metal earrings",
+        "product_code": "1IO137_2C4D_F0056",
+        "price": "575",
+        "currency": "USD",
+        "subcategory": "Earring",
+        "material": [
+            "Other Materials"
+        ],
+        "color": [
+            "Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "TU"
+        ],
+        "product_image_url": "https://www.prada.com/content/dam/pradabkg_products/1/1IO/1IO137/2C4DF0056/1IO137_2C4D_F0056_SLF.jpg",
+        "product_description_1": "These sleek, elegant earrings with iconic details are animated by cut-outs that reproduce the unmistakable geometric shape of the Prada triangle. Product code: 1IO137_2C4D_F0056 For pierced ears Engraved logo Imported",
+        "product_description_2": null,
+        "product_description_3": null
+    }
+]

@@ -1,0 +1,71 @@
+{"timestamp": "2025-07-09 20:15:25 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Initiating product listing crawl for brand 'tomford' in the uk", "current_time": "2025-07-09 20:15:25"}
+{"timestamp": "2025-07-09 20:15:26 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Loading cookies and headers for platform 'tomford' in region 'uk'..", "current_time": "2025-07-09 20:15:26"}
+{"timestamp": "2025-07-09 20:15:26 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Fetching page 1 for URL: https%3A//www.tomfordfashion.co.uk/en-gb/men/accessories/jewelry/%3Fp%3D1", "current_time": "2025-07-09 20:15:26"}
+{"timestamp": "2025-07-09 20:15:26 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Fetching page 1 for URL: https%3A//www.tomfordfashion.co.uk/en-gb/women/accessories/jewelry/%3Fp%3D1", "current_time": "2025-07-09 20:15:26"}
+{"timestamp": "2025-07-09 20:15:28 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Received response with status: 200 for page 1", "current_time": "2025-07-09 20:15:28"}
+{"timestamp": "2025-07-09 20:15:28 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-09 20:15:28"}
+{"timestamp": "2025-07-09 20:15:28 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Scraping complete. Total links collected: 13", "current_time": "2025-07-09 20:15:28"}
+{"timestamp": "2025-07-09 20:15:28 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Received response with status: 200 for page 1", "current_time": "2025-07-09 20:15:28"}
+{"timestamp": "2025-07-09 20:15:28 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-09 20:15:28"}
+{"timestamp": "2025-07-09 20:15:30 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-09 20:15:30"}
+{"timestamp": "2025-07-09 20:15:30 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-09 20:15:30"}
+{"timestamp": "2025-07-09 20:15:30 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Scraping complete. Total links collected: 43", "current_time": "2025-07-09 20:15:30"}
+{"timestamp": "2025-07-09 20:15:30 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Saved 56 links to D:\\gitcode\\jewellery\\luxury-brand-websites-crawler\\jewellery\\input_files\\listing\\tomford_links_uk.json", "current_time": "2025-07-09 20:15:30"}
+{"timestamp": "2025-07-09 20:15:30 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Initiating Product Detail Page (PDP) crawler for 'tomford' in the 'uk' region", "current_time": "2025-07-09 20:15:30"}
+{"timestamp": "2025-07-09 20:15:32 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:32"}
+{"timestamp": "2025-07-09 20:15:32 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:32"}
+{"timestamp": "2025-07-09 20:15:32 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:32"}
+{"timestamp": "2025-07-09 20:15:32 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:32"}
+{"timestamp": "2025-07-09 20:15:32 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:32"}
+{"timestamp": "2025-07-09 20:15:32 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:32"}
+{"timestamp": "2025-07-09 20:15:32 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:32"}
+{"timestamp": "2025-07-09 20:15:33 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:33"}
+{"timestamp": "2025-07-09 20:15:33 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:33"}
+{"timestamp": "2025-07-09 20:15:33 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:33"}
+{"timestamp": "2025-07-09 20:15:33 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:33"}
+{"timestamp": "2025-07-09 20:15:33 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:33"}
+{"timestamp": "2025-07-09 20:15:33 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:33"}
+{"timestamp": "2025-07-09 20:15:33 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:33"}
+{"timestamp": "2025-07-09 20:15:34 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:34"}
+{"timestamp": "2025-07-09 20:15:34 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:34"}
+{"timestamp": "2025-07-09 20:15:34 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:34"}
+{"timestamp": "2025-07-09 20:15:34 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:34"}
+{"timestamp": "2025-07-09 20:15:34 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:34"}
+{"timestamp": "2025-07-09 20:15:34 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:34"}
+{"timestamp": "2025-07-09 20:15:34 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:34"}
+{"timestamp": "2025-07-09 20:15:35 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:35"}
+{"timestamp": "2025-07-09 20:15:35 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:35"}
+{"timestamp": "2025-07-09 20:15:35 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:35"}
+{"timestamp": "2025-07-09 20:15:35 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:35"}
+{"timestamp": "2025-07-09 20:15:35 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:35"}
+{"timestamp": "2025-07-09 20:15:36 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:36"}
+{"timestamp": "2025-07-09 20:15:36 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:36"}
+{"timestamp": "2025-07-09 20:15:36 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:36"}
+{"timestamp": "2025-07-09 20:15:36 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:36"}
+{"timestamp": "2025-07-09 20:15:36 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:36"}
+{"timestamp": "2025-07-09 20:15:36 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:36"}
+{"timestamp": "2025-07-09 20:15:36 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:36"}
+{"timestamp": "2025-07-09 20:15:36 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:36"}
+{"timestamp": "2025-07-09 20:15:36 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:36"}
+{"timestamp": "2025-07-09 20:15:37 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:37"}
+{"timestamp": "2025-07-09 20:15:37 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:37"}
+{"timestamp": "2025-07-09 20:15:37 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:37"}
+{"timestamp": "2025-07-09 20:15:37 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:37"}
+{"timestamp": "2025-07-09 20:15:37 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:37"}
+{"timestamp": "2025-07-09 20:15:37 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:37"}
+{"timestamp": "2025-07-09 20:15:37 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:37"}
+{"timestamp": "2025-07-09 20:15:37 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:37"}
+{"timestamp": "2025-07-09 20:15:38 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:38"}
+{"timestamp": "2025-07-09 20:15:38 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:38"}
+{"timestamp": "2025-07-09 20:15:38 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:38"}
+{"timestamp": "2025-07-09 20:15:38 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:38"}
+{"timestamp": "2025-07-09 20:15:38 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:38"}
+{"timestamp": "2025-07-09 20:15:38 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:38"}
+{"timestamp": "2025-07-09 20:15:38 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:38"}
+{"timestamp": "2025-07-09 20:15:38 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:38"}
+{"timestamp": "2025-07-09 20:15:38 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:38"}
+{"timestamp": "2025-07-09 20:15:38 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:38"}
+{"timestamp": "2025-07-09 20:15:39 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:39"}
+{"timestamp": "2025-07-09 20:15:40 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:40"}
+{"timestamp": "2025-07-09 20:15:40 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:15:40"}
+{"timestamp": "2025-07-09 20:15:40 IST", "script_name": "tomford", "region": "uk", "level": "INFO", "message": "Data saved to D:\\gitcode\\jewellery\\luxury-brand-websites-crawler\\jewellery\\output_files\\tomford\\uk\\20250709\\tomford_product_uk_20250709.xlsx and .json", "current_time": "2025-07-09 20:15:40"}

@@ -1,0 +1,60 @@
+[
+    {
+        "date": "2025-07-09T18:00:04",
+        "brand": "CELINE",
+        "category": "JEWELRY",
+        "country": "AU",
+        "language": "en",
+        "product_url": "https://www.celine.com/en-au/celine-shop-women/fine-jewellery/earrings/celine-sentimental-brillant-stud-in-yellow-gold-and-diamond-46P106GYD.37YW.html",
+        "product_name": "Celine Sentimental Brillant Stud in Yellow Gold and Diamond",
+        "product_code": "46P106GYD.37YW",
+        "price": 1700,
+        "currency": "AUD",
+        "subcategory": "Earring",
+        "material": [
+            "yellow gold"
+        ],
+        "color": [
+            "Yellow Gold and White"
+        ],
+        "diamonds": true,
+        "diamond_carats": [
+            "0.1"
+        ],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://www.celine.com/on/demandware.static/-/Sites-masterCatalog/default/dw5950ab06/images/large/46P106GYD.37YW_1_SUM19_117205.jpg",
+        "product_description_1": "stud in yellow gold and brillant-cut diamond. Earring sold separately.",
+        "product_description_2": "750/1000e Yellow Gold (18K) Celine signature engraved For pierced ears Single Earring Diamond (0,1 carat) Made In Italy Reference : 46P106GYD.37YW",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T18:00:04",
+        "brand": "CELINE",
+        "category": "JEWELRY",
+        "country": "AU",
+        "language": "en",
+        "product_url": "https://www.celine.com/en-au/celine-shop-women/fine-jewellery/earrings/celine-sentimental-straight-earring-in-white-gold-and-diamond-46P016GWD.37WW.html",
+        "product_name": "Celine Sentimental Straight Earring in White Gold and Diamond",
+        "product_code": "46P016GWD.37WW",
+        "price": 1150,
+        "currency": "AUD",
+        "subcategory": "Earring",
+        "material": [
+            "white gold"
+        ],
+        "color": [
+            "White Gold and White"
+        ],
+        "diamonds": true,
+        "diamond_carats": [
+            "0.01"
+        ],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://www.celine.com/on/demandware.static/-/Sites-masterCatalog/default/dwdfe5c2b9/images/large/46P016GWD.37WW_1_SUM19_117581.jpg",
+        "product_description_1": "750/1000e White Gold (18K) Celine signature engraved For pierced ears Single Earring Diamond (0,01 carat) Made In Italy Reference : 46P016GWD.37WW",
+        "product_description_2": null,
+        "product_description_3": null
+    }
+]

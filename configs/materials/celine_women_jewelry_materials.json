@@ -1,0 +1,165 @@
+{
+    "gemstones": {
+        "ae": [
+            "Natural", "pink sapphires", "sapphire", "pearls", "aquamarine", "rubies", "rubellite",
+            "blue sapphires", "turquoise", "malachite", "lapis lazuli", "carnelian", "onyx", "amethyst",
+            "citrine", "morganite", "pink tourmaline", "garnet", "tanzanite", "green tourmaline", "tiger eye",
+            "agate", "coral", "chrysoprase", "yellow diamond", "opal", "chalcedony", "jade", "emerald",
+            "Emeralds", "HyCeram", "Jade", "Mother of Pearl", "Onyx", "Pink Opal", "Red Agate", "Ruby",
+            "Sapphire", "Malachite", "Black Ceramic", "Turquoise", "Carnelian", "rubis", "schwarze Keramik", "Rubin"
+        ],
+        "au": [
+            "Natural", "pink sapphires", "sapphire", "pearls", "aquamarine", "rubies", "rubellite",
+            "blue sapphires", "turquoise", "malachite", "lapis lazuli", "carnelian", "onyx", "amethyst",
+            "citrine", "morganite", "pink tourmaline", "garnet", "tanzanite", "green tourmaline", "tiger eye",
+            "agate", "coral", "chrysoprase", "yellow diamond", "opal", "chalcedony", "jade", "emerald",
+            "Emeralds", "HyCeram", "Jade", "Mother of Pearl", "Onyx", "Pink Opal", "Red Agate", "Ruby",
+            "Sapphire", "Malachite", "Black Ceramic", "Turquoise", "Carnelian", "rubis", "schwarze Keramik", "Rubin"
+        ],
+        "ch": [
+            "schwarze Keramik", "Rubin"
+        ],
+        "cn": [
+            "镶嵌红宝石", "黑色陶瓷", "蓝宝石", "祖母绿", "翡翠", "珍珠母贝", "缟玛瑙", "蛋白石", "红玛瑙", "玛瑙", "红宝石"
+        ],
+        "fr": [
+            "rubis", "céramique noire"
+        ],
+        "hk": [
+            "镶嵌红宝石", "黑色陶瓷", "蓝宝石", "祖母绿", "翡翠", "珍珠母贝", "缟玛瑙", "蛋白石", "红玛瑙", "玛瑙", "红宝石"
+        ],
+        "jp": [
+            "カーネリアン", "マラカイト", "ブラックセラミック", "ターコイズ", "サファイア"
+        ],
+        "kr": [
+            "블랙 세라믹", "루비로", "카넬리안", "공작석", "터키 옥"
+        ],
+        "sg": [
+            "Natural", "pink sapphires", "sapphire", "pearls", "aquamarine", "rubies", "rubellite",
+            "blue sapphires", "turquoise", "malachite", "lapis lazuli", "carnelian", "onyx", "amethyst",
+            "citrine", "morganite", "pink tourmaline", "garnet", "tanzanite", "green tourmaline", "tiger eye",
+            "agate", "coral", "chrysoprase", "yellow diamond", "opal", "chalcedony", "jade", "emerald",
+            "Emeralds", "HyCeram", "Jade", "Mother of Pearl", "Onyx", "Pink Opal", "Red Agate", "Ruby",
+            "Sapphire", "Malachite", "Black Ceramic", "Turquoise", "Carnelian", "rubis", "schwarze Keramik", "Rubin"
+        ],
+        "tw": [
+            "镶嵌红宝石", "黑色陶瓷", "蓝宝石", "祖母绿", "翡翠", "珍珠母贝", "缟玛瑙", "蛋白石", "红玛瑙", "玛瑙", "红宝石"
+        ],
+        "uk": [
+            "Natural", "pink sapphires", "sapphire", "pearls", "aquamarine", "rubies", "rubellite",
+            "blue sapphires", "turquoise", "malachite", "lapis lazuli", "carnelian", "onyx", "amethyst",
+            "citrine", "morganite", "pink tourmaline", "garnet", "tanzanite", "green tourmaline", "tiger eye",
+            "agate", "coral", "chrysoprase", "yellow diamond", "opal", "chalcedony", "jade", "emerald",
+            "Emeralds", "HyCeram", "Jade", "Mother of Pearl", "Onyx", "Pink Opal", "Red Agate", "Ruby",
+            "Sapphire", "Malachite", "Black Ceramic", "Turquoise", "Carnelian", "rubis", "schwarze Keramik", "Rubin"
+        ],
+        "us": [
+            "Natural", "pink sapphires", "sapphire", "pearls", "aquamarine", "rubies", "rubellite",
+            "blue sapphires", "turquoise", "malachite", "lapis lazuli", "carnelian", "onyx", "amethyst",
+            "citrine", "morganite", "pink tourmaline", "garnet", "tanzanite", "green tourmaline", "tiger eye",
+            "agate", "coral", "chrysoprase", "yellow diamond", "opal", "chalcedony", "jade", "emerald",
+            "Emeralds", "HyCeram", "Jade", "Mother of Pearl", "Onyx", "Pink Opal", "Red Agate", "Ruby",
+            "Sapphire", "Malachite", "Black Ceramic", "Turquoise", "Carnelian", "rubis", "schwarze Keramik", "Rubin"
+        ]
+    },
+    "metals": {
+              "ae": [
+                "Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "au": [
+                "Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "ch": [
+                "OR BEIGE", "BEIGEGOLD", "Weißgold", "Rotgold","Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "cn": [
+                "金", "纯银", "银", "铑", "铂金", "玫瑰金", "纯银", "白金", "黄金","黄铜","牛皮革和精钢","Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "fr": [
+                "Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "hk": [
+                "金", "纯银", "银", "铑", "铂金", "玫瑰金", "纯银", "白金", "黄金", "黄铜","Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "jp": [
+                "ピンクゴールド", "ホワイトゴールド","Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "kr": [
+                "핑크 골드", "화이트 골드", "핑크 골드","Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "sg": [
+                "Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "tw": [
+                "金", "纯银", "银", "铑", "铂金", "玫瑰金", "纯银", "白金", "黄金", "黄铜","Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "uk": [
+                "Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ],
+              "us": [
+                "Platinum", "Rose Gold", "Sterling Silver", "White Gold", "Yellow Gold",
+                "Gold", "Silver", "Brass", "Steel", "Or blanc", "Or jaune", "Or rose",
+                "Vermeil", "Metal"
+              ]
+            },
+    "colors": {
+            "ae": [
+              "Yellow", "Rose", "Red", "White", "Black", "Blue", "Red", "Green", "Pink", "Peach"
+            ],
+            "au": [
+              "Yellow", "Rose", "Red", "White", "Black", "Blue", "Red", "Green", "Pink", "Peach"
+            ],
+            "ch": [
+              "Weiß", "Gelb", "Rot"
+            ],
+            "cn": [
+              "黄", "玫瑰", "玫", "白"
+            ],
+            "fr": [
+              "Blanc", "Jaune"
+            ],
+            "hk": [
+              "黄", "玫瑰", "玫", "白"
+            ],
+            "jp": [
+              "ピンク", "ホワイト"
+            ],
+            "kr": [
+              "핑크", "화이트", "핑크"
+            ],
+            "sg": [
+              "Yellow", "Rose", "Red", "White", "Black", "Blue", "Red", "Green", "Pink", "Peach"
+            ],
+            "tw": [
+              "黄", "玫瑰", "玫", "白"
+            ],
+            "uk": [
+              "Yellow", "Rose", "Red", "White", "Black", "Blue", "Red", "Green", "Pink", "Peach"
+            ],
+            "us": [
+              "Yellow", "Rose", "Red", "White", "Black", "Blue", "Red", "Green", "Pink", "Peach"
+            ]
+          }
+}

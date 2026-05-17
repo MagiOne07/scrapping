@@ -1,0 +1,1656 @@
+[
+    {
+        "date": "2025-07-09T20:15:32",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/woven-leather-t-bracelet/JM001-ICL001G.html",
+        "product_name": "WOVEN LEATHER T BRACELET",
+        "product_code": "JM001-ICL001G",
+        "price": 390,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "gold galvanization",
+            "leather"
+        ],
+        "color": [
+            "BLACK",
+            "BROWN"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM001-ICL001G_1B023_OS_A",
+        "product_description_1": "100% BRASS GOLD GALVANIZATION 100% LEATHER MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:32",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/gold-and-onyx-square-cufflinks/JM0066U-G18YO.html",
+        "product_name": "GOLD AND ONYX SQUARE CUFFLINKS",
+        "product_code": "1335289454",
+        "price": 5890,
+        "currency": "GBP",
+        "subcategory": "cufflinks",
+        "material": [
+            "yellow gold"
+        ],
+        "color": [
+            "GOLD/ONYX"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "onyx": null
+            }
+        ],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM0066U-G18YO_YGK_OS_A",
+        "product_description_1": "SQUARE CUFFLINKS TWO PIECES MATERIAL: 18 KT YELLOW GOLD AND BLACK ONYX MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:32",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/chain-bracelet/JM006-AMT001Y.html",
+        "product_name": "CHAIN BRACELET",
+        "product_code": "5221228659",
+        "price": 720,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "palladium galvanization"
+        ],
+        "color": [
+            "VINTAGE SILVER"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM006-AMT001Y_1G049_OS_A",
+        "product_description_1": "100% BRASS PALLADIUM GALVANIZATION MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:32",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-whitney-medium-cuff-bracelet/JM014-AMT001S.html",
+        "product_name": "BRASS WHITNEY MEDIUM CUFF BRACELET",
+        "product_code": "JM014-AMT001S",
+        "price": 550,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "palladium galvanization"
+        ],
+        "color": [
+            "SILVER"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "L",
+            "XL"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM014-AMT001S_1G004_OS_A",
+        "product_description_1": "100% BRASS WITH PALLADIUM GALVANIZATION MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:32",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-chain-necklace/JM012-AMT001X.html",
+        "product_name": "BRASS CHAIN NECKLACE",
+        "product_code": "5595513353",
+        "price": 450,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "gold galvanization"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM012-AMT001X_1Y049_OS_A",
+        "product_description_1": "100% BRASS WITH GOLD GALVANIZATION MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:32",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/chain-bracelet/JM006-AMT001X.html",
+        "product_name": "CHAIN BRACELET",
+        "product_code": "5221228657",
+        "price": 720,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "gold galvanization"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM006-AMT001X_1Y049_OS_A",
+        "product_description_1": "100% BRASS GOLD GALVANIZATION MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:32",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-chain-necklace/JM012-AMT001S.html",
+        "product_name": "BRASS CHAIN NECKLACE",
+        "product_code": "5595525876",
+        "price": 450,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "palladium galvanization"
+        ],
+        "color": [
+            "SILVER"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM012-AMT001S_1G004_OS_A",
+        "product_description_1": "100% BRASS WITH PALLADIUM GALVANIZATION MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:33",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/gold-brass-cuff/JM027-AMT001X.html",
+        "product_name": "GOLD BRASS CUFF",
+        "product_code": "JM027-AMT001X",
+        "price": 490,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "brass",
+            "gold galvanization"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "L",
+            "XL"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM027-AMT001X_1Y049_OS_A",
+        "product_description_1": "100% BRASS WITH GOLD GALVANIZATION 8 X 8 X 1 CM MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:33",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/braided-leather-t-bracelet/JM005-ICL002G.html",
+        "product_name": "BRAIDED LEATHER T BRACELET",
+        "product_code": "JM005-ICL002G",
+        "price": 350,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "gold galvanization",
+            "leather"
+        ],
+        "color": [
+            "TAN",
+            "BROWN"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "M",
+            "L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM005-ICL002G_1B023_OS_A",
+        "product_description_1": "T BRAIDED BRACELET BRAIDED LEATHER WITH BRASS 100% BRASS GOLD GALVANIZATION",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:33",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-arp-necklace/JW064-AMT001X.html",
+        "product_name": "BRASS ARP NECKLACE",
+        "product_code": "5221238418",
+        "price": 750,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW064-AMT001X_1Y049_OS_A",
+        "product_description_1": "DROP SHAPED PENDANT ADJUSTABLE LOBSTER HOOK CLOSURE ENGRAVED LOGO 100% BRASS NICKEL FREE",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:33",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/gold-and-pearl-square-studs/JM0067U-G18YM.html",
+        "product_name": "GOLD AND PEARL SQUARE STUDS",
+        "product_code": "1335289456",
+        "price": 5890,
+        "currency": "GBP",
+        "subcategory": "studs",
+        "material": [
+            "yellow gold"
+        ],
+        "color": [
+            "GOLD/PEARL"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "mother of pearl": null
+            }
+        ],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM0067U-G18YM_YGM_OS_A",
+        "product_description_1": "SQUARE DRESS STUDS FOUR PIECES MATERIAL: 18 KT YELLOW GOLD AND MOTHER OF PEARL MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:33",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/vintage-gold-brass-sandy-cuff/JW161-AMT001X.html",
+        "product_name": "VINTAGE GOLD BRASS SANDY CUFF",
+        "product_code": "JW161-AMT001X",
+        "price": 640,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW161-AMT001X_1Y049_OS_A",
+        "product_description_1": "100% BRASS ENGRAVED LOGO NICKEL FREE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:33",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-whitney-medium-cuff-bracelet/JM014-AMT001X.html",
+        "product_name": "BRASS WHITNEY MEDIUM CUFF BRACELET",
+        "product_code": "JM014-AMT001X",
+        "price": 550,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "gold galvanization"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "L",
+            "XL"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM014-AMT001X_1Y049_OS_A",
+        "product_description_1": "100% BRASS WITH GOLD GALVANIZATION MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:33",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-box-bracelet-with-padlocks/JM011-AMT001X.html",
+        "product_name": "BRASS BOX BRACELET WITH PADLOCKS",
+        "product_code": "5595525875",
+        "price": 650,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "gold galvanization"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM011-AMT001X_1Y049_OS_A",
+        "product_description_1": "100% BRASS WITH GOLD GALVANIZATION MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:34",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-box-bracelet-with-padlocks/JM011-AMT001S.html",
+        "product_name": "BRASS BOX BRACELET WITH PADLOCKS",
+        "product_code": "5595525874",
+        "price": 650,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "palladium galvanization"
+        ],
+        "color": [
+            "SILVER"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JM011-AMT001S_1G004_OS_A",
+        "product_description_1": "100% BRASS WITH PALLADIUM GALVANIZATION MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:34",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/vintage-gold-brass-sandy-earrings/JW159-AMT001X.html",
+        "product_name": "VINTAGE GOLD BRASS SANDY EARRINGS",
+        "product_code": "5955244292",
+        "price": 570,
+        "currency": "GBP",
+        "subcategory": "earrings",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW159-AMT001X_1Y049_OS_A",
+        "product_description_1": "100% BRASS CLIP-ON CLOSURE ENGRAVED LOGO NICKEL FREE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:34",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-and-crystal-cabochons-choker/JW099-ACR001X.html",
+        "product_name": "BRASS AND CRYSTAL CABOCHONS CHOKER",
+        "product_code": "5595543663",
+        "price": 1820,
+        "currency": "GBP",
+        "subcategory": "choker",
+        "material": [
+            "brass"
+        ],
+        "color": [
+            "VINTAGE GOLD + BLACK"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW099-ACR001X_3YN14_OS_A",
+        "product_description_1": "HANDMADE ELEMENTS WITH RIBBED DETAILING AND HAND-APPLIED BLACK SWAROVSKI CRYSTAL CABOCHONS SPRING MECHANISM ; ENGRAVED TOM FORD MADE IN ITALY LOGO BRASS: 100% BRASS CRYSTAL STONES: ;100% SWAROVSKI CRYSTAL MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:34",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-dome-earrings/JW128-AMT001X.html",
+        "product_name": "BRASS DOME EARRINGS",
+        "product_code": "5595599393",
+        "price": 770,
+        "currency": "GBP",
+        "subcategory": "earrings",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW128-AMT001X_1Y049_OS_A",
+        "product_description_1": "DOME-SHAPED ELEMENTS SNAKE CHAIN CLIP-ON CLOSURE ENGRAVED LOGO 100% BRASS NICKEL FREE ONE SIZE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:34",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-cordage-bracelet/JW090-AMT001X.html",
+        "product_name": "BRASS CORDAGE BRACELET",
+        "product_code": "5221277527",
+        "price": 1070,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW090-AMT001X_1Y049_OS_A",
+        "product_description_1": "OVAL CHAIN LINKS ;EMBELLISHED WITH KNOTTED ROPE DETAIL T-BAR ADJUSTABLE CLOSURE ; 100% BRASS ; ENGRAVED LOGO NICKEL FREE",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:34",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-muse-cuff/JW034-AMT001X.html",
+        "product_name": "BRASS MUSE CUFF",
+        "product_code": "JW034-AMT001X",
+        "price": 480,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW034-AMT001X_1Y049_OS_A",
+        "product_description_1": "ORGANIC SHAPE HANDMADE BRASS ELEMENTS ENGRAVED LOGO SPRING CLOSURE NICKEL FREE 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:34",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-and-crystal-cabochons-bracelet/JW097-ACR001X.html",
+        "product_name": "BRASS AND CRYSTAL CABOCHONS BRACELET",
+        "product_code": "JW097-ACR001X",
+        "price": 1820,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass"
+        ],
+        "color": [
+            "VINTAGE GOLD + BLACK"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW097-ACR001X_3YN14_OS_A",
+        "product_description_1": "HANDMADE ELEMENTS WITH RIBBED DETAILING HAND-APPLIED BLACK SWAROVSKI ;CRYSTAL CABOCHONS CLIP CLOSURE ENGRAVED TOM FORD MADE IN ITALY LOGO ; BRASS: 100% BRASS CRYSTAL STONES: ;100% SWAROVSKI CRYSTAL MADE IN ITALY ;",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:35",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-dome-lariat-necklace/JW125-AMT001X.html",
+        "product_name": "BRASS DOME LARIAT NECKLACE",
+        "product_code": "5595599392",
+        "price": 870,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW125-AMT001X_1Y049_OS_A",
+        "product_description_1": "DOME-SHAPED ELEMENT SNAKE CHAIN ADJUSTABLE ENGRAVED LOGO 100% BRASS NICKEL FREE ONE SIZE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:35",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-arp-cuff/JW065-AMT001X.html",
+        "product_name": "BRASS ARP CUFF",
+        "product_code": "JW065-AMT001X",
+        "price": 670,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW065-AMT001X_1Y049_OS_A",
+        "product_description_1": "DROP SHAPED CUFF SPRING CLOSURE ENGRAVED LOGO 100% BRASS NICKEL FREE",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:35",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-moon-lariat-necklace/JW022-AMT001X.html",
+        "product_name": "BRASS MOON LARIAT NECKLACE",
+        "product_code": "5689657954",
+        "price": 830,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW022-AMT001X_1Y049_OS_A",
+        "product_description_1": "TEXTURED ELEMENTS T-BAR CLOSURE NICKEL FREE 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:35",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/natural-grain-leather-padlock-bracelet/JW158-LCL490G.html",
+        "product_name": "NATURAL GRAIN LEATHER PADLOCK BRACELET",
+        "product_code": "JW158-LCL490G",
+        "price": 480,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "leather",
+            "metal"
+        ],
+        "color": [
+            "BLACK",
+            "DARK OLIVE"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW158-LCL490G_1E006_OS_A",
+        "product_description_1": "SIGNATURE PADLOCK METAL HARDWARE (100% BRASS) ADJUSTABLE LEATHER STRAP BUCKLE CLOSURE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:35",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-amor-bracelet/JW072-AMT001P.html",
+        "product_name": "BRASS AMOR BRACELET",
+        "product_code": "JW072-AMT001P",
+        "price": 1270,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "PALE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW072-AMT001P_1Y002_OS_A",
+        "product_description_1": "HANDCRAFTED SCULPTURAL HEART-SHAPED LINKS THAT CREATE A CONTINUOUSLY CONNECTED MOTIF ; CLIP CLOSURE ENGRAVED LOGO 100% BRASS NICKEL FREE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:36",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-and-leather-amor-necklace/JW093-ALE002P.html",
+        "product_name": "BRASS AND LEATHER AMOR NECKLACE",
+        "product_code": "5221277497",
+        "price": 570,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "leather",
+            "nickel"
+        ],
+        "color": [
+            "PALE GOLD + BLACK"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW093-ALE002P_3YN17_OS_A",
+        "product_description_1": "HANDCRAFTED SCULPTURAL HEART-SHAPED PENDANT PENDANT 100% BRASS BLACK LEATHER CORD ADJUSTABLE LOBSTER HOOK CLOSURE ; ENGRAVED LOGO NICKEL FREE 90% BRASS + 10% CALF LEATHER",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:36",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-moon-bracelet/JW026-AMT001X.html",
+        "product_name": "BRASS MOON BRACELET",
+        "product_code": "5689657953",
+        "price": 730,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW026-AMT001X_1Y049_OS_A",
+        "product_description_1": "TEXTURED ELEMENTS ADJUSTABLE T-BAR CLOSURE NICKEL FREE 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:36",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-and-crystal-cabochon-lariat-necklace/JW101-ACR001X.html",
+        "product_name": "BRASS AND CRYSTAL CABOCHON LARIAT NECKLACE",
+        "product_code": "5595533301",
+        "price": 1270,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "metal"
+        ],
+        "color": [
+            "VINTAGE GOLD + BLACK"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW101-ACR001X_3YN14_OS_A",
+        "product_description_1": "HANDMADE ELEMENTS WITH RIBBED DETAILING AND HAND-APPLIED BLACK SWAROVSKI CRYSTAL CABOCHONS LARIAT NECKLACE EMBELLISHED WITH FRINGED METAL TASSELS ; ADJUSTABLE ENGRAVED TOM FORD MADE IN ITALY LOGO ; BRASS: 100% BRASS CRYSTAL STONES: ;100% SWAROVSKI CRYSTAL MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:36",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-and-tiger-eye-angelica-cuff/JW114-AHD001X.html",
+        "product_name": "BRASS AND TIGER EYE ANGELICA CUFF",
+        "product_code": "JW114-AHD001X",
+        "price": 770,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "brass",
+            "gold"
+        ],
+        "color": [
+            "VINTAGE GOLD + BROWN"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "tiger eye": null
+            }
+        ],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW114-AHD001X_3YB04_OS_A",
+        "product_description_1": "GOLD-TONE SLIP-ON OPEN CUFF ADORNED WITH A TIGER EYE STONE ENGRAVED TOM FORD MADE IN ITALY LOGO 100% BRASS MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:36",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-and-leather-amor-necklace/JW093-ALE002X.html",
+        "product_name": "BRASS AND LEATHER AMOR NECKLACE",
+        "product_code": "5221277496",
+        "price": 640,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "leather",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD + BLACK"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW093-ALE002X_3YN16_OS_A",
+        "product_description_1": "HANDCRAFTED SCULPTURAL HEART-SHAPED PENDANT PENDANT 100% BRASS ; BLACK LEATHER CORD ADJUSTABLE LOBSTER HOOK CLOSURE ; ENGRAVED LOGO NICKEL FREE 90% BRASS + 10% CALF LEATHER",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:36",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-arrow-earrings/JW146-AMT001X.html",
+        "product_name": "BRASS ARROW EARRINGS",
+        "product_code": "5955201883",
+        "price": 340,
+        "currency": "GBP",
+        "subcategory": "earrings",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW146-AMT001X_1Y049_OS_A",
+        "product_description_1": "CLIP-ON CLOSURE ENGRAVED LOGO 100% BRASS NICKEL FREE ONE SIZE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:36",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/vintage-gold-brass-amy-ring/JW156-AMT001X.html",
+        "product_name": "VINTAGE GOLD BRASS AMY RING",
+        "product_code": "JW156-AMT001X",
+        "price": 280,
+        "currency": "GBP",
+        "subcategory": "ring",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW156-AMT001X_1Y049_OS_A",
+        "product_description_1": "100% BRASS ENGRAVED LOGO NICKEL FREE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:36",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-bracelet/JW110-AMT001X.html",
+        "product_name": "BRASS BRACELET",
+        "product_code": "JW110-AMT001X",
+        "price": 1130,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "gold"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW110-AMT001X_1Y049_OS_A",
+        "product_description_1": "GOLD-TONE DOUBLE CUFF BRACELET LINK BY CHAIN MAGNETIC CLOSURE ENGRAVED TOM FORD MADE IN ITALY LOGO 100% BRASS MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:36",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-arrow-torque/JW132-AMT001X.html",
+        "product_name": "BRASS ARROW TORQUE",
+        "product_code": "5955201522",
+        "price": 770,
+        "currency": "GBP",
+        "subcategory": "torque",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW132-AMT001X_1Y049_OS_A",
+        "product_description_1": "SLIP-ON OPEN NECKLACE ENGRAVED LOGO 100% BRASS NICKEL FREE ONE SIZE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:37",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-cordage-choker/JW091-AMT001X.html",
+        "product_name": "BRASS CORDAGE CHOKER",
+        "product_code": "5221277529",
+        "price": 2140,
+        "currency": "GBP",
+        "subcategory": "choker",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW091-AMT001X_1Y049_OS_A",
+        "product_description_1": "OVAL CHAIN LINKS ;EMBELLISHED WITH KNOTTED ROPE DETAIL T-BAR ADJUSTABLE CLOSURE ; ;ONE SIZE 100% BRASS ; ENGRAVED LOGO NICKEL FREE",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:37",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-amor-bracelet/JW072-AMT001X.html",
+        "product_name": "BRASS AMOR BRACELET",
+        "product_code": "JW072-AMT001X",
+        "price": 1270,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW072-AMT001X_1Y049_OS_A",
+        "product_description_1": "HANDCRAFTED SCULPTURAL HEART-SHAPED LINKS CLIP CLOSURE ENGRAVED LOGO 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:37",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-solar-cuff/JW052-AMT001X.html",
+        "product_name": "BRASS SOLAR CUFF",
+        "product_code": "JW052-AMT001X",
+        "price": 930,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "gold",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW052-AMT001X_1Y049_OS_A",
+        "product_description_1": "GOLD-TONE CROC-EFFECT CONE SHAPED CUFF MAGNETIC AND CLIP CLOSURE ENGRAVED LOGO NICKEL FREE",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:37",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-cordage-bracelet/JW090-AMT001P.html",
+        "product_name": "BRASS CORDAGE BRACELET",
+        "product_code": "5221277528",
+        "price": 970,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "PALE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW090-AMT001P_1Y002_OS_A",
+        "product_description_1": "OVAL CHAIN LINKS ;EMBELLISHED WITH KNOTTED ROPE DETAIL T-BAR ADJUSTABLE CLOSURE ; AVAILABLE IN S/M – M/L 100% BRASS ; ENGRAVED LOGO NICKEL FREE",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:37",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-muse-lariat-necklace/JW039-AMT001X.html",
+        "product_name": "BRASS MUSE LARIAT NECKLACE",
+        "product_code": "5221205387",
+        "price": 1570,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW039-AMT001X_1Y049_OS_A",
+        "product_description_1": "HANDMADE CHAIN ENGRAVED LOGO NICKEL ;FREE 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:37",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-croc-lariat-necklace/JW030-AMT001X.html",
+        "product_name": "BRASS CROC LARIAT NECKLACE",
+        "product_code": "5689698536",
+        "price": 1950,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "gold",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW030-AMT001X_1Y049_OS_A",
+        "product_description_1": "GOLD-TONE CROC-EFFECT LARIAT NECKLACE ADJUSTABLE HOOK CLOSURE ENGRAVED LOGO NICKEL FREE 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:37",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-muse-torque/JW036-AMT001X.html",
+        "product_name": "BRASS MUSE TORQUE",
+        "product_code": "5689698742",
+        "price": 770,
+        "currency": "GBP",
+        "subcategory": "torque",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW036-AMT001X_1Y049_OS_A",
+        "product_description_1": "ORGANIC SHAPE HANDMADE BRASS ELEMENTS ENGRAVED LOGO SPRING CLOSURE NICKEL FREE 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:37",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-amor-lariat-necklace/JW134-AMT001X.html",
+        "product_name": "BRASS AMOR LARIAT NECKLACE",
+        "product_code": "5595597821",
+        "price": 1130,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW134-AMT001X_1Y049_OS_A",
+        "product_description_1": "ADJUSTABLE HOOK CLOSURE ENGRAVED LOGO 100% BRASS NICKEL FREE ONE SIZE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:38",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/vintage-gold-brass-amy-choker/JW155-AMT001X.html",
+        "product_name": "VINTAGE GOLD BRASS AMY CHOKER",
+        "product_code": "5955244281",
+        "price": 1130,
+        "currency": "GBP",
+        "subcategory": "choker",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW155-AMT001X_1Y049_OS_A",
+        "product_description_1": "100% BRASS ADJUSTABLE LOBSTER CLASP ENGRAVED LOGO NICKEL FREE",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:38",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-amor-earrings/JW141-AMT001X.html",
+        "product_name": "BRASS AMOR EARRINGS",
+        "product_code": "5595599396",
+        "price": 480,
+        "currency": "GBP",
+        "subcategory": "earrings",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW141-AMT001X_1Y049_OS_A",
+        "product_description_1": "AMOR HEART DETAIL ENGRAVED LOGO PIN BUTTERFLY CLOSURE 100% BRASS NICKEL FREE ONE SIZE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:38",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-and-crystal-cabochons-ring/JW100-ACR001X.html",
+        "product_name": "BRASS AND CRYSTAL CABOCHONS RING",
+        "product_code": "JW100-ACR001X",
+        "price": 480,
+        "currency": "GBP",
+        "subcategory": "ring",
+        "material": [
+            "brass"
+        ],
+        "color": [
+            "VINTAGE GOLD + BLACK"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S",
+            "M"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW100-ACR001X_3YN14_OS_A",
+        "product_description_1": "HANDMADE ELEMENTS WITH RIBBED DETAILING AND HAND-APPLIED BLACK SWAROVSKI CRYSTAL CABOCHONS ENGRAVED TOM FORD MADE IN ITALY LOGO ; BRASS: 100% BRASS CRYSTAL STONES: ;100% SWAROVSKI CRYSTAL MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:38",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-and-tiger-eye-angelica-necklace/JW117-AHD001X.html",
+        "product_name": "BRASS AND TIGER EYE ANGELICA NECKLACE",
+        "product_code": "5595537056",
+        "price": 770,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass"
+        ],
+        "color": [
+            "VINTAGE GOLD + BROWN"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [
+            {
+                "tiger eye": null
+            }
+        ],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW117-AHD001X_3YB04_OS_A",
+        "product_description_1": "PENDANT WITH TIGER EYE NATURAL STONE ; RING CLASP CLOSURE ENGRAVED TOM FORD MADE IN ITALY LOGO 100% BRASS MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:38",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-and-crystal-cabochons-cuff/JW098-ACR001X.html",
+        "product_name": "BRASS AND CRYSTAL CABOCHONS CUFF",
+        "product_code": "JW098-ACR001X",
+        "price": 970,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "brass"
+        ],
+        "color": [
+            "VINTAGE GOLD + BLACK"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW098-ACR001X_3YN14_OS_A",
+        "product_description_1": "HANDMADE ELEMENTS WITH RIBBED DETAILING AND HAND-APPLIED BLACK SWAROVSKI CRYSTAL CABOCHONS SPRING MECHANISM ; ENGRAVED TOM FORD MADE IN ITALY LOGO ; BRASS: 100% BRASS CRYSTAL STONES: ;100% SWAROVSKI CRYSTAL MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:38",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-croc-cuff/JW031-AMT001X.html",
+        "product_name": "BRASS CROC CUFF",
+        "product_code": "JW031-AMT001X",
+        "price": 1570,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "brass",
+            "gold",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW031-AMT001X_1Y049_OS_A",
+        "product_description_1": "GOLD-TONE CROC-EFFECT CUFF CLIP CLOSURE ENGRAVED LOGO NICKEL FREE 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:38",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-ella-necklace/JW121-AMT001X.html",
+        "product_name": "BRASS ELLA NECKLACE",
+        "product_code": "5955201516",
+        "price": 1130,
+        "currency": "GBP",
+        "subcategory": "necklace",
+        "material": [
+            "brass",
+            "metal",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW121-AMT001X_1Y049_OS_A",
+        "product_description_1": "DOUBLE RING CHAIN WITH METAL BAR TASSELS AND FRINGED-CHAIN DETAIL ADJUSTABLE TOGGLE CLOSURE ENGRAVED LOGO 100% BRASS NICKEL FREE ONE SIZE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:38",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-croc-earrings/JW032-AMT001X.html",
+        "product_name": "BRASS CROC EARRINGS",
+        "product_code": "5689698535",
+        "price": 670,
+        "currency": "GBP",
+        "subcategory": "earrings",
+        "material": [
+            "brass",
+            "gold",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW032-AMT001X_1Y049_OS_A",
+        "product_description_1": "GOLD-TONE CROC-EFFECT EARRINGS CLIP-ON CLOSURE ENGRAVED LOGO NICKEL FREE 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:38",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-athena-bracelet/JW085-AMT001X.html",
+        "product_name": "BRASS ATHENA BRACELET",
+        "product_code": "JW085-AMT001X",
+        "price": 1320,
+        "currency": "GBP",
+        "subcategory": "bracelet",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M",
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW085-AMT001X_1Y049_OS_A",
+        "product_description_1": "HANDCRAFTED SCULPTURAL HAMMERED ELEMENT CLIP CLOSURE ; AVAILABLE IN TWO SIZES: S/M – M/L ENGRAVED LOGO 100% BRASS NICKEL FREE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:38",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-juno-cuff/JW049-AMT001X.html",
+        "product_name": "BRASS JUNO CUFF",
+        "product_code": "JW049-AMT001X",
+        "price": 770,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "brass",
+            "gold",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW049-AMT001X_1Y049_OS_A",
+        "product_description_1": "GOLD-TONE HANDMADE CUFF ENGRAVED LOGO NICKEL FREE 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:39",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-arrow-armlet/JW131-AMT001X.html",
+        "product_name": "BRASS ARROW ARMLET",
+        "product_code": "JW131-AMT001X",
+        "price": 670,
+        "currency": "GBP",
+        "subcategory": "armlet",
+        "material": [
+            "brass",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "M"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW131-AMT001X_1Y049_OS_A",
+        "product_description_1": "SLIP-ON OPEN ARMLET ENGRAVED LOGO 100% BRASS NICKEL FREE MADE IN ITALY",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:40",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-franca-cuff/JW042-AMT001X.html",
+        "product_name": "BRASS FRANCA CUFF",
+        "product_code": "JW042-AMT001X",
+        "price": 770,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "brass",
+            "gold",
+            "nickel"
+        ],
+        "color": [
+            "VINTAGE GOLD"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "M-L"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW042-AMT001X_1Y049_OS_A",
+        "product_description_1": "GOLD-TONE HANDMADE CUFF ENGRAVED LOGO NICKEL FREE 100% BRASS",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-09T20:15:40",
+        "brand": "TOM FORD",
+        "category": "JEWELRY",
+        "country": "UK",
+        "language": "en",
+        "product_url": "https://www.tomfordfashion.co.uk/en-gb/brass-and-glossy-stamped-crocodile-leather-solar-cuff/JW020-ALE001X.html",
+        "product_name": "BRASS AND GLOSSY STAMPED CROCODILE LEATHER SOLAR CUFF",
+        "product_code": "JW020-ALE001X",
+        "price": 870,
+        "currency": "GBP",
+        "subcategory": "cuff",
+        "material": [
+            "brass",
+            "calfskin",
+            "crocodile leather",
+            "nickel"
+        ],
+        "color": [
+            "BLACK"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": [],
+        "size": [
+            "S-M"
+        ],
+        "product_image_url": "https://cdn.media.amplience.net/i/tom_ford/JW020-ALE001X_1N001_OS_A",
+        "product_description_1": "CONE SHAPED CUFF GLOSSY STAMPED CROCODILE LEATHER INSERT MAGNETIC AND CLIP CLOSURE NICKEL FREE 70% BRASS/ 30% GLOSSY STAMPED CROCODILE LEATHER (100% CALFSKIN)",
+        "product_description_2": null,
+        "product_description_3": null
+    }
+]

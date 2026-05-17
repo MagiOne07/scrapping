@@ -1,0 +1,786 @@
+[
+    {
+        "date": "2025-07-02T23:36:53",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXEYWG0016",
+        "product_name": "Wulu",
+        "product_code": "AAAXXEYWG0016",
+        "price": 800,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K white gold"
+        ],
+        "color": [
+            "Gold",
+            "White",
+            "White Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62742/conversions/1506594395_ch-016-wg-thumb.png",
+        "product_description_1": "Trace chain in 18K white gold, length 16 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:36:53",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXFBWG0024",
+        "product_name": "Wulu",
+        "product_code": "AAAXXFBWG0024",
+        "price": 4660,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K white gold"
+        ],
+        "color": [
+            "Gold",
+            "White",
+            "White Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62234/conversions/1456307385_nl-024-wg-thumb.png",
+        "product_description_1": "Cable chain in 18K white gold, length 24 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:36:54",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXFBRG0024",
+        "product_name": "Wulu",
+        "product_code": "AAAXXFBRG0024",
+        "price": 4660,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62230/conversions/1456307311_nl-024-rg-thumb.png",
+        "product_description_1": "Cable chain in 18K rose gold, length 24 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:36:55",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXEYWG0024",
+        "product_name": "Wulu",
+        "product_code": "AAAXXEYWG0024",
+        "price": 2330,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K white gold"
+        ],
+        "color": [
+            "Gold",
+            "White",
+            "White Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62874/conversions/1506594467_ch-024-wg-thumb.png",
+        "product_description_1": "Trace chain in 18K white gold, adjustable length 22-24 inches",
+        "product_description_2": "(24 inches adjustable at 22 inches)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:36:55",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXEYRG0016",
+        "product_name": "Wulu",
+        "product_code": "AAAXXEYRG0016",
+        "price": 800,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/63978/conversions/1612249066_0_ch-016-rg-thumb.png",
+        "product_description_1": "Trace chain in 18K rose gold, length 16 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:36:55",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXEYRG0024",
+        "product_name": "Wulu",
+        "product_code": "AAAXXEYRG0024",
+        "price": 2330,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62870/conversions/1506594435_ch-024-rg-thumb.png",
+        "product_description_1": "Trace chain in 18K rose gold, adjustable length 22-24 inches",
+        "product_description_2": "(24 inches adjustable at 22 inches)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:36:57",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXEYRG0022",
+        "product_name": "Wulu",
+        "product_code": "AAAXXEYRG0022",
+        "price": 1600,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/64222/conversions/1642997109_0_ch-022-rg-thumb.png",
+        "product_description_1": "Trace chain in 18K rose gold, adjustable length 20-22 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:36:59",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXEYWG0018",
+        "product_name": "Wulu",
+        "product_code": "AAAXXEYWG0018",
+        "price": 1260,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K white gold"
+        ],
+        "color": [
+            "Gold",
+            "White",
+            "White Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62178/conversions/1456306204_ch-018-wg-thumb.png",
+        "product_description_1": "Trace chain in 18K white gold, adjustable length 16-18 inches",
+        "product_description_2": "(Adjustable at 16 inches)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:05",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXEZRG0018",
+        "product_name": "Yu Yi",
+        "product_code": "AAAXXEZRG0018",
+        "price": 2600,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/63982/conversions/1612250004_0_nlyy-024-rg-thumb.png",
+        "product_description_1": "Yu Yi chain in 18K rose gold, adjustable length 16-18 inches",
+        "product_description_2": "(18 inches adjustable at 16 inches)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:06",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXEYRG0018",
+        "product_name": "Wulu",
+        "product_code": "AAAXXEYRG0018",
+        "price": 1260,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62170/conversions/1456305949_ch-018-rg-thumb.png",
+        "product_description_1": "Trace chain in 18K rose gold, adjustable length 16-18 inches",
+        "product_description_2": "(Adjustable at 16 inches)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:08",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXFCRGDI32",
+        "product_name": "Wulu",
+        "product_code": "AAAXXFCRGDI32",
+        "price": 10120,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62734/conversions/1519192385_nl-032-rgd-thumb.png",
+        "product_description_1": "Sliding clasp chain in 18K rose gold set with diamonds, length 32 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:09",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXFKWG0070",
+        "product_name": "Wulu",
+        "product_code": "AAAXXFKWG0070",
+        "price": 2400,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K white gold"
+        ],
+        "color": [
+            "Gold",
+            "White",
+            "White Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62158/conversions/1456305721_bl-007-wg-thumb.png",
+        "product_description_1": "Cable chain in 18K white gold, length 7 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:13",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXEYWG0022",
+        "product_name": "Wulu",
+        "product_code": "AAAXXEYWG0022",
+        "price": 1600,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K white gold"
+        ],
+        "color": [
+            "Gold",
+            "White",
+            "White Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/64218/conversions/1642996951_0_ch-022-wg-thumb.png",
+        "product_description_1": "Trace chain in 18K white gold, adjustable length 20-22 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:14",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXAMRGDI",
+        "product_name": "Wulu",
+        "product_code": "AAAXXAMRGDI",
+        "price": 1460,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/63434/conversions/1576648950_0_br-145-rgd-flat-thumb.png",
+        "product_description_1": "Three-chain interchangeable bracelet in 18K rose gold set with diamonds",
+        "product_description_2": "(Wearable length - 14.5/15.5/16.5/17.5cm)(Buckle sold separately)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:17",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXFBWG0032",
+        "product_name": "Wulu",
+        "product_code": "AAAXXFBWG0032",
+        "price": 5850,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K white gold"
+        ],
+        "color": [
+            "Gold",
+            "White",
+            "White Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62254/conversions/1456307677_nl-032-wg-thumb.png",
+        "product_description_1": "Cable chain in 18K white gold, length 32 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:19",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/WUB30ABRGJE",
+        "product_name": "Wulu",
+        "product_code": "WUB30ABRGJE",
+        "price": 5860,
+        "currency": "USD",
+        "subcategory": "buckle",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/63598/conversions/1587012489_0_wu-030-bu-rgdgje-thumb.png",
+        "product_description_1": "Wulu interchangeable buckle in 18K rose gold set with jade and diamonds",
+        "product_description_2": "(Straps, bracelet and bangle are sold separately)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:19",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXEZRG0024",
+        "product_name": "Wulu",
+        "product_code": "AAAXXEZRG0024",
+        "price": 3920,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/63986/conversions/1612251124_0_nlyy-024-rg-thumb.png",
+        "product_description_1": "Yu Yi chain in 18K rose gold, adjustable length 22-24 inches",
+        "product_description_2": "(24 inches adjustable at 22 inches)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:21",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXFBRG0032",
+        "product_name": "Wulu",
+        "product_code": "AAAXXFBRG0032",
+        "price": 5850,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62250/conversions/1456307605_nl-032-rg-thumb.png",
+        "product_description_1": "Cable chain in 18K rose gold, length 32 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:21",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAGXXAPRG00",
+        "product_name": "Wulu",
+        "product_code": "AAGXXAPRG00",
+        "price": 4630,
+        "currency": "USD",
+        "subcategory": "Bangle",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/63358/conversions/1570514941_wu-030-bu-rgd-bn-155-rg-thumb.png",
+        "product_description_1": "Woven interchangeable bangle in 18K rose gold set with diamonds",
+        "product_description_2": "(Wearable length - 15.5/16.5/17.5cm)(Buckle sold separately)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:23",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/WUB30ABRGMP",
+        "product_name": "Wulu",
+        "product_code": "WUB30ABRGMP",
+        "price": 4780,
+        "currency": "USD",
+        "subcategory": "buckle",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/63610/conversions/1587012832_0_wu-030-bu-rgdmop-thumb.png",
+        "product_description_1": "Wulu interchangeable buckle in 18K rose gold set with mother-of-pearl and diamonds",
+        "product_description_2": "(Straps, bracelet and bangle are sold separately)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:23",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXFCWGDI32",
+        "product_name": "Wulu",
+        "product_code": "AAAXXFCWGDI32",
+        "price": 10120,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K white gold"
+        ],
+        "color": [
+            "Gold",
+            "White",
+            "White Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62738/conversions/1519192308_nl-032-wgd-thumb.png",
+        "product_description_1": "Sliding clasp chain in 18K white gold set with diamonds, length 32 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:24",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/WUB30AARGDI",
+        "product_name": "Wulu",
+        "product_code": "WUB30AARGDI",
+        "price": 4170,
+        "currency": "USD",
+        "subcategory": "buckle",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/63278/conversions/1628492692_0_wu-030-bu-rgd-thumb.png",
+        "product_description_1": "Wulu interchangeable buckle in 18K rose gold set with diamonds",
+        "product_description_2": "(Straps, bracelet and bangle are sold separately)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:25",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXFEWGDI",
+        "product_name": "Wulu",
+        "product_code": "AAAXXFEWGDI",
+        "price": 1730,
+        "currency": "USD",
+        "subcategory": "pin",
+        "material": [
+            "18K white gold"
+        ],
+        "color": [
+            "Gold",
+            "White",
+            "White Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/61409/conversions/1442401777_49_PN-RD-WGD-LARGE-thumb.png",
+        "product_description_1": "Round pin in 18K white gold set with diamonds",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:25",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/WUB30ABRGRA",
+        "product_name": "Wulu",
+        "product_code": "WUB30ABRGRA",
+        "price": 4780,
+        "currency": "USD",
+        "subcategory": "buckle",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Red",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/63482/conversions/1578453187_0_wu-030-bu-rgdra-thumb.png",
+        "product_description_1": "Wulu interchangeable buckle in 18K rose gold set with red agate and diamonds",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:25",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAGXXAMRGDI",
+        "product_name": "Wulu",
+        "product_code": "AAGXXAMRGDI",
+        "price": 12240,
+        "currency": "USD",
+        "subcategory": "Bangle",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/63354/conversions/1567151110_wu-030-bu-rgd-bn-155-rgd-thumb.png",
+        "product_description_1": "Interchangeable bangle in 18K rose gold set with diamonds",
+        "product_description_2": "(Wearable length - 15.5/16.5/17.5cm)(Buckle sold separately)",
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:28",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXFERGDI",
+        "product_name": "Wulu",
+        "product_code": "AAAXXFERGDI",
+        "price": 1730,
+        "currency": "USD",
+        "subcategory": "pin",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": true,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/61413/conversions/1442401829_48_PN-RD-RGD-LARGE-thumb.png",
+        "product_description_1": "Round pin in 18K rose gold set with diamonds",
+        "product_description_2": null,
+        "product_description_3": null
+    },
+    {
+        "date": "2025-07-02T23:37:32",
+        "brand": "QEELIN",
+        "category": "JEWELRY",
+        "country": "US",
+        "language": "en",
+        "product_url": "https://www.qeelin.com/en/selections/accessories/AAAXXFKRG0070",
+        "product_name": "Wulu",
+        "product_code": "AAAXXFKRG0070",
+        "price": 2400,
+        "currency": "USD",
+        "subcategory": "chain",
+        "material": [
+            "18K rose gold"
+        ],
+        "color": [
+            "Gold",
+            "Rose",
+            "Rose Gold"
+        ],
+        "diamonds": false,
+        "diamond_carats": [],
+        "gemstone": NaN,
+        "size": [],
+        "product_image_url": "https://cms.qeelin.com/storage/62154/conversions/1456305690_bl-007-rg-thumb.png",
+        "product_description_1": "Cable chain in 18K rose gold, length 7 inches",
+        "product_description_2": null,
+        "product_description_3": null
+    }
+]

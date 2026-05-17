@@ -1,0 +1,11 @@
+{
+  "us":  ["https://cms.qeelin.com/api/en/jewellery/category/rings?sort=*&region=US"],
+  "au":  ["https://cms.qeelin.com/api/en/jewellery/category/rings?sort=*&region=AU"],
+  "sg":  ["https://cms.qeelin.com/api/en/jewellery/category/rings?sort=*&region=SG"],
+  "hk":  ["https://cms.qeelin.com/api/en/jewellery/category/rings?sort=*&region=HK"],
+  "fr":  ["https://cms.qeelin.com/api/en/jewellery/category/rings?sort=*&region=FR"],
+  "cn":  ["https://cms.qeelinchina.com/api/sc/jewellery/category/rings?sort=*&region=MO"],
+  "tw":  ["https://cms.qeelin.com/api/en/jewellery/category/rings?sort=*&region=TW"],
+  "jp":  ["https://cms.qeelin.com/api/en/jewellery/category/rings?sort=*&region=JP"],
+  "kr":  ["https://cms.qeelin.com/api/en/jewellery/category/rings?sort=*&region=KR"]
+}

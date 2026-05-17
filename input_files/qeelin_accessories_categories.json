@@ -1,0 +1,11 @@
+{
+  "us":  ["https://cms.qeelin.com/api/en/selection/accessories?sort=*&region=US"],
+  "au":  ["https://cms.qeelin.com/api/en/selection/accessories?sort=*&region=AU"],
+  "sg":  ["https://cms.qeelin.com/api/en/selection/accessories?sort=*&region=SG"],
+  "hk":  ["https://cms.qeelin.com/api/en/selection/accessories?sort=*&region=HK"],
+  "fr":  ["https://cms.qeelin.com/api/en/selection/accessories?sort=*&region=FR"],
+  "cn":  ["https://cms.qeelinchina.com/api/sc/selection/accessories?sort=*&region=MO"],
+  "tw":  ["https://cms.qeelin.com/api/en/selection/accessories?sort=*&region=TW"],
+  "jp":  ["https://cms.qeelin.com/api/en/selection/accessories?sort=*&region=JP"],
+  "kr":  ["https://cms.qeelin.com/api/en/selection/accessories?sort=*&region=KR"]
+}

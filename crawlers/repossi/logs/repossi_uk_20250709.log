@@ -1,0 +1,120 @@
+{"timestamp": "2025-07-09 20:07:33 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Initiating product listing crawl for brand 'repossi' in the uk", "current_time": "2025-07-09 20:07:33"}
+{"timestamp": "2025-07-09 20:07:33 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Loading cookies and headers for platform 'repossi' in region 'uk'..", "current_time": "2025-07-09 20:07:33"}
+{"timestamp": "2025-07-09 20:07:33 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Fetching page 1 for URL: https://intl.repossi.com/en-gb/collections/all-jewellery", "current_time": "2025-07-09 20:07:33"}
+{"timestamp": "2025-07-09 20:07:36 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-09 20:07:36"}
+{"timestamp": "2025-07-09 20:07:36 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Found 54 product links.", "current_time": "2025-07-09 20:07:36"}
+{"timestamp": "2025-07-09 20:07:36 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Fetching page 2 for URL: https://intl.repossi.com/en-gb/collections/all-jewellery?page=2", "current_time": "2025-07-09 20:07:36"}
+{"timestamp": "2025-07-09 20:07:37 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-09 20:07:37"}
+{"timestamp": "2025-07-09 20:07:37 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Found 51 product links.", "current_time": "2025-07-09 20:07:37"}
+{"timestamp": "2025-07-09 20:07:37 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Fetching page 3 for URL: https://intl.repossi.com/en-gb/collections/all-jewellery?page=3", "current_time": "2025-07-09 20:07:37"}
+{"timestamp": "2025-07-09 20:07:37 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Parsing product links from response...", "current_time": "2025-07-09 20:07:37"}
+{"timestamp": "2025-07-09 20:07:37 IST", "script_name": "repossi", "region": "uk", "level": "WARNING", "message": "No product links found in response.", "current_time": "2025-07-09 20:07:37"}
+{"timestamp": "2025-07-09 20:07:37 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "No next page found. Stopping.", "current_time": "2025-07-09 20:07:37"}
+{"timestamp": "2025-07-09 20:07:37 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Saved 105 links to D:\\gitcode\\jewellery\\luxury-brand-websites-crawler\\jewellery\\input_files\\listing\\repossi_links_uk.json", "current_time": "2025-07-09 20:07:37"}
+{"timestamp": "2025-07-09 20:07:37 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Initiating Product Detail Page (PDP) crawler for 'repossi' in the 'uk' region", "current_time": "2025-07-09 20:07:37"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:39 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:39"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:40 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:40"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:41 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:41"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:42 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:42"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:43 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:43"}
+{"timestamp": "2025-07-09 20:07:44 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:44"}
+{"timestamp": "2025-07-09 20:07:44 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:44"}
+{"timestamp": "2025-07-09 20:07:44 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:44"}
+{"timestamp": "2025-07-09 20:07:44 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:44"}
+{"timestamp": "2025-07-09 20:07:44 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Product data parsed and added to queue.", "current_time": "2025-07-09 20:07:44"}
+{"timestamp": "2025-07-09 20:07:44 IST", "script_name": "repossi", "region": "uk", "level": "INFO", "message": "Data saved to D:\\gitcode\\jewellery\\luxury-brand-websites-crawler\\jewellery\\output_files\\repossi\\uk\\20250709\\repossi_product_uk_20250709.xlsx and .json", "current_time": "2025-07-09 20:07:44"}

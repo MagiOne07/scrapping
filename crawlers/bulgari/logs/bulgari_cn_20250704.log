@@ -1,0 +1,560 @@
+{"timestamp": "2025-07-04 21:50:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Initiating product listing crawl for brand 'bulgari' in the cn", "current_time": "2025-07-04 21:50:23"}
+{"timestamp": "2025-07-04 21:50:24 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Loading cookies and headers for platform 'bulgari' in region 'cn'..", "current_time": "2025-07-04 21:50:24"}
+{"timestamp": "2025-07-04 21:50:24 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Loading params for platform 'bulgari' in region 'cn'..", "current_time": "2025-07-04 21:50:24"}
+{"timestamp": "2025-07-04 21:50:44 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Saved 277 links to C:\\jewellery_latest\\luxury-brand-websites-crawler\\jewellery\\input_files\\listing\\bulgari_links_cn.json", "current_time": "2025-07-04 21:50:44"}
+{"timestamp": "2025-07-04 21:50:44 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Initiating Product Detail Page (PDP) crawler for 'bulgari' in the 'cn' region", "current_time": "2025-07-04 21:50:44"}
+{"timestamp": "2025-07-04 21:50:46 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:46"}
+{"timestamp": "2025-07-04 21:50:46 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:46"}
+{"timestamp": "2025-07-04 21:50:46 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:46"}
+{"timestamp": "2025-07-04 21:50:46 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:46"}
+{"timestamp": "2025-07-04 21:50:46 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:46"}
+{"timestamp": "2025-07-04 21:50:46 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:46"}
+{"timestamp": "2025-07-04 21:50:46 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:46"}
+{"timestamp": "2025-07-04 21:50:46 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:46"}
+{"timestamp": "2025-07-04 21:50:46 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:46"}
+{"timestamp": "2025-07-04 21:50:46 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:46"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:47 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:47"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:48 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:48"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:49 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:49"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:50 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:50"}
+{"timestamp": "2025-07-04 21:50:51 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:51"}
+{"timestamp": "2025-07-04 21:50:51 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:51"}
+{"timestamp": "2025-07-04 21:50:51 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:51"}
+{"timestamp": "2025-07-04 21:50:51 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:51"}
+{"timestamp": "2025-07-04 21:50:51 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:51"}
+{"timestamp": "2025-07-04 21:50:51 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:51"}
+{"timestamp": "2025-07-04 21:50:51 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:51"}
+{"timestamp": "2025-07-04 21:50:51 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:51"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:52 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:52"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:53 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:53"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:54 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:54"}
+{"timestamp": "2025-07-04 21:50:55 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:55"}
+{"timestamp": "2025-07-04 21:50:55 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:55"}
+{"timestamp": "2025-07-04 21:50:55 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:55"}
+{"timestamp": "2025-07-04 21:50:55 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:55"}
+{"timestamp": "2025-07-04 21:50:55 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:55"}
+{"timestamp": "2025-07-04 21:50:55 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:55"}
+{"timestamp": "2025-07-04 21:50:55 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:55"}
+{"timestamp": "2025-07-04 21:50:55 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:55"}
+{"timestamp": "2025-07-04 21:50:55 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:55"}
+{"timestamp": "2025-07-04 21:50:55 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:55"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:56 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:56"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:57 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:57"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:58 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:58"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:50:59 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:50:59"}
+{"timestamp": "2025-07-04 21:51:00 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:00"}
+{"timestamp": "2025-07-04 21:51:00 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:00"}
+{"timestamp": "2025-07-04 21:51:00 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:00"}
+{"timestamp": "2025-07-04 21:51:00 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:00"}
+{"timestamp": "2025-07-04 21:51:00 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:00"}
+{"timestamp": "2025-07-04 21:51:00 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:00"}
+{"timestamp": "2025-07-04 21:51:00 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:00"}
+{"timestamp": "2025-07-04 21:51:00 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:00"}
+{"timestamp": "2025-07-04 21:51:01 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:01"}
+{"timestamp": "2025-07-04 21:51:01 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:01"}
+{"timestamp": "2025-07-04 21:51:01 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:01"}
+{"timestamp": "2025-07-04 21:51:01 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:01"}
+{"timestamp": "2025-07-04 21:51:01 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:01"}
+{"timestamp": "2025-07-04 21:51:01 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:01"}
+{"timestamp": "2025-07-04 21:51:01 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:01"}
+{"timestamp": "2025-07-04 21:51:01 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:01"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:02 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:02"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:03 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:03"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:04 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:04"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:05 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:05"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:06 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:06"}
+{"timestamp": "2025-07-04 21:51:07 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:07"}
+{"timestamp": "2025-07-04 21:51:07 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:07"}
+{"timestamp": "2025-07-04 21:51:07 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:07"}
+{"timestamp": "2025-07-04 21:51:07 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:07"}
+{"timestamp": "2025-07-04 21:51:08 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:08"}
+{"timestamp": "2025-07-04 21:51:08 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:08"}
+{"timestamp": "2025-07-04 21:51:08 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:08"}
+{"timestamp": "2025-07-04 21:51:08 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:08"}
+{"timestamp": "2025-07-04 21:51:08 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:08"}
+{"timestamp": "2025-07-04 21:51:08 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:08"}
+{"timestamp": "2025-07-04 21:51:08 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:08"}
+{"timestamp": "2025-07-04 21:51:08 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:08"}
+{"timestamp": "2025-07-04 21:51:09 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:09"}
+{"timestamp": "2025-07-04 21:51:09 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:09"}
+{"timestamp": "2025-07-04 21:51:09 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:09"}
+{"timestamp": "2025-07-04 21:51:09 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:09"}
+{"timestamp": "2025-07-04 21:51:09 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:09"}
+{"timestamp": "2025-07-04 21:51:09 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:09"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:10 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:10"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:11 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:11"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:12 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:12"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:13 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:13"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:14 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:14"}
+{"timestamp": "2025-07-04 21:51:15 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:15"}
+{"timestamp": "2025-07-04 21:51:15 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:15"}
+{"timestamp": "2025-07-04 21:51:15 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:15"}
+{"timestamp": "2025-07-04 21:51:15 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:15"}
+{"timestamp": "2025-07-04 21:51:15 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:15"}
+{"timestamp": "2025-07-04 21:51:15 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:15"}
+{"timestamp": "2025-07-04 21:51:15 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:15"}
+{"timestamp": "2025-07-04 21:51:15 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:15"}
+{"timestamp": "2025-07-04 21:51:15 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:15"}
+{"timestamp": "2025-07-04 21:51:15 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:15"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:16 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:16"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:17 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:17"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:18 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:18"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:19 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:19"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:20 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:20"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:21 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:21"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:22 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:22"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:23 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:23"}
+{"timestamp": "2025-07-04 21:51:24 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:24"}
+{"timestamp": "2025-07-04 21:51:24 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:24"}
+{"timestamp": "2025-07-04 21:51:25 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Status Code: 200", "current_time": "2025-07-04 21:51:25"}
+{"timestamp": "2025-07-04 21:51:25 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data of china region of this product url in scraped successfully", "current_time": "2025-07-04 21:51:25"}
+{"timestamp": "2025-07-04 21:51:25 IST", "script_name": "bulgari", "region": "cn", "level": "INFO", "message": "Data saved to C:\\jewellery_latest\\luxury-brand-websites-crawler\\jewellery\\output_files\\bulgari\\cn\\20250704\\bulgari_product_cn_20250704.xlsx and .json", "current_time": "2025-07-04 21:51:25"}

@@ -1,0 +1,111 @@
+{
+    "us": [
+        "https://www.buccellati.com/en_us/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com/en_us/jewellery/categories/rings.html",
+        "https://www.buccellati.com/en_us/jewellery/categories/eternelle.html",
+        "https://www.buccellati.com/en_us/jewellery/categories/earrings.html",
+        "https://www.buccellati.com/en_us/jewellery/categories/pendants.html",
+        "https://www.buccellati.com/en_us/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com/en_us/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com/en_us/jewellery/categories/brooches.html"
+    ],
+    "uk": [
+        "https://www.buccellati.com/en_gb/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com/en_gb/jewellery/categories/rings.html",
+        "https://www.buccellati.com/en_gb/jewellery/categories/eternelle.html",
+        "https://www.buccellati.com/en_gb/jewellery/categories/earrings.html",
+        "https://www.buccellati.com/en_gb/jewellery/categories/pendants.html",
+        "https://www.buccellati.com/en_gb/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com/en_gb/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com/en_gb/jewellery/categories/brooches.html"
+    ],
+    "sg": [
+        "https://www.buccellati.com/en_sg/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com/en_sg/jewellery/categories/rings.html",
+        "https://www.buccellati.com/en_sg/jewellery/categories/eternelle.html",
+        "https://www.buccellati.com/en_sg/jewellery/categories/earrings.html",
+        "https://www.buccellati.com/en_sg/jewellery/categories/pendants.html",
+        "https://www.buccellati.com/en_sg/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com/en_sg/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com/en_sg/jewellery/categories/brooches.html"
+    ],
+    "hk": [
+        "https://www.buccellati.com/en_hk/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com/en_hk/jewellery/categories/rings.html",
+        "https://www.buccellati.com/en_hk/jewellery/categories/eternelle.html",
+        "https://www.buccellati.com/en_hk/jewellery/categories/earrings.html",
+        "https://www.buccellati.com/en_hk/jewellery/categories/pendants.html",
+        "https://www.buccellati.com/en_hk/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com/en_hk/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com/en_hk/jewellery/categories/brooches.html"
+    ],
+    "ae": [
+        "https://www.buccellati.com/en_ae/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com/en_ae/jewellery/categories/rings.html",
+        "https://www.buccellati.com/en_ae/jewellery/categories/eternelle.html",
+        "https://www.buccellati.com/en_ae/jewellery/categories/earrings.html",
+        "https://www.buccellati.com/en_ae/jewellery/categories/pendants.html",
+        "https://www.buccellati.com/en_ae/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com/en_ae/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com/en_ae/jewellery/categories/brooches.html"
+    ],
+    "fr": [
+        "https://www.buccellati.com/fr_fr/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com/fr_fr/jewellery/categories/rings.html",
+        "https://www.buccellati.com/fr_fr/jewellery/categories/eternelle.html",
+        "https://www.buccellati.com/fr_fr/jewellery/categories/earrings.html",
+        "https://www.buccellati.com/fr_fr/jewellery/categories/pendants.html",
+        "https://www.buccellati.com/fr_fr/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com/fr_fr/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com/fr_fr/jewellery/categories/brooches.html"
+    ],
+    "ch": [
+        "https://www.buccellati.com/fr_ch/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com/fr_ch/jewellery/categories/rings.html",
+        "https://www.buccellati.com/fr_ch/jewellery/categories/eternelle.html",
+        "https://www.buccellati.com/fr_ch/jewellery/categories/earrings.html",
+        "https://www.buccellati.com/fr_ch/jewellery/categories/pendants.html",
+        "https://www.buccellati.com/fr_ch/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com/fr_ch/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com/fr_ch/jewellery/categories/brooches.html"
+    ],
+    "cn": [
+        "https://www.buccellati.com.cn/cn_cn/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com.cn/cn_cn/jewellery/categories/rings.html",
+        "https://www.buccellati.com.cn/cn_cn/jewellery/categories/eternelle.html",
+        "https://www.buccellati.com.cn/cn_cn/jewellery/categories/earrings.html",
+        "https://www.buccellati.com.cn/cn_cn/jewellery/categories/pendants.html",
+        "https://www.buccellati.com.cn/cn_cn/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com.cn/cn_cn/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com.cn/cn_cn/jewelry/categories/brooches.html"
+    ],
+    "tw": [
+        "https://www.buccellati.com/cn_tw/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com/cn_tw/jewellery/categories/rings.html",
+        "https://www.buccellati.com/cn_tw/jewellery/categories/earrings.html",
+        "https://www.buccellati.com/cn_tw/jewellery/categories/pendants.html",
+        "https://www.buccellati.com/cn_tw/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com/cn_tw/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com/cn_tw/jewellery/categories/brooches.html"
+    ],
+    "jp": [
+        "https://www.buccellati.com/jp_jp/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com/jp_jp/jewellery/categories/rings.html",
+        "https://www.buccellati.com/jp_jp/jewellery/categories/eternelle.html",
+        "https://www.buccellati.com/jp_jp/jewellery/categories/earrings.html",
+        "https://www.buccellati.com/jp_jp/jewellery/categories/pendants.html",
+        "https://www.buccellati.com/jp_jp/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com/jp_jp/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com/jp_jp/jewellery/categories/brooches.html"
+    ],
+    "kr": [
+        "https://www.buccellati.com/kr_kr/jewellery/categories/bracelets.html",
+        "https://www.buccellati.com/kr_kr/jewellery/categories/rings.html",
+        "https://www.buccellati.com/kr_kr/jewellery/categories/eternelle.html",
+        "https://www.buccellati.com/kr_kr/jewellery/categories/earrings.html",
+        "https://www.buccellati.com/kr_kr/jewellery/categories/pendants.html",
+        "https://www.buccellati.com/kr_kr/jewellery/categories/necklaces.html",
+        "https://www.buccellati.com/kr_kr/jewellery/categories/cufflinks.html",
+        "https://www.buccellati.com/kr_kr/jewellery/categories/brooches.html"
+    ]
+}

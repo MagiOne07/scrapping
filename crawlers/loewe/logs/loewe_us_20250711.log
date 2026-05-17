@@ -1,0 +1,11 @@
+{"timestamp": "2025-07-11 22:25:17 IST", "script_name": "loewe", "region": "us", "level": "INFO", "message": "Initiating Product Detail Page (PDP) crawler for 'loewe' in the 'us' region", "current_time": "2025-07-11 22:25:17"}
+{"timestamp": "2025-07-11 22:25:18 IST", "script_name": "loewe", "region": "us", "level": "INFO", "message": "Retrying in 1 seconds...", "current_time": "2025-07-11 22:25:18"}
+{"timestamp": "2025-07-11 22:25:21 IST", "script_name": "loewe", "region": "us", "level": "INFO", "message": "Retrying in 2 seconds...", "current_time": "2025-07-11 22:25:21"}
+{"timestamp": "2025-07-11 22:25:24 IST", "script_name": "loewe", "region": "us", "level": "WARNING", "message": "Max retries exceeded for pdp crawler for loewe in us.", "current_time": "2025-07-11 22:25:24"}
+{"timestamp": "2025-07-11 22:25:39 IST", "script_name": "loewe", "region": "us", "level": "INFO", "message": "Initiating product listing crawl for brand 'loewe' in the us", "current_time": "2025-07-11 22:25:39"}
+{"timestamp": "2025-07-11 22:25:40 IST", "script_name": "loewe", "region": "us", "level": "INFO", "message": "Loading cookies and headers for platform 'loewe' in region 'us'..", "current_time": "2025-07-11 22:25:40"}
+{"timestamp": "2025-07-11 22:26:03 IST", "script_name": "loewe", "region": "us", "level": "INFO", "message": "Scraping complete. Total links collected: 0", "current_time": "2025-07-11 22:26:03"}
+{"timestamp": "2025-07-11 22:26:04 IST", "script_name": "loewe", "region": "us", "level": "INFO", "message": "Scraping complete. Total links collected: 0", "current_time": "2025-07-11 22:26:04"}
+{"timestamp": "2025-07-11 22:26:06 IST", "script_name": "loewe", "region": "us", "level": "INFO", "message": "Scraping complete. Total links collected: 0", "current_time": "2025-07-11 22:26:06"}
+{"timestamp": "2025-07-11 22:26:10 IST", "script_name": "loewe", "region": "us", "level": "INFO", "message": "Scraping complete. Total links collected: 0", "current_time": "2025-07-11 22:26:10"}
+{"timestamp": "2025-07-11 22:26:10 IST", "script_name": "loewe", "region": "us", "level": "INFO", "message": "Saved 0 links to D:\\gitcode\\jewellery\\luxury-brand-websites-crawler\\jewellery\\input_files\\listing\\loewe_links_us.json", "current_time": "2025-07-11 22:26:10"}

@@ -1,0 +1,230 @@
+{"timestamp": "2025-07-09 20:33:17 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Initiating product listing crawl for brand 'gucci' in the cn", "current_time": "2025-07-09 20:33:17"}
+{"timestamp": "2025-07-09 20:33:18 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Loading cookies and headers for platform 'gucci' in region 'cn'..", "current_time": "2025-07-09 20:33:18"}
+{"timestamp": "2025-07-09 20:33:18 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Fetching page 1 for URL: https%3A//new-api.gucci.cn/graphql/filteredProducts%3Fp%3D1", "current_time": "2025-07-09 20:33:18"}
+{"timestamp": "2025-07-09 20:33:21 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Received response with status: 200 for page 1", "current_time": "2025-07-09 20:33:21"}
+{"timestamp": "2025-07-09 20:33:21 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:33:21"}
+{"timestamp": "2025-07-09 20:33:23 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:33:23"}
+{"timestamp": "2025-07-09 20:33:25 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:33:25"}
+{"timestamp": "2025-07-09 20:33:28 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:33:28"}
+{"timestamp": "2025-07-09 20:33:32 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:33:32"}
+{"timestamp": "2025-07-09 20:33:34 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:33:34"}
+{"timestamp": "2025-07-09 20:33:43 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:33:43"}
+{"timestamp": "2025-07-09 20:33:55 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:33:55"}
+{"timestamp": "2025-07-09 20:33:58 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Page over....", "current_time": "2025-07-09 20:33:58"}
+{"timestamp": "2025-07-09 20:33:58 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Fetching page 1 for URL: https%3A//new-api.gucci.cn/graphql/filteredProducts%3Fp%3D1", "current_time": "2025-07-09 20:33:58"}
+{"timestamp": "2025-07-09 20:34:00 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Received response with status: 200 for page 1", "current_time": "2025-07-09 20:34:00"}
+{"timestamp": "2025-07-09 20:34:00 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:34:00"}
+{"timestamp": "2025-07-09 20:34:05 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:34:05"}
+{"timestamp": "2025-07-09 20:34:08 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:34:08"}
+{"timestamp": "2025-07-09 20:34:10 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:34:10"}
+{"timestamp": "2025-07-09 20:34:12 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:34:12"}
+{"timestamp": "2025-07-09 20:34:15 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:34:15"}
+{"timestamp": "2025-07-09 20:34:20 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:34:20"}
+{"timestamp": "2025-07-09 20:34:21 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:34:21"}
+{"timestamp": "2025-07-09 20:34:22 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:34:22"}
+{"timestamp": "2025-07-09 20:34:23 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Link of this page is scraped...", "current_time": "2025-07-09 20:34:23"}
+{"timestamp": "2025-07-09 20:34:23 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Page over....", "current_time": "2025-07-09 20:34:23"}
+{"timestamp": "2025-07-09 20:34:23 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Scraping complete. Total links collected: 200", "current_time": "2025-07-09 20:34:23"}
+{"timestamp": "2025-07-09 20:34:23 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Saved 200 links to D:\\gitcode\\jewellery\\luxury-brand-websites-crawler\\jewellery\\input_files\\listing\\gucci_links_cn.json", "current_time": "2025-07-09 20:34:23"}
+{"timestamp": "2025-07-09 20:34:24 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Initiating Product Detail Page (PDP) crawler for 'gucci' in the 'cn' region", "current_time": "2025-07-09 20:34:24"}
+{"timestamp": "2025-07-09 20:34:26 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:26"}
+{"timestamp": "2025-07-09 20:34:26 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:26"}
+{"timestamp": "2025-07-09 20:34:26 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:26"}
+{"timestamp": "2025-07-09 20:34:26 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:26"}
+{"timestamp": "2025-07-09 20:34:26 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:26"}
+{"timestamp": "2025-07-09 20:34:26 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:26"}
+{"timestamp": "2025-07-09 20:34:26 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:26"}
+{"timestamp": "2025-07-09 20:34:26 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:26"}
+{"timestamp": "2025-07-09 20:34:26 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:26"}
+{"timestamp": "2025-07-09 20:34:26 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:26"}
+{"timestamp": "2025-07-09 20:34:27 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:27"}
+{"timestamp": "2025-07-09 20:34:27 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:27"}
+{"timestamp": "2025-07-09 20:34:27 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:27"}
+{"timestamp": "2025-07-09 20:34:27 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:27"}
+{"timestamp": "2025-07-09 20:34:27 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:27"}
+{"timestamp": "2025-07-09 20:34:27 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:27"}
+{"timestamp": "2025-07-09 20:34:27 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:27"}
+{"timestamp": "2025-07-09 20:34:27 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:27"}
+{"timestamp": "2025-07-09 20:34:28 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:28"}
+{"timestamp": "2025-07-09 20:34:28 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:28"}
+{"timestamp": "2025-07-09 20:34:28 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:28"}
+{"timestamp": "2025-07-09 20:34:28 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:28"}
+{"timestamp": "2025-07-09 20:34:28 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:28"}
+{"timestamp": "2025-07-09 20:34:28 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:28"}
+{"timestamp": "2025-07-09 20:34:29 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:29"}
+{"timestamp": "2025-07-09 20:34:29 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:29"}
+{"timestamp": "2025-07-09 20:34:29 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:29"}
+{"timestamp": "2025-07-09 20:34:29 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:29"}
+{"timestamp": "2025-07-09 20:34:29 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:29"}
+{"timestamp": "2025-07-09 20:34:29 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:29"}
+{"timestamp": "2025-07-09 20:34:29 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:29"}
+{"timestamp": "2025-07-09 20:34:29 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:29"}
+{"timestamp": "2025-07-09 20:34:29 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:29"}
+{"timestamp": "2025-07-09 20:34:30 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:30"}
+{"timestamp": "2025-07-09 20:34:30 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:30"}
+{"timestamp": "2025-07-09 20:34:30 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:30"}
+{"timestamp": "2025-07-09 20:34:30 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:30"}
+{"timestamp": "2025-07-09 20:34:30 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:30"}
+{"timestamp": "2025-07-09 20:34:30 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:30"}
+{"timestamp": "2025-07-09 20:34:30 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:30"}
+{"timestamp": "2025-07-09 20:34:30 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:30"}
+{"timestamp": "2025-07-09 20:34:30 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:30"}
+{"timestamp": "2025-07-09 20:34:30 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:30"}
+{"timestamp": "2025-07-09 20:34:31 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:31"}
+{"timestamp": "2025-07-09 20:34:31 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:31"}
+{"timestamp": "2025-07-09 20:34:31 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:31"}
+{"timestamp": "2025-07-09 20:34:31 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:31"}
+{"timestamp": "2025-07-09 20:34:31 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:31"}
+{"timestamp": "2025-07-09 20:34:31 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:31"}
+{"timestamp": "2025-07-09 20:34:31 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:31"}
+{"timestamp": "2025-07-09 20:34:32 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:32"}
+{"timestamp": "2025-07-09 20:34:32 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:32"}
+{"timestamp": "2025-07-09 20:34:32 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:32"}
+{"timestamp": "2025-07-09 20:34:32 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:32"}
+{"timestamp": "2025-07-09 20:34:32 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:32"}
+{"timestamp": "2025-07-09 20:34:32 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:32"}
+{"timestamp": "2025-07-09 20:34:32 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:32"}
+{"timestamp": "2025-07-09 20:34:33 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:33"}
+{"timestamp": "2025-07-09 20:34:33 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:33"}
+{"timestamp": "2025-07-09 20:34:33 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:33"}
+{"timestamp": "2025-07-09 20:34:33 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:33"}
+{"timestamp": "2025-07-09 20:34:33 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:33"}
+{"timestamp": "2025-07-09 20:34:33 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:33"}
+{"timestamp": "2025-07-09 20:34:33 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:33"}
+{"timestamp": "2025-07-09 20:34:33 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:33"}
+{"timestamp": "2025-07-09 20:34:33 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:33"}
+{"timestamp": "2025-07-09 20:34:33 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:33"}
+{"timestamp": "2025-07-09 20:34:34 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:34"}
+{"timestamp": "2025-07-09 20:34:34 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:34"}
+{"timestamp": "2025-07-09 20:34:34 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:34"}
+{"timestamp": "2025-07-09 20:34:34 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:34"}
+{"timestamp": "2025-07-09 20:34:34 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:34"}
+{"timestamp": "2025-07-09 20:34:34 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:34"}
+{"timestamp": "2025-07-09 20:34:34 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:34"}
+{"timestamp": "2025-07-09 20:34:34 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:34"}
+{"timestamp": "2025-07-09 20:34:35 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:35"}
+{"timestamp": "2025-07-09 20:34:35 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:35"}
+{"timestamp": "2025-07-09 20:34:35 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:35"}
+{"timestamp": "2025-07-09 20:34:35 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:35"}
+{"timestamp": "2025-07-09 20:34:35 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:35"}
+{"timestamp": "2025-07-09 20:34:35 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:35"}
+{"timestamp": "2025-07-09 20:34:36 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:36"}
+{"timestamp": "2025-07-09 20:34:36 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:36"}
+{"timestamp": "2025-07-09 20:34:36 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:36"}
+{"timestamp": "2025-07-09 20:34:36 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:36"}
+{"timestamp": "2025-07-09 20:34:36 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:36"}
+{"timestamp": "2025-07-09 20:34:36 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:36"}
+{"timestamp": "2025-07-09 20:34:36 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:36"}
+{"timestamp": "2025-07-09 20:34:36 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:36"}
+{"timestamp": "2025-07-09 20:34:37 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:37"}
+{"timestamp": "2025-07-09 20:34:37 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:37"}
+{"timestamp": "2025-07-09 20:34:37 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:37"}
+{"timestamp": "2025-07-09 20:34:37 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:37"}
+{"timestamp": "2025-07-09 20:34:37 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:37"}
+{"timestamp": "2025-07-09 20:34:37 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:37"}
+{"timestamp": "2025-07-09 20:34:37 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:37"}
+{"timestamp": "2025-07-09 20:34:37 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:37"}
+{"timestamp": "2025-07-09 20:34:38 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:38"}
+{"timestamp": "2025-07-09 20:34:38 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:38"}
+{"timestamp": "2025-07-09 20:34:38 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:38"}
+{"timestamp": "2025-07-09 20:34:38 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:38"}
+{"timestamp": "2025-07-09 20:34:38 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:38"}
+{"timestamp": "2025-07-09 20:34:38 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:38"}
+{"timestamp": "2025-07-09 20:34:38 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:38"}
+{"timestamp": "2025-07-09 20:34:38 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:38"}
+{"timestamp": "2025-07-09 20:34:38 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:38"}
+{"timestamp": "2025-07-09 20:34:39 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:39"}
+{"timestamp": "2025-07-09 20:34:39 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:39"}
+{"timestamp": "2025-07-09 20:34:39 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:39"}
+{"timestamp": "2025-07-09 20:34:39 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:39"}
+{"timestamp": "2025-07-09 20:34:39 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:39"}
+{"timestamp": "2025-07-09 20:34:39 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:39"}
+{"timestamp": "2025-07-09 20:34:39 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:39"}
+{"timestamp": "2025-07-09 20:34:39 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:39"}
+{"timestamp": "2025-07-09 20:34:40 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:40"}
+{"timestamp": "2025-07-09 20:34:40 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:40"}
+{"timestamp": "2025-07-09 20:34:40 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:40"}
+{"timestamp": "2025-07-09 20:34:40 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:40"}
+{"timestamp": "2025-07-09 20:34:40 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:40"}
+{"timestamp": "2025-07-09 20:34:40 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:40"}
+{"timestamp": "2025-07-09 20:34:40 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:40"}
+{"timestamp": "2025-07-09 20:34:40 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:40"}
+{"timestamp": "2025-07-09 20:34:41 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:41"}
+{"timestamp": "2025-07-09 20:34:41 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:41"}
+{"timestamp": "2025-07-09 20:34:41 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:41"}
+{"timestamp": "2025-07-09 20:34:41 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:41"}
+{"timestamp": "2025-07-09 20:34:41 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:41"}
+{"timestamp": "2025-07-09 20:34:41 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:41"}
+{"timestamp": "2025-07-09 20:34:42 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:42"}
+{"timestamp": "2025-07-09 20:34:42 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:42"}
+{"timestamp": "2025-07-09 20:34:42 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:42"}
+{"timestamp": "2025-07-09 20:34:42 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:42"}
+{"timestamp": "2025-07-09 20:34:42 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:42"}
+{"timestamp": "2025-07-09 20:34:42 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:42"}
+{"timestamp": "2025-07-09 20:34:43 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:43"}
+{"timestamp": "2025-07-09 20:34:43 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:43"}
+{"timestamp": "2025-07-09 20:34:43 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:43"}
+{"timestamp": "2025-07-09 20:34:43 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:43"}
+{"timestamp": "2025-07-09 20:34:43 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:43"}
+{"timestamp": "2025-07-09 20:34:43 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:43"}
+{"timestamp": "2025-07-09 20:34:43 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:43"}
+{"timestamp": "2025-07-09 20:34:43 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:43"}
+{"timestamp": "2025-07-09 20:34:44 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:44"}
+{"timestamp": "2025-07-09 20:34:44 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:44"}
+{"timestamp": "2025-07-09 20:34:44 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:44"}
+{"timestamp": "2025-07-09 20:34:44 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:44"}
+{"timestamp": "2025-07-09 20:34:44 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:44"}
+{"timestamp": "2025-07-09 20:34:44 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:44"}
+{"timestamp": "2025-07-09 20:34:44 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:44"}
+{"timestamp": "2025-07-09 20:34:44 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:44"}
+{"timestamp": "2025-07-09 20:34:44 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:44"}
+{"timestamp": "2025-07-09 20:34:44 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:44"}
+{"timestamp": "2025-07-09 20:34:45 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:45"}
+{"timestamp": "2025-07-09 20:34:45 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:45"}
+{"timestamp": "2025-07-09 20:34:45 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:45"}
+{"timestamp": "2025-07-09 20:34:45 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:45"}
+{"timestamp": "2025-07-09 20:34:45 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:45"}
+{"timestamp": "2025-07-09 20:34:46 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:46"}
+{"timestamp": "2025-07-09 20:34:46 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:46"}
+{"timestamp": "2025-07-09 20:34:46 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:46"}
+{"timestamp": "2025-07-09 20:34:46 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:46"}
+{"timestamp": "2025-07-09 20:34:46 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:46"}
+{"timestamp": "2025-07-09 20:34:46 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:46"}
+{"timestamp": "2025-07-09 20:34:46 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:46"}
+{"timestamp": "2025-07-09 20:34:46 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:46"}
+{"timestamp": "2025-07-09 20:34:46 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:46"}
+{"timestamp": "2025-07-09 20:34:46 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:46"}
+{"timestamp": "2025-07-09 20:34:47 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:47"}
+{"timestamp": "2025-07-09 20:34:47 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:47"}
+{"timestamp": "2025-07-09 20:34:47 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:47"}
+{"timestamp": "2025-07-09 20:34:47 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:47"}
+{"timestamp": "2025-07-09 20:34:47 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:47"}
+{"timestamp": "2025-07-09 20:34:47 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:47"}
+{"timestamp": "2025-07-09 20:34:48 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:48"}
+{"timestamp": "2025-07-09 20:34:48 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:48"}
+{"timestamp": "2025-07-09 20:34:48 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:48"}
+{"timestamp": "2025-07-09 20:34:48 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:48"}
+{"timestamp": "2025-07-09 20:34:48 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:48"}
+{"timestamp": "2025-07-09 20:34:48 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:48"}
+{"timestamp": "2025-07-09 20:34:48 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:48"}
+{"timestamp": "2025-07-09 20:34:48 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:48"}
+{"timestamp": "2025-07-09 20:34:48 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:48"}
+{"timestamp": "2025-07-09 20:34:48 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:48"}
+{"timestamp": "2025-07-09 20:34:49 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:49"}
+{"timestamp": "2025-07-09 20:34:49 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:49"}
+{"timestamp": "2025-07-09 20:34:49 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:49"}
+{"timestamp": "2025-07-09 20:34:49 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:49"}
+{"timestamp": "2025-07-09 20:34:49 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:49"}
+{"timestamp": "2025-07-09 20:34:49 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:49"}
+{"timestamp": "2025-07-09 20:34:49 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:49"}
+{"timestamp": "2025-07-09 20:34:49 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:49"}
+{"timestamp": "2025-07-09 20:34:49 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:49"}
+{"timestamp": "2025-07-09 20:34:49 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:49"}
+{"timestamp": "2025-07-09 20:34:50 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:50"}
+{"timestamp": "2025-07-09 20:34:50 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:50"}
+{"timestamp": "2025-07-09 20:34:50 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:50"}
+{"timestamp": "2025-07-09 20:34:50 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:50"}
+{"timestamp": "2025-07-09 20:34:50 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:50"}
+{"timestamp": "2025-07-09 20:34:50 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:50"}
+{"timestamp": "2025-07-09 20:34:51 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "china data of this link is extracted...", "current_time": "2025-07-09 20:34:51"}
+{"timestamp": "2025-07-09 20:34:51 IST", "script_name": "gucci", "region": "cn", "level": "INFO", "message": "Data saved to D:\\gitcode\\jewellery\\luxury-brand-websites-crawler\\jewellery\\output_files\\gucci\\cn\\20250709\\gucci_product_cn_20250709.xlsx and .json", "current_time": "2025-07-09 20:34:51"}

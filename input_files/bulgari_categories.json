@@ -1,0 +1,40 @@
+{
+    "us": [
+        "https://www.bulgari.com/en-us/jewelry"
+
+    ],
+    "uk": [
+        "https://www.bulgari.com/en-gb/jewellery"
+    ],
+    "au": [
+        "https://www.bulgari.com/en-au/jewellery"
+    ],
+    "sg": [
+        "https://www.bulgari.com/en-sg/jewellery"
+    ],
+    "hk": [
+        "https://www.bulgari.com/en-hk/jewellery"
+    ],
+    "ae": [
+        "https://www.bulgari.com/en-ae/jewellery"
+    ],
+    "fr": [
+        "https://www.bulgari.com/fr-fr/joaillerie"
+    ],
+    "ch": [
+        "https://www.bulgari.com/fr-ch/joaillerie"
+    ],
+    "cn": [
+        "https://www.bulgari.cn/zh-cn/categories/jewelry/by-category"
+    ],
+    "tw": [
+        "https://www.bulgari.com/zh-tw/%E7%8F%A0%E5%AF%B6"
+    ],
+    "jp": [
+        "https://www.bulgari.com/ja-jp/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC"
+    ],
+    "kr": [
+        "https://www.bulgari.com/ko-kr/%EC%A3%BC%EC%96%BC%EB%A6%AC"
+    ]
+}
+

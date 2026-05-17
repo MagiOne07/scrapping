@@ -1,0 +1,14 @@
+{
+  "us" :["https://www.chloe.com/us/chloe/shop-online/women/jewellery"],
+  "uk" :["https://www.chloe.com/gb/chloe/shop-online/women/jewellery"],
+  "au" :["https://www.chloe.com/au/chloe/shop-online/women/jewellery"],
+  "sg" :[],
+  "hk" :["https://www.chloe.com/hk/chloe/shop-online/women/jewellery"],
+  "ae" :["https://www.chloe.com/ae/chloe/shop-online/women/jewellery"],
+  "fr" :["https://www.chloe.com/fr/chloe/shop-online/femme/bijoux"],
+  "ch" :["https://www.chloe.com/ch/chloe/shop-online/women/jewellery"],
+  "cn" :[],
+  "tw" :[],
+  "jp" :["https://www.chloe.com/jp/chloe/shop-online/%E3%83%AC%E3%83%87%E3%82%A3%E3%83%BC%E3%82%B9/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC"],
+  "kr" :["https://www.chloe.com/kr/chloe/shop-online/%EC%97%AC%EC%84%B1/%EC%A3%BC%EC%96%BC%EB%A6%AC"]
+}

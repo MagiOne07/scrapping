@@ -1,0 +1,74 @@
+{
+    "us": [
+        "https://www.loewe.com/usa/en/women/accessories/sterling-silver",
+        "https://www.loewe.com/usa/en/women/accessories/jewellery",
+        "https://www.loewe.com/usa/en/men/accessories/sterling-silver",
+        "https://www.loewe.com/usa/en/men/accessories/jewellery"
+    ],
+    "uk": [
+        "https://www.loewe.com/eur/en/women/accessories/sterling-silver",
+        "https://www.loewe.com/eur/en/women/accessories/jewellery",
+        "https://www.loewe.com/int/en/men/accessories/sterling-silver",
+        "https://www.loewe.com/eur/en/men/accessories/jewellery"
+    ],
+    "au": [
+        "https://www.loewe.com/apc/en/women/accessories/sterling-silver",
+        "https://www.loewe.com/apc/en/women/accessories/jewellery",
+        "https://www.loewe.com/apc/en/men/accessories/sterling-silver",
+        "https://www.loewe.com/apc/en/men/accessories/jewellery"
+    ],
+    "sg": [
+        "https://www.loewe.com/apc/en/women/accessories/sterling-silver",
+        "https://www.loewe.com/apc/en/women/accessories/jewellery",
+        "https://www.loewe.com/apc/en/men/accessories/sterling-silver",
+        "https://www.loewe.com/apc/en/men/accessories/jewellery"
+    ],
+    "hk": [
+        "https://www.loewe.com/int/en/women/accessories/sterling-silver",
+        "https://www.loewe.com/int/en/women/accessories/jewellery",
+        "https://www.loewe.com/int/en/men/accessories/sterling-silver",
+        "https://www.loewe.com/int/en/men/accessories/jewellery"
+    ],
+    "ae": [
+        "https://www.loewe.com/int/en/women/accessories/sterling-silver",
+        "https://www.loewe.com/int/en/women/accessories/jewellery",
+        "https://www.loewe.com/int/en/men/accessories/sterling-silver",
+        "https://www.loewe.com/int/en/men/accessories/jewellery"
+    ],
+    "fr": [
+        "https://www.loewe.com/eur/en/women/accessories/sterling-silver",
+        "https://www.loewe.com/eur/en/women/accessories/jewellery",
+        "https://www.loewe.com/int/en/men/accessories/sterling-silver",
+        "https://www.loewe.com/eur/en/men/accessories/jewellery"
+    ],
+    "ch": [
+        "https://www.loewe.com/eur/en/women/accessories/sterling-silver",
+        "https://www.loewe.com/eur/en/women/accessories/jewellery",
+        "https://www.loewe.com/int/en/men/accessories/sterling-silver",
+        "https://www.loewe.com/eur/en/men/accessories/jewellery"
+    ],
+    "cn": [
+        "https://www.loewe.com.cn/women/accessories/sterling-silver",
+        "https://www.loewe.com.cn/women/accessories/jewellery",
+        "https://www.loewe.com.cn/men/accessories/sterling-silver",
+        "https://www.loewe.com.cn/men/accessories/jewellery"
+    ],
+    "tw": [
+        "https://www.loewe.com/int/en/women/accessories/sterling-silver",
+        "https://www.loewe.com/int/en/women/accessories/jewellery",
+        "https://www.loewe.com/int/en/men/accessories/sterling-silver",
+        "https://www.loewe.com/int/en/men/accessories/jewellery"
+    ],
+    "jp": [
+        "https://www.loewe.com/jap/ja/%E3%82%A6%E3%82%A3%E3%83%A1%E3%83%B3%E3%82%BA/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%AB%E3%83%90%E3%83%BC",
+        "https://www.loewe.com/jap/ja/%E3%82%A6%E3%82%A3%E3%83%A1%E3%83%B3%E3%82%BA/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC",
+        "https://www.loewe.com/jap/ja/%E3%83%A1%E3%83%B3%E3%82%BA/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%AB%E3%83%90%E3%83%BC",
+        "https://www.loewe.com/jap/ja/%E3%83%A1%E3%83%B3%E3%82%BA/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC"
+    ],
+    "kr": [
+        "https://www.loewe.com/int/en/women/accessories/sterling-silver",
+        "https://www.loewe.com/int/en/women/accessories/jewellery",
+        "https://www.loewe.com/int/en/men/accessories/sterling-silver",
+        "https://www.loewe.com/int/en/men/accessories/jewellery"
+    ]
+}

@@ -1,0 +1,32 @@
+{
+  "us": [
+      "https://www.gucci.com/us/en/c/productgrid"
+    ],
+  "uk": [
+    "https://www.gucci.com/uk/en_gb/c/productgrid"
+  ],
+  "au": [
+    "https://www.gucci.com/au/en_au/c/productgrid"
+  ],
+  "sg": [
+    "https://www.gucci.com/sg/en_gb/c/productgrid"
+  ],
+  "ae": [
+    "https://www.gucci.com/ae/en_gb/c/productgrid"
+  ],
+  "fr": [
+    "https://www.gucci.com/fr/en_gb/c/productgrid"
+  ],
+  "ch": [
+    "https://www.gucci.com/ch/en_gb/c/productgrid"
+  ],
+  "kr": [
+    "https://www.gucci.com/kr/ko/c/productgrid"
+  ],
+  "jp": [
+    "https://www.gucci.com/jp/ja/c/productgrid"
+  ],
+  "cn": [
+    "https://new-api.gucci.cn/graphql/filteredProducts"
+  ]
+}

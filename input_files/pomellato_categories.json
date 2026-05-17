@@ -1,0 +1,38 @@
+{
+    "us": [
+        "https://www.pomellato.com/api/ext/catalog/vue_storefront_catalog_pomellato_production_en_us/product/_search"
+    ],
+    "uk": [
+        "https://www.pomellato.com/api/ext/catalog/vue_storefront_catalog_pomellato_production_en_gb/product/_search"
+    ],
+    "au": [
+
+    ],
+    "sg": [
+
+    ],
+    "hk": [
+          "https://www.pomellato.com/api/ext/catalog/vue_storefront_catalog_pomellato_production_en_hk/product/_search"
+    ],
+    "ae": [
+
+    ],
+    "ch": [
+          "https://www.pomellato.com/api/ext/catalog/vue_storefront_catalog_pomellato_production_en_ch/product/_search"
+    ],
+    "fr": [
+          "https://www.pomellato.com/api/ext/catalog/vue_storefront_catalog_pomellato_production_fr_fr/product/_search"
+    ],
+    "cn": [
+        "https://www.pomellato.cn/rest/default/V2/api/Catalog/productList"
+    ],
+    "jp": [
+        "https://www.pomellato.com/api/ext/catalog/vue_storefront_catalog_pomellato_production_ja_jp/product/_search"
+    ],
+    "kr": [
+        "https://www.pomellato.com/api/ext/catalog/vue_storefront_catalog_pomellato_production_ko_kr/product/_search"
+    ],
+    "tw": [
+
+    ]
+}
